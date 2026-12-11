@@ -1,0 +1,14 @@
+[Unit]
+Description=Campus Complaint Box - registration desk
+After=network.target
+[Service]
+User=ccb-desk
+WorkingDirectory=/opt/ccb
+Environment=CCB_DATA_DIR=/var/lib/ccb-desk APP_ORIGIN=https://complain.example.edu SECURE_COOKIES=1
+ExecStart=/opt/ccb/venv/bin/gunicorn -c deploy/gunicorn.conf.py -b 127.0.0.1:5001 "ccb.server.desk_app:production_app()"
+Restart=on-failure
+NoNewPrivileges=true
+ProtectSystem=strict
+ReadWritePaths=/var/lib/ccb-desk
+[Install]
+WantedBy=multi-user.target

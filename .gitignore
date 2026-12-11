@@ -3,3 +3,5 @@ __pycache__/
 *.key.json
 *.key
 .pytest_cache/
+frontend/node_modules/
+frontend/public/pyodide/
