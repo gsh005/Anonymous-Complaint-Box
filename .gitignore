@@ -1,0 +1,5 @@
+data/
+__pycache__/
+*.key.json
+*.key
+.pytest_cache/

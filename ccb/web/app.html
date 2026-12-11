@@ -1,0 +1,33 @@
+{% extends "base.html" %}{% block body %}
+{% if me %}<nav><a href="/file">File a complaint</a><a href="/board">Board</a><a href="http://127.0.0.1:5000/committee">Committee</a><a href="/logout">Sign out</a></nav>{% endif %}
+<main>{% if msg %}<p class="note" role="status">{{msg}}</p>{% endif %}
+{% if page=="login" %}<div class="narrow"><h1>Speak up without giving your name</h1>
+<details name="t" open><summary>I’m new here</summary><form method="post" action="/register"><input type="hidden" name="csrf" value="{{csrf}}">
+<p class="note">Demo login: USN001 to USN030, password demo.</p>
+<label>USN <small>checked once to confirm you’re a student</small><input name="usn" required placeholder="USN001" autocomplete="off"></label>
+<label>College password<input type="password" name="password" required autocomplete="off"></label>
+<label>Make up a nickname <small>not your real name</small><input name="name" required pattern="[A-Za-z0-9_-]+" placeholder="bluekite"></label>
+<label>Make up a secret password <small>6 or more characters, cannot be recovered</small><input type="password" name="phrase" required minlength="6" autocomplete="new-password"></label>
+<button>Join</button></form></details>
+<details name="t"><summary>I already joined</summary><form method="post" action="/login"><input type="hidden" name="csrf" value="{{csrf}}">
+<label>Nickname<input name="name" required></label><label>Secret password<input type="password" name="phrase" required></label><button>Open</button></form></details></div>
+{% elif page=="file" %}<h1>File a complaint</h1><p class="note">Specific details can identify you. Everything you enter here appears on the public board. Skip any question.</p>
+<progress id="bar" max="7" aria-label="Progress"></progress><form method="post" id="f"><input type="hidden" name="csrf" value="{{csrf}}">
+<section><label>What happened?<select name="category">{% for o in ["harassment","ragging","bribe","unfair_marks","safety","other"] %}<option>{{o}}</option>{% endfor %}</select></label></section>
+<section><label>Who was involved?<select name="role">{% for o in ["teacher","staff","senior","organizer","other"] %}<option>{{o}}</option>{% endfor %}</select></label>
+<label>Their name or staff ID<input name="who" required></label></section>
+<section><label>When?<select name="when"><option value="">Skip</option><option>today</option><option>this_week</option><option>this_month</option></select></label></section>
+<section><label>Where?<select name="where"><option value="">Skip</option><option>classroom</option><option>lab</option><option>hostel</option><option>canteen</option><option>office</option></select></label></section>
+<section><label>Did anyone else see it?<select name="witnesses"><option value="">Skip</option><option>yes</option><option>no</option><option>unknown</option></select></label></section>
+<section><label>In your own words<textarea name="text" maxlength="4000" rows="5"></textarea></label></section>
+<section><label>Evidence (optional). The file stays here; only its fingerprint is sent.<input type="file" id="ev"></label><input type="hidden" name="evidence_hash" id="eh">
+<label><input type="checkbox" name="escrow"> Hold it until someone else reports the same person</label></section>
+<button type="button" id="back">Back</button><button type="button" id="next">Next</button><button id="send">Sign and send</button></form>
+<script>const S=[...document.querySelectorAll('#f section')];let i=0;
+function show(){bar.value=i+1;S.forEach((s,k)=>s.hidden=k!=i);back.hidden=!i;next.hidden=i==S.length-1;send.hidden=i!=S.length-1}
+back.onclick=()=>{i--;show()};next.onclick=()=>{if([...S[i].querySelectorAll('input,select,textarea')].every(e=>e.reportValidity())){i++;show()}};
+ev.onchange=async()=>{send.disabled=true;const f=ev.files[0];eh.value=f?[...new Uint8Array(await crypto.subtle.digest('SHA-256',await f.arrayBuffer()))].map(b=>b.toString(16).padStart(2,'0')).join(''):'';send.disabled=false};
+f.onkeydown=e=>{if(e.key=='Enter'&&e.target.tagName!='TEXTAREA')e.preventDefault()};show()</script>
+{% else %}<h1>Public board</h1><p>Each item is an allegation signed by a registered student, not proof. {{"Log check passed." if b.chain_ok else "Log check failed: a record was changed."}}</p>
+{% for c in b["items"] %}<article><strong>{{c.category}}: {{c.target_id}}</strong><p>{{c.text}}</p><p><span class="tag">{{c.status|replace("_"," ")}}</span> {{c.endorsements}} students agree</p>
+<form method="post" action="/endorse/{{c.id}}"><input type="hidden" name="csrf" value="{{csrf}}"><button>I agree with this</button></form></article>{% else %}<p>No complaints yet. <a href="/file">File one</a>.</p>{% endfor %}{% endif %}</main>{% endblock %}

@@ -1,0 +1,7 @@
+{% extends "base.html" %}{% block body %}<nav><a href="/">Public board</a><a href="#backend">Backend data</a></nav><main><h1>Committee queue</h1>
+{% if note %}<p class="note">{{note}}</p>{% endif %}<p>{{"Log check passed." if chain_ok else "Log check failed: a record was changed."}}</p>
+{% for c in items %}<article><strong>{{c.category}}: {{c.target_id}}</strong><p>{{c.text}}</p><p>{{c.status}}, {{c.endorsements or "unendorsed"}}. When: {{c.when}}, where: {{c.where}}, witnesses: {{c.witnesses}}</p>
+<form method="post"><input type="hidden" name="id" value="{{c.id}}"><select name="status" aria-label="New status"><option>under_investigation</option><option>closed_upheld</option><option>closed_not_upheld</option></select><button>Change status</button></form>
+{% if c.evidence_hash %}<form method="post" enctype="multipart/form-data"><input type="hidden" name="id" value="{{c.id}}"><input type="file" name="evidence" required><button>Check evidence</button></form>{% endif %}</article>{% else %}<p>Nothing to review.</p>{% endfor %}
+<h2 id="backend">What the server stores</h2><p>No names, USNs or IP addresses.</p>
+{% for name,rows in tables.items() %}<details><summary>{{name}} ({{rows|length}})</summary><table>{% for r in rows %}<tr>{% for v in r %}<td>{{v}}</td>{% endfor %}</tr>{% endfor %}</table></details>{% endfor %}</main>{% endblock %}
