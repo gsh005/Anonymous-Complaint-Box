@@ -72,7 +72,9 @@ def test_ring_mismatch_and_too_small():
     g = sign_record(new(e), e.ring, e.xs[0])
     assert post(e, g)["error"] == "ring_too_small"
     e2 = make_env(n=4)
-    g = sign_record(new(e2), e2.ring[:3], e2.xs[0])
+    mine = curve.scalar_mult(e2.xs[0], curve.G)
+    sub = [mine] + [P for P in e2.ring if P != mine][:2]          # a 3-key ring that differs from the real 4-key ring
+    g = sign_record(new(e2), sub, e2.xs[0])
     assert post(e2, g)["error"] == "ring_mismatch"
 
 

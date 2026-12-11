@@ -271,5 +271,19 @@
  "status.actionable": "ಕ್ರಮಕ್ಕೆ ಸಿದ್ಧ",
  "status.under_investigation": "ತನಿಖೆಯಲ್ಲಿ",
  "status.closed_upheld": "ಸಮರ್ಥಿಸಲಾಗಿದೆ",
- "status.closed_not_upheld": "ಸಮರ್ಥಿಸಲಾಗಿಲ್ಲ"
+ "status.closed_not_upheld": "ಸಮರ್ಥಿಸಲಾಗಿಲ್ಲ",
+ "nav.key_short": "ಕೀ",
+ "reg.pw_weak": "ದುರ್ಬಲ: ಉದ್ದವಾದ ಪಾಸ್‌ಫ್ರೇಸ್ ಬಳಸಿ",
+ "reg.pw_ok": "ಸರಿ",
+ "reg.pw_strong": "ಬಲವಾದ",
+ "form.role_group": "ಅವರ ಪಾತ್ರ",
+ "form.start_over": "ಮತ್ತೆ ಪ್ರಾರಂಭಿಸಿ",
+ "form.start_over_t": "ಈ ಕರಡು ಅಳಿಸಬೇಕೇ?",
+ "form.start_over_b": "ಈ ಫಾರ್ಮ್‌ನ ಎಲ್ಲಾ ಉತ್ತರಗಳು ಅಳಿಸಲ್ಪಡುತ್ತವೆ. ಇನ್ನೂ ಏನನ್ನೂ ಕಳುಹಿಸಲಾಗಿಲ್ಲ.",
+ "board.filter": "ಸ್ಥಿತಿಯ ಪ್ರಕಾರ ಫಿಲ್ಟರ್",
+ "board.showing": "{n} ದೂರುಗಳನ್ನು ತೋರಿಸಲಾಗುತ್ತಿದೆ",
+ "c.page_title": "ದೂರಿನ ವಿವರಗಳು",
+ "home.live_head": "ಸರಪಳಿ ತುದಿ",
+ "home.live_at": "{t} ಕ್ಕೆ ಪರಿಶೀಲಿಸಲಾಗಿದೆ",
+ "home.live_stale": "ಕೊನೆಯ ಪರಿಶೀಲನೆ {t}, ಹಳೆಯದಾಗಿರಬಹುದು"
 }

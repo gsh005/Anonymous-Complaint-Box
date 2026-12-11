@@ -2,7 +2,7 @@ import * as React from "react"
 import { Link } from "react-router-dom"
 import { motion } from "motion/react"
 import { ArrowUpRight, Banknote, CircleCheck, CircleX, FileCheck2, GraduationCap, Hand, HelpCircle, Lock, MapPin, RefreshCw, Siren, ThumbsUp, Users, Vault } from "lucide-react"
-import { Badge, Button, Card, Mono, Notice } from "@/components/ui"
+import { Badge, Button, Card, Mono, Notice, Skeleton } from "@/components/ui"
 import { get, explain, type Board as B, type Item } from "@/lib/api"
 import { endorse } from "@/lib/actions"
 import { py } from "@/lib/py"
@@ -20,25 +20,26 @@ export function StatusBadge({ status }: { status: string }) {
 
 export function Progress({ n, k }: { n: number; k: number }) {
   return (
-    <div className="flex items-center gap-2" aria-label={`${n} of ${k} endorsements`}>
-      <div className="flex gap-1">
+    <div className="flex items-center gap-2">
+      <span className="sr-only">{n} of {k} endorsements needed</span>
+      <div className="flex gap-1" aria-hidden>
         {Array.from({ length: k }).map((_, i) => <span key={i} className={cn("h-2 w-6 rounded-full", i < n ? "bg-st-actionable" : "bg-white/10")} />)}
       </div>
-      <span className="text-sm text-muted-foreground">{n}{n > k ? "" : ` / ${k}`}</span>
+      <span className="tabular text-sm text-muted-foreground" aria-hidden>{n}{n > k ? "" : ` / ${k}`}</span>
     </div>
   )
 }
 
-export function ComplaintCard({ it, k, mine, onEndorse, busy }: { it: Item; k: number; mine: boolean; onEndorse?: () => void; busy?: boolean }) {
+export function ComplaintCard({ it, k, mine, onEndorse, busy, as: H = "h2" }: { it: Item; k: number; mine: boolean; onEndorse?: () => void; busy?: boolean; as?: "h2" | "h3" }) {
   const { t } = useI18n()
   const r = it.record
   const I = CAT_ICON[r.category] ?? HelpCircle
   return (
     <Card className={cn("space-y-4 transition-colors duration-200 hover:border-white/15", mine && "border-accent/40")}>
       <div className="flex flex-wrap items-start gap-3">
-        <span className="grid size-11 shrink-0 place-items-center rounded-xl bg-white/5"><I className="size-5 text-accent-bright" /></span>
+        <span className="grid size-11 shrink-0 place-items-center rounded-xl bg-white/5" aria-hidden><I className="size-5 text-accent-bright" /></span>
         <div className="min-w-0 flex-1">
-          <p className="font-semibold">{t(`cat.${r.category}`)} · <span className="font-mono text-[15px] text-accent-bright">{r.target_id}</span></p>
+          <H className="font-sans text-base font-semibold tracking-normal">{t(`cat.${r.category}`)} · <span className="font-mono text-[15px] text-accent-bright">{r.target_id}</span></H>
           <p className="text-sm text-muted-foreground">{t("board.filed", { day: it.filed_day })} · {t(`role.${r.role}`)}</p>
         </div>
         <div className="flex flex-wrap gap-2">
@@ -134,19 +135,21 @@ export default function BoardPage({ mine: onlyMine = false }: { mine?: boolean }
         </div>
       )}
 
-      <div role="tablist" aria-label="Filter" className="flex flex-wrap gap-2">
+      <div role="group" aria-label={t("board.filter")} className="flex flex-wrap gap-2">
         {[...FILTERS, ...(s.publicKey ? ["mine"] : [])].map(f => (
-          <button key={f} role="tab" aria-selected={filter === f} onClick={() => setFilter(f)}
+          <button key={f} type="button" aria-pressed={filter === f} onClick={() => setFilter(f)}
             className={cn("min-h-10 rounded-xl border px-3.5 text-sm font-semibold transition-colors",
               filter === f ? "border-accent-bright bg-accent/15 text-accent-bright" : "border-border-strong text-muted-foreground hover:text-foreground")}>
             {f === "all" ? t("board.all") : f === "mine" ? t("board.mine") : t(`status.${f}`)}
-            <span className="ml-1.5 font-mono text-xs opacity-70">{(b?.items ?? []).filter(i => f === "all" ? true : f === "mine" ? mine.includes(i.id) : i.status === f).length}</span>
+            <span className="ml-1.5 font-mono text-xs opacity-80">{(b?.items ?? []).filter(i => f === "all" ? true : f === "mine" ? mine.includes(i.id) : i.status === f).length}</span>
           </button>
         ))}
       </div>
 
       {msg && <Notice tone={msg.tone}>{msg.text}</Notice>}
+      <p className="sr-only" aria-live="polite">{b ? t("board.showing", { n: items.length }) : ""}</p>
 
+      {!b && <div className="grid gap-4 lg:grid-cols-2" aria-busy="true">{[0, 1, 2, 3].map(i => <Skeleton key={i} className="h-60" />)}</div>}
       <div className="grid gap-4 lg:grid-cols-2">
         {items.map((it, i) => (
           <motion.div key={it.id} initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: Math.min(i, 8) * 0.04 }}>

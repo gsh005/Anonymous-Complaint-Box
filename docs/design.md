@@ -2,6 +2,9 @@
 
 ## Design system: UI UX Pro Max
 
+The persisted system lives in `design-system/campus-complaint-box/` (MASTER.md, `pages/committee.md`, tokens, preview).
+The audit of the app against the skill's rules, and every fix, is in `docs/ui-audit.md`.
+
 Generated with the UI UX Pro Max skill (`nextlevelbuilder/ui-ux-pro-max-skill`):
 
 ```

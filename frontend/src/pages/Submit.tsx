@@ -8,7 +8,7 @@ import {
   AlertTriangle, ArrowLeft, ArrowRight, Banknote, CheckCircle2, EyeOff, FileCheck2, GraduationCap, Hand, HelpCircle,
   Lock, PenLine, ShieldAlert, Siren, SkipForward, Upload, Users,
 } from "lucide-react"
-import { Button, buttonVariants, Card, Input, Mono, Notice, Switch, Textarea } from "@/components/ui"
+import { Button, buttonVariants, Card, ConfirmDialog, Input, Mono, Notice, Switch, Textarea } from "@/components/ui"
 import { Steps } from "@/components/TracePanel"
 import { SpeechInput, ReadBack } from "@/components/Speech"
 import { LangSwitch } from "@/App"
@@ -31,10 +31,14 @@ let saved: { d: Draft; step: number } = { d: empty(), step: 0 }      // memory o
 const CAT_ICONS: Record<string, any> = { harassment: Hand, ragging: Users, bribe: Banknote, unfair_marks: GraduationCap, safety: Siren, other: HelpCircle }
 const today = () => new Date().toISOString().slice(0, 10)
 
+function Group({ label, children, className }: { label: string; children: React.ReactNode; className?: string }) {
+  return <div role="group" aria-label={label} className={className}>{children}</div>
+}
+
 function Choice({ selected, onClick, children, className }: { selected: boolean; onClick: () => void; children: React.ReactNode; className?: string }) {
   return (
     <button type="button" onClick={onClick} aria-pressed={selected}
-      className={cn("flex min-h-14 items-center gap-3 rounded-xl border px-4 py-3 text-left font-semibold transition-all duration-150",
+      className={cn("flex min-h-14 items-center gap-3 rounded-xl border px-4 py-3 text-left font-semibold transition-colors duration-150 active:scale-[0.99]",
         selected ? "border-accent-bright bg-accent/15 text-accent-bright" : "border-border-strong bg-muted/60 hover:border-white/30", className)}>
       {children}
     </button>
@@ -55,6 +59,23 @@ export default function Submit() {
   const cfg = s.config
 
   React.useEffect(() => { saved = { d, step } }, [d, step])
+  const dirty = JSON.stringify(d) !== JSON.stringify(empty())
+  // Reloading or closing loses the draft (memory only) and locks the key: ask first (unsaved-changes-guard)
+  React.useEffect(() => {
+    if (!dirty || result) return
+    const h = (e: BeforeUnloadEvent) => { e.preventDefault(); e.returnValue = "" }
+    window.addEventListener("beforeunload", h)
+    return () => window.removeEventListener("beforeunload", h)
+  }, [dirty, result])
+  const [confirmReset, setConfirmReset] = React.useState(false)
+  const headingRef = React.useRef<HTMLDivElement>(null)
+  // Move focus to the new question so keyboard and screen-reader users land on it (focus-management)
+  const firstRender = React.useRef(true)
+  React.useEffect(() => {
+    if (firstRender.current) { firstRender.current = false; return }
+    const t = setTimeout(() => headingRef.current?.querySelector<HTMLElement>("h2")?.focus(), 200)
+    return () => clearTimeout(t)
+  }, [step])
   React.useEffect(() => { get("/api/targets").then(setTargets).catch(() => {}); py("init").catch(() => {}) }, [])
   const up = (p: Partial<Draft>) => setD(x => ({ ...x, ...p }))
   const SCREENS = 9
@@ -134,18 +155,18 @@ export default function Submit() {
   const screens: React.ReactNode[] = [
     // 0 category
     <div key="c" className="space-y-4">
-      <h2 className="text-2xl font-semibold">{t("form.q_cat")}</h2>
-      <div className="grid gap-3 sm:grid-cols-2">
+      <h2 tabIndex={-1} className="text-2xl font-semibold">{t("form.q_cat")}</h2>
+      <Group label={t("form.q_cat")} className="grid gap-3 sm:grid-cols-2">
         {(cfg?.categories ?? Object.keys(CAT_ICONS)).map(c => { const I = CAT_ICONS[c] ?? HelpCircle; return (
-          <Choice key={c} selected={d.category === c} onClick={() => { up({ category: c }); next() }}><I className="size-5 shrink-0" />{t(`cat.${c}`)}</Choice>) })}
-      </div>
+          <Choice key={c} selected={d.category === c} onClick={() => { up({ category: c }); next() }}><I className="size-5 shrink-0" aria-hidden />{t(`cat.${c}`)}</Choice>) })}
+      </Group>
     </div>,
     // 1 who
     <div key="w" className="space-y-5">
-      <h2 className="text-2xl font-semibold">{t("form.q_who")}</h2>
-      <div className="flex flex-wrap gap-2">
+      <h2 tabIndex={-1} className="text-2xl font-semibold">{t("form.q_who")}</h2>
+      <Group label={t("form.role_group")} className="flex flex-wrap gap-2">
         {(cfg?.roles ?? []).map(r => <Choice key={r} className="min-h-11 py-2" selected={d.role === r} onClick={() => up({ role: r, target: null })}>{t(`role.${r}`)}</Choice>)}
-      </div>
+      </Group>
       <div className="space-y-2">
         <p className="font-semibold">{t("form.pick_person")}</p>
         <div className="grid max-h-72 gap-2 overflow-y-auto pr-1 sm:grid-cols-2">
@@ -164,7 +185,7 @@ export default function Submit() {
     // 2 warning
     <div key="warn" className="space-y-4">
       <ShieldAlert className="size-10 text-amber-300" />
-      <h2 className="text-2xl font-semibold">{t("form.warn_title")}</h2>
+      <h2 tabIndex={-1} className="text-2xl font-semibold">{t("form.warn_title")}</h2>
       <p className="text-muted-foreground">{t("form.warn_body")}</p>
       <ul className="list-disc space-y-1 pl-5 text-[15px]">
         <li>{t("form.warn_1")}</li><li>{t("form.warn_2")}</li><li>{t("form.warn_3")}</li>
@@ -172,43 +193,43 @@ export default function Submit() {
     </div>,
     // 3 when
     <div key="when" className="space-y-5">
-      <h2 className="text-2xl font-semibold">{t("form.q_when")}</h2>
-      <div className="grid gap-3 sm:grid-cols-3">
-        {(cfg?.when ?? []).map(w => <Choice key={w} selected={d.when === w} onClick={() => up({ when: w })}>{t(`when.${w}`)}</Choice>)}
-      </div>
+      <h2 tabIndex={-1} className="text-2xl font-semibold">{t("form.q_when")}</h2>
+      <Group label={t("form.q_when")} className="grid gap-3 sm:grid-cols-3">
+        {(cfg?.when ?? []).map(w => <Choice key={w} selected={d.when === w} onClick={() => up({ when: d.when === w ? null : w })}>{t(`when.${w}`)}</Choice>)}
+      </Group>
       <label className="block space-y-1.5" htmlFor="date"><span className="font-semibold">{t("form.exact_date")}</span>
         <Input id="date" type="date" max={today()} value={d.when && /\d{4}-/.test(d.when) ? d.when : ""} onChange={e => up({ when: e.target.value || null })} className="max-w-xs" /></label>
       {coToggle("when")}
     </div>,
     // 4 where
     <div key="where" className="space-y-5">
-      <h2 className="text-2xl font-semibold">{t("form.q_where")}</h2>
-      <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
-        {(cfg?.places ?? []).map(p => <Choice key={p} selected={d.where === p} onClick={() => up({ where: p })}>{t(`place.${p}`)}</Choice>)}
-      </div>
+      <h2 tabIndex={-1} className="text-2xl font-semibold">{t("form.q_where")}</h2>
+      <Group label={t("form.q_where")} className="grid grid-cols-2 gap-3 sm:grid-cols-3">
+        {(cfg?.places ?? []).map(p => <Choice key={p} selected={d.where === p} onClick={() => up({ where: d.where === p ? null : p })}>{t(`place.${p}`)}</Choice>)}
+      </Group>
       {coToggle("where")}
     </div>,
     // 5 witnesses
     <div key="wit" className="space-y-5">
-      <h2 className="text-2xl font-semibold">{t("form.q_wit")}</h2>
-      <div className="grid gap-3 sm:grid-cols-3">
-        {(cfg?.witnesses ?? []).map(p => <Choice key={p} selected={d.witnesses === p} onClick={() => up({ witnesses: p })}>{t(`wit.${p}`)}</Choice>)}
-      </div>
+      <h2 tabIndex={-1} className="text-2xl font-semibold">{t("form.q_wit")}</h2>
+      <Group label={t("form.q_wit")} className="grid gap-3 sm:grid-cols-3">
+        {(cfg?.witnesses ?? []).map(p => <Choice key={p} selected={d.witnesses === p} onClick={() => up({ witnesses: d.witnesses === p ? null : p })}>{t(`wit.${p}`)}</Choice>)}
+      </Group>
       {coToggle("witnesses")}
     </div>,
     // 6 text
     <div key="text" className="space-y-5">
-      <h2 className="text-2xl font-semibold">{t("form.q_text")}</h2>
+      <h2 tabIndex={-1} className="text-2xl font-semibold">{t("form.q_text")}</h2>
       <p className="text-muted-foreground">{t("form.text_hint")}</p>
       <Textarea aria-label={t("form.q_text")} value={d.text} maxLength={cfg?.max_text ?? 4000} onChange={e => up({ text: e.target.value })} />
-      <p className="text-right text-xs text-muted-foreground">{d.text.length} / {cfg?.max_text ?? 4000}</p>
+      <p className="tabular text-right text-xs text-muted-foreground" aria-live={d.text.length > (cfg?.max_text ?? 4000) - 200 ? "polite" : "off"}>{d.text.length} / {cfg?.max_text ?? 4000}</p>
       <SpeechInput lang={lang} onText={x => up({ text: (saved.d.text ? saved.d.text + " " : "") + x })} />
       {coToggle("text")}
     </div>,
     // 7 evidence + escrow
     <div key="ev" className="space-y-6">
-      <h2 className="text-2xl font-semibold">{t("form.q_ev")}</h2>
-      <label htmlFor="evf" className="flex cursor-pointer flex-col items-center gap-2 rounded-2xl border-2 border-dashed border-border-strong bg-muted/50 p-7 text-center hover:border-accent-bright">
+      <h2 tabIndex={-1} className="text-2xl font-semibold">{t("form.q_ev")}</h2>
+      <label htmlFor="evf" className="flex cursor-pointer flex-col items-center gap-2 rounded-2xl border-2 border-dashed border-border-strong bg-muted/50 p-7 text-center transition-colors duration-200 hover:border-accent-bright focus-within:border-accent-bright focus-within:ring-2 focus-within:ring-accent-bright">
         {d.evidenceHash ? <FileCheck2 className="size-8 text-emerald-300" /> : <Upload className="size-8 text-accent-bright" />}
         <span className="font-semibold">{d.evidenceName ?? t("form.ev_choose")}</span>
         <span className="text-sm text-muted-foreground">{t("form.ev_hint")}</span>
@@ -219,7 +240,7 @@ export default function Submit() {
     </div>,
     // 8 review
     <div key="rev" className="space-y-5">
-      <h2 className="text-2xl font-semibold">{t("form.review")}</h2>
+      <h2 tabIndex={-1} className="text-2xl font-semibold">{t("form.review")}</h2>
       <dl className="divide-y divide-border overflow-hidden rounded-xl border border-border">
         {([
           ["form.r_cat", d.category ? t(`cat.${d.category}`) : t("form.skipped") + " → " + t("cat.other"), false],
@@ -271,19 +292,23 @@ export default function Submit() {
           <span>{t("form.step", { n: step + 1, of: SCREENS })}</span>
           {cfg && <span className="font-mono">{cfg.round_id}</span>}
         </div>
-        <div className="h-2 overflow-hidden rounded-full bg-muted" role="progressbar" aria-valuemin={1} aria-valuemax={SCREENS} aria-valuenow={step + 1}>
+        <div className="h-2 overflow-hidden rounded-full bg-muted" role="progressbar" aria-label={t("form.step", { n: step + 1, of: SCREENS })} aria-valuemin={1} aria-valuemax={SCREENS} aria-valuenow={step + 1}>
           <motion.div className="h-full rounded-full bg-gradient-to-r from-accent to-accent-bright" animate={{ width: `${((step + 1) / SCREENS) * 100}%` }} />
         </div>
       </div>
+      <ConfirmDialog open={confirmReset} title={t("form.start_over_t")} body={t("form.start_over_b")} confirm={t("form.start_over")} tone="destructive"
+        onClose={() => setConfirmReset(false)} onConfirm={() => { setD(empty()); setStep(0) }} />
       <Card className="min-h-[24rem]">
-        <AnimatePresence mode="wait">
-          <motion.div key={step} initial={{ opacity: 0, x: 16 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0, x: -16 }} transition={{ duration: 0.18 }}>
+        <AnimatePresence mode="wait" initial={false}>
+          <motion.div ref={headingRef} key={step} initial={{ opacity: 0, x: 16 }} animate={{ opacity: 1, x: 0, transition: { duration: 0.2, ease: "easeOut" } }} exit={{ opacity: 0, x: -16, transition: { duration: 0.12, ease: "easeIn" } }}
+            className="[&_h2]:outline-none">
             {screens[step]}
           </motion.div>
         </AnimatePresence>
       </Card>
       <div className="flex flex-wrap items-center gap-3">
-        <Button variant="ghost" onClick={back} disabled={step === 0}><ArrowLeft className="size-4" /> {t("common.back")}</Button>
+        <Button variant="ghost" onClick={back} disabled={step === 0}><ArrowLeft className="size-4" aria-hidden /> {t("common.back")}</Button>
+        {dirty && <Button variant="ghost" size="sm" onClick={() => setConfirmReset(true)}>{t("form.start_over")}</Button>}
         <div className="ml-auto flex gap-3">
           {skippable && <Button variant="secondary" onClick={() => {
             const clear: Record<number, Partial<Draft>> = { 0: { category: null }, 1: { role: null, target: null, customId: "" }, 3: { when: null }, 4: { where: null }, 5: { witnesses: null }, 6: { text: "" }, 7: { evidenceHash: null, evidenceName: null, escrow: false } }

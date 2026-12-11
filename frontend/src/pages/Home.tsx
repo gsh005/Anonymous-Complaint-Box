@@ -1,10 +1,11 @@
 import * as React from "react"
 import { Link } from "react-router-dom"
-import { ArrowRight, BadgeCheck, EyeOff, FileLock2, Fingerprint, Languages, Scale, Users } from "lucide-react"
+import { ArrowRight, BadgeCheck, CircleCheck, CircleX, RefreshCw, EyeOff, FileLock2, Fingerprint, Languages, Scale, Users } from "lucide-react"
 import { DotPattern } from "@/components/magicui/dot-pattern"
 import { BorderBeam } from "@/components/magicui/border-beam"
 import { NumberTicker } from "@/components/magicui/number-ticker"
 import { BlurFade } from "@/components/magicui/blur-fade"
+import { useReducedMotion } from "motion/react"
 import { buttonVariants, Card } from "@/components/ui"
 import { get, type Board } from "@/lib/api"
 import { useI18n } from "@/lib/i18n"
@@ -15,7 +16,12 @@ export default function Home() {
   const { t } = useI18n()
   const s = useSession()
   const [b, setB] = React.useState<Board | null>(null)
-  React.useEffect(() => { get<Board>("/api/board").then(setB).catch(() => {}) }, [])
+  const reduce = useReducedMotion()
+  const [at, setAt] = React.useState<Date | null>(null)
+  const [now, setNow] = React.useState(Date.now())
+  const load = React.useCallback(() => get<Board>("/api/board").then(x => { setB(x); setAt(new Date()) }).catch(() => {}), [])
+  React.useEffect(() => { load(); const i = setInterval(() => setNow(Date.now()), 15000); return () => clearInterval(i) }, [load])
+  const stale = at ? now - at.getTime() > 60000 : false
 
   const features = [
     { icon: BadgeCheck, title: t("home.f1.t"), body: t("home.f1.b") },
@@ -34,7 +40,7 @@ export default function Home() {
         <div className="relative mx-auto max-w-3xl text-center">
           <BlurFade delay={0.05} inView>
             <p className="mx-auto mb-5 inline-flex items-center gap-2 rounded-full border border-accent/40 bg-accent/10 px-3 py-1 font-mono text-xs uppercase tracking-[0.18em] text-accent-bright">
-              <span className="size-1.5 animate-pulse rounded-full bg-accent-bright" /> {t("home.eyebrow")}
+              <span className="size-1.5 rounded-full bg-accent-bright" aria-hidden /> {t("home.eyebrow")}
             </p>
           </BlurFade>
           <BlurFade delay={0.12} inView>
@@ -53,16 +59,28 @@ export default function Home() {
           </BlurFade>
         </div>
 
+        {b && (
+          <BlurFade delay={0.32} inView>
+            <div className="mx-auto mt-10 flex max-w-3xl flex-wrap items-center justify-center gap-x-4 gap-y-2 rounded-xl border border-border bg-muted/60 px-4 py-2.5 text-sm" role="status">
+              {b.chain_ok
+                ? <span className="inline-flex items-center gap-1.5 font-semibold text-emerald-300"><CircleCheck className="size-4" aria-hidden />{t("board.chain_ok")}</span>
+                : <span className="inline-flex items-center gap-1.5 font-semibold text-red-300"><CircleX className="size-4" aria-hidden />{t("board.chain_bad", { i: b.chain_bad_index ?? "?" })}</span>}
+              <span className="text-muted-foreground">{t("home.live_head")} <span className="font-mono text-accent-bright">{b.head_hash.slice(0, 12)}…</span></span>
+              <span className={stale ? "text-amber-300" : "text-muted-foreground"}>{at && (stale ? t("home.live_stale", { t: at.toLocaleTimeString() }) : t("home.live_at", { t: at.toLocaleTimeString() }))}</span>
+              <button type="button" onClick={load} className="inline-flex min-h-9 items-center gap-1 rounded-lg px-2 font-semibold text-muted-foreground hover:bg-white/5 hover:text-foreground"><RefreshCw className="size-3.5" aria-hidden />{t("common.refresh")}</button>
+            </div>
+          </BlurFade>
+        )}
         <BlurFade delay={0.36} inView>
-          <div className="relative mx-auto mt-14 grid max-w-3xl grid-cols-3 overflow-hidden rounded-2xl border border-border bg-card/70 backdrop-blur">
-            <BorderBeam size={120} duration={9} colorFrom="#22d3ee" colorTo="#0891b2" />
+          <div className="relative mx-auto mt-6 grid max-w-3xl grid-cols-3 overflow-hidden rounded-2xl border border-border bg-card/70 backdrop-blur">
+            {!reduce && <BorderBeam size={120} duration={4} colorFrom="#22d3ee" colorTo="#0891b2" transition={{ repeat: 0 }} />}
             {[
               { n: b?.ring_sizes?.college ?? 0, l: t("home.stat_ring") },
               { n: b?.items.length ?? 0, l: t("home.stat_public") },
               { n: b?.chain_length ?? 0, l: t("home.stat_chain") },
             ].map((x, i) => (
               <div key={i} className={cn("p-5 text-center sm:p-6", i && "border-l border-border")}>
-                <p className="font-display text-3xl font-semibold text-foreground sm:text-4xl">
+                <p className="tabular font-display text-3xl font-semibold text-foreground sm:text-4xl">
                   {x.n > 0 ? <NumberTicker value={x.n} className="text-foreground" /> : "0"}
                 </p>
                 <p className="mt-1 text-xs text-muted-foreground sm:text-sm">{x.l}</p>
@@ -80,7 +98,7 @@ export default function Home() {
         </div>
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {features.map((f, i) => (
-            <BlurFade key={i} delay={0.05 * i} inView>
+            <BlurFade key={i} delay={0.04 * i} inView>
               <Card className="h-full transition-colors duration-200 hover:border-accent/40">
                 <f.icon className="mb-4 size-6 text-accent-bright" aria-hidden />
                 <h3 className="text-lg font-semibold">{f.title}</h3>

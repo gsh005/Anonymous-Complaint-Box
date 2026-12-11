@@ -336,5 +336,22 @@
  "status.actionable": "Actionable",
  "status.under_investigation": "Under investigation",
  "status.closed_upheld": "Upheld",
- "status.closed_not_upheld": "Not upheld"
+ "status.closed_not_upheld": "Not upheld",
+ "nav.key_short": "Key",
+ "reg.pw_weak": "Weak: use a longer passphrase",
+ "reg.pw_ok": "Okay",
+ "reg.pw_strong": "Strong",
+ "form.role_group": "Their role",
+ "form.start_over": "Start over",
+ "form.start_over_t": "Clear this draft?",
+ "form.start_over_b": "Every answer on this form will be erased. Nothing has been sent yet.",
+ "board.filter": "Filter by status",
+ "board.showing": "Showing {n} complaints",
+ "c.page_title": "Complaint details",
+ "com.filter": "Filter queue by status",
+ "com.confirm_t": "Close as “{s}”?",
+ "com.confirm_b": "This decision is final and is written to the public hash chain. It cannot be undone.",
+ "home.live_head": "Chain head",
+ "home.live_at": "checked {t}",
+ "home.live_stale": "last checked {t}, may be out of date"
 }

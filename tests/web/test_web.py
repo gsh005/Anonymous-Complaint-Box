@@ -61,10 +61,18 @@ def servers(tmp_path_factory):
 
 
 @pytest.fixture(scope="module")
-def page(servers):
-    app, desk = servers
+def browser():
     with pw.sync_playwright() as p:
         br = p.chromium.launch()
+        yield br
+        br.close()
+
+
+@pytest.fixture(scope="module")
+def page(servers, browser):
+    app, desk = servers
+    if True:
+        br = browser
         pg = br.new_page(accept_downloads=True)
         pg.outside = []
         pg.on("request", lambda r: pg.outside.append(r.url) if not r.url.startswith((app, desk, "blob:", "data:")) else None)
@@ -74,13 +82,13 @@ def page(servers):
         pg.get_by_role("button", name="Sign in at the desk").click()
         pg.get_by_role("button", name="Make my keys").click()
         pg.wait_for_selector("text=Protect and save your key file", timeout=120000)
-        pg.fill("#kp", "password1"); pg.fill("#kp2", "password1")
+        pg.fill("#kp", "password12"); pg.fill("#kp2", "password12")
         with pg.expect_download():
             pg.get_by_role("button", name="Encrypt and download").click()
         pg.get_by_role("button", name="Join the ring").click()
         pg.wait_for_selector("text=You are in the ring", timeout=30000)
         yield pg
-        br.close()
+        pg.close()
 
 
 def nav(pg, name):
@@ -132,3 +140,50 @@ def test_no_third_party_requests_and_no_cookies(page, servers):
     assert [c for c in page.context.cookies() if c["domain"] == "127.0.0.1" and str(app.split(":")[-1]) in c.get("path", "")] == []
     r = urllib.request.urlopen(app + "/api/board")
     assert r.headers.get("Set-Cookie") is None
+
+
+AXE = os.path.join(ROOT, "frontend/node_modules/axe-core/axe.min.js")
+
+
+@pytest.mark.skipif(not os.path.exists(AXE), reason="axe-core not installed (cd frontend && npm install)")
+@pytest.mark.parametrize("path", ["/", "/register", "/unlock", "/submit", "/board", "/verify", "/help", "/how", "/committee"])
+@pytest.mark.parametrize("width", [1440, 390])
+def test_axe_no_serious_violations(servers, browser, path, width):
+    """UI UX Pro Max §1 Accessibility (CRITICAL), checked with axe-core: WCAG 2.2 AA + best practice."""
+    app, _ = servers
+    if True:
+        pg = browser.new_page(viewport={"width": width, "height": 900}, reduced_motion="reduce")
+        pg.goto(app + path)
+        pg.wait_for_timeout(1200)
+        pg.evaluate(open(AXE).read() + ";0")      # CSP blocks inline <script>, so inject via eval
+        bad = pg.evaluate("""async () => (await axe.run(document, {runOnly: ['wcag2a','wcag2aa','wcag21aa','wcag22aa','best-practice']}))
+            .violations.filter(v => ['serious','critical'].includes(v.impact)).map(v => v.id + ': ' + v.nodes.map(n => n.target.join(' ')).join(', '))""")
+        overflow = pg.evaluate("document.documentElement.scrollWidth > window.innerWidth + 1")
+        pg.close()
+    assert bad == [], bad
+    assert not overflow, "horizontal scroll"
+
+
+def test_keyboard_dialog_and_route_focus(servers, browser):
+    """Trace drawer traps focus and closes on Escape, returning focus; route changes move focus to <main>."""
+    app, _ = servers
+    if True:
+        pg = browser.new_page()
+        pg.goto(app + "/")
+        opener = pg.get_by_role("button", name="Under the hood")
+        opener.focus(); pg.keyboard.press("Enter")
+        pg.wait_for_selector("[role=dialog]")
+        pg.wait_for_timeout(200)
+        assert pg.evaluate("document.activeElement.closest('[role=dialog]') !== null")
+        for _ in range(6):
+            pg.keyboard.press("Tab")
+        assert pg.evaluate("document.activeElement.closest('[role=dialog]') !== null")
+        pg.keyboard.press("Escape")
+        pg.wait_for_selector("[role=dialog]", state="detached")
+        assert pg.evaluate("document.activeElement.textContent.includes('Under the hood')")
+        pg.get_by_role("navigation", name="Main").get_by_role("link", name="Help").click()
+        pg.wait_for_selector("text=Get help now")
+        pg.wait_for_timeout(200)
+        assert pg.evaluate("document.activeElement.id") == "main"
+        assert pg.title().startswith("Get help")
+        pg.close()

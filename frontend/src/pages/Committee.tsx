@@ -2,7 +2,7 @@
 // server still sets no cookies. There is no unmask feature: identity is only ever volunteered.
 import * as React from "react"
 import { CalendarPlus, FileSearch, Fingerprint, Gavel, KeyRound, Lock, LogOut, MessageSquarePlus, RefreshCw, Vault } from "lucide-react"
-import { Badge, Button, Card, Input, Label, Mono, Notice, SectionTitle, Textarea } from "@/components/ui"
+import { Badge, Button, Card, ConfirmDialog, Field, Input, Label, Mono, Notice, PasswordInput, SectionTitle, Textarea } from "@/components/ui"
 import { StatusBadge, Progress } from "./Board"
 import { ApiError, explain, type Item } from "@/lib/api"
 import { useSession } from "@/lib/session"
@@ -11,6 +11,36 @@ import { cn } from "@/lib/utils"
 
 type QItem = Item & { priority: number | null; reasons: string[]; model_version: string | null; duplicate: boolean; corroborated: boolean; unendorsed: boolean; committee_only: Record<string, string> | null }
 const NEXT: Record<string, string[]> = { pending: ["under_investigation"], actionable: ["under_investigation"], under_investigation: ["closed_upheld", "closed_not_upheld"] }
+
+const ORDER = ["actionable", "pending", "under_investigation", "closed_upheld", "closed_not_upheld"]
+const BAR: Record<string, string> = { actionable: "bg-st-actionable", pending: "bg-st-pending", under_investigation: "bg-st-investigation", closed_upheld: "bg-st-upheld", closed_not_upheld: "bg-st-closed" }
+
+// Proportion of the queue by status: one stacked bar + labelled counts that double as filters and
+// as the text alternative (charts: chart-type, legend-visible, data-table, color-not-only).
+function StatusSummary({ items, sealed, filter, setFilter }: { items: QItem[]; sealed: number; filter: string; setFilter: (f: string) => void }) {
+  const { t } = useI18n()
+  const counts = ORDER.map(st => ({ st, n: items.filter(i => i.status === st).length }))
+  const total = items.length || 1
+  return (
+    <Card className="space-y-4">
+      <div className="flex h-3 overflow-hidden rounded-full bg-white/5" aria-hidden>
+        {counts.filter(c => c.n).map(c => <div key={c.st} className={cn(BAR[c.st], "h-full border-r-2 border-surface last:border-0")} style={{ width: `${(c.n / total) * 100}%` }} />)}
+      </div>
+      <div role="group" aria-label={t("com.filter")} className="flex flex-wrap gap-2">
+        <button type="button" aria-pressed={filter === "all"} onClick={() => setFilter("all")}
+          className={cn("min-h-10 rounded-xl border px-3 text-sm font-semibold", filter === "all" ? "border-accent-bright bg-accent/15 text-accent-bright" : "border-border-strong text-muted-foreground hover:text-foreground")}>
+          {t("board.all")} <span className="tabular ml-1 font-mono text-xs">{items.length}</span></button>
+        {counts.map(c => (
+          <button key={c.st} type="button" aria-pressed={filter === c.st} onClick={() => setFilter(c.st)} disabled={!c.n}
+            className={cn("inline-flex min-h-10 items-center gap-2 rounded-xl border px-3 text-sm font-semibold disabled:opacity-40",
+              filter === c.st ? "border-accent-bright bg-accent/15 text-accent-bright" : "border-border-strong text-muted-foreground hover:text-foreground")}>
+            <span aria-hidden className={cn("size-2.5 rounded-sm", BAR[c.st])} />{t(`status.${c.st}`)} <span className="tabular font-mono text-xs">{c.n}</span>
+          </button>))}
+        <span className="inline-flex min-h-10 items-center gap-2 px-2 text-sm text-muted-foreground"><Vault className="size-4" aria-hidden />{t("com.sealed")}: <span className="tabular font-mono">{sealed}</span></span>
+      </div>
+    </Card>
+  )
+}
 
 export default function Committee() {
   const s = useSession()
@@ -26,6 +56,8 @@ export default function Committee() {
   const [challenge, setChallenge] = React.useState<string | null>(null)
   const [proofText, setProofText] = React.useState("")
   const [idResult, setIdResult] = React.useState<{ match: boolean; public_key: string } | null>(null)
+  const [pendingDecision, setPendingDecision] = React.useState<{ id: string; status: string } | null>(null)
+  const [filter, setFilter] = React.useState("all")
 
   const call = React.useCallback(async (path: string, init: RequestInit = {}, a = auth) => {
     const r = await fetch(path, { ...init, credentials: "omit", headers: { ...(init.headers ?? {}), Authorization: `Basic ${a}` } })
@@ -55,8 +87,8 @@ export default function Committee() {
         {err && <Notice tone="danger">{err}</Notice>}
         <Card>
           <form className="space-y-4" onSubmit={signIn}>
-            <Label htmlFor="cpw" hint={s.config?.demo ? t("com.demo_pw") : undefined}><span className="font-semibold">{t("com.password")}</span>
-              <Input id="cpw" type="password" value={pw} onChange={e => setPw(e.target.value)} autoComplete="off" required /></Label>
+            <Field id="cpw" label={t("com.password")} hint={s.config?.demo ? t("com.demo_pw") : undefined}>
+              <PasswordInput value={pw} onChange={e => setPw(e.target.value)} autoComplete="current-password" required /></Field>
             <Button type="submit"><KeyRound className="size-4" /> {t("com.sign_in")}</Button>
           </form>
         </Card>
@@ -75,20 +107,23 @@ export default function Committee() {
       </div>
       {err && <Notice tone="danger">{err}</Notice>}
       {msg && <Notice tone="ok">{msg}</Notice>}
+      {q && <StatusSummary items={q.items} sealed={q.sealed} filter={filter} setFilter={setFilter} />}
       {q && (
         <div className="grid gap-4 md:grid-cols-3">
-          <Card><p className="text-sm text-muted-foreground">{t("com.in_queue")}</p><p className="font-display text-3xl font-semibold">{q.items.length}</p></Card>
-          <Card><p className="flex items-center gap-2 text-sm text-muted-foreground"><Vault className="size-4" />{t("com.sealed")}</p><p className="font-display text-3xl font-semibold">{q.sealed}</p><p className="text-xs text-muted-foreground">{t("com.sealed_d")}</p></Card>
-          <Card><p className="text-sm text-muted-foreground">{t("com.today")}</p><p className="font-display text-3xl font-semibold">{q.today}</p></Card>
+          <Card className="md:col-span-3 flex flex-wrap items-center gap-x-8 gap-y-2 py-4 text-sm text-muted-foreground">
+            <span>{t("com.today")}: <span className="tabular font-mono text-foreground">{q.today}</span></span>
+            <span>{t("com.sealed_d")}</span>
+            <span>{t("com.advisory")}</span>
+          </Card>
         </div>
       )}
 
       <div className="space-y-4">
-        {q?.items.map(it => (
+        {q?.items.filter(it => filter === "all" || it.status === filter).map(it => (
           <Card key={it.id} className={cn("space-y-4", it.status === "actionable" && "border-st-actionable/40")}>
             <div className="flex flex-wrap items-start gap-3">
               <div className="min-w-0 flex-1">
-                <p className="font-semibold">{t(`cat.${it.record.category}`)} · <span className="font-mono text-accent-bright">{it.record.target_id}</span></p>
+                <h2 className="font-sans text-base font-semibold tracking-normal">{t(`cat.${it.record.category}`)} · <span className="font-mono text-accent-bright">{it.record.target_id}</span></h2>
                 <p className="font-mono text-xs text-muted-foreground">{it.id} · filed {it.filed_day}</p>
               </div>
               <div className="flex flex-wrap gap-2">
@@ -111,8 +146,8 @@ export default function Committee() {
                 <Progress n={it.endorsements} k={s.config?.endorsement_k ?? 3} />
               </div>
               <div className="space-y-2 rounded-xl border border-border bg-muted/50 p-3">
-                <p className="text-sm font-semibold">{t("com.priority")} <span className="font-mono text-accent-bright">{it.priority == null ? "n/a" : it.priority.toFixed(2)}</span></p>
-                <div className="h-2 overflow-hidden rounded-full bg-white/10"><div className="h-full rounded-full bg-accent-bright" style={{ width: `${(it.priority ?? 0) * 100}%` }} /></div>
+                <p className="text-sm font-semibold">{t("com.priority")} <span className="tabular font-mono text-accent-bright">{it.priority == null ? "n/a" : it.priority.toFixed(2)}</span></p>
+                <div className="h-2 overflow-hidden rounded-full bg-white/10" role="meter" aria-label={t("com.priority")} aria-valuemin={0} aria-valuemax={1} aria-valuenow={it.priority ?? 0}><div className="h-full rounded-full bg-accent-bright" style={{ width: `${(it.priority ?? 0) * 100}%` }} /></div>
                 <ul className="list-disc space-y-0.5 pl-4 text-xs text-muted-foreground">{it.reasons.map((r, i) => <li key={i}>{r}</li>)}</ul>
                 <p className="font-mono text-[11px] text-muted-foreground">{it.model_version} · {t("com.advisory")}</p>
               </div>
@@ -127,13 +162,14 @@ export default function Committee() {
             <div className="flex flex-wrap gap-2 border-t border-border pt-4">
               {(NEXT[it.status] ?? []).map(st => (
                 <Button key={st} size="sm" variant={st === "closed_upheld" ? "default" : "secondary"} loading={busy === it.id + st}
-                  onClick={() => act(it.id + st, async () => { await call("/committee/api/status", json({ id: it.id, status: st })); return t("com.moved", { s: t(`status.${st}`) }) })}>
-                  <Gavel className="size-4" /> {t(`status.${st}`)}
+                  onClick={() => st.startsWith("closed") ? setPendingDecision({ id: it.id, status: st })
+                    : act(it.id + st, async () => { await call("/committee/api/status", json({ id: it.id, status: st })); return t("com.moved", { s: t(`status.${st}`) }) })}>
+                  <Gavel className="size-4" aria-hidden /> {t(`status.${st}`)}
                 </Button>))}
               {it.record.evidence_hash && (
-                <label className="inline-flex min-h-9 cursor-pointer items-center gap-2 rounded-xl border border-border-strong px-3 text-sm font-semibold hover:border-accent-bright">
+                <label className="inline-flex min-h-9 cursor-pointer items-center gap-2 rounded-xl border border-border-strong px-3 text-sm font-semibold hover:border-accent-bright focus-within:ring-2 focus-within:ring-accent-bright">
                   <FileSearch className="size-4" /> {t("com.check_ev")}
-                  <input type="file" className="sr-only" onChange={e => { const f = e.target.files?.[0]; if (!f) return
+                  <input type="file" className="sr-only" aria-label={t("com.check_ev")} onChange={e => { const f = e.target.files?.[0]; if (!f) return
                     act(it.id + "ev", async () => { const fd = new FormData(); fd.append("id", it.id); fd.append("evidence", f)
                       const r = await call("/committee/api/evidence", { method: "POST", body: fd }); return r.match ? t("com.ev_ok") : t("com.ev_bad") }) }} />
                 </label>)}
@@ -147,6 +183,11 @@ export default function Committee() {
         {q && q.items.length === 0 && <Card className="text-muted-foreground">{t("com.empty")}</Card>}
       </div>
 
+      <ConfirmDialog open={!!pendingDecision} onClose={() => setPendingDecision(null)}
+        title={pendingDecision ? t("com.confirm_t", { s: t(`status.${pendingDecision.status}`) }) : ""}
+        body={t("com.confirm_b")} confirm={pendingDecision ? t(`status.${pendingDecision.status}`) : ""}
+        tone={pendingDecision?.status === "closed_not_upheld" ? "destructive" : "default"}
+        onConfirm={() => { const d = pendingDecision!; act(d.id + d.status, async () => { await call("/committee/api/status", json(d)); return t("com.moved", { s: t(`status.${d.status}`) }) }) }} />
       <Card className="space-y-4">
         <h2 className="flex items-center gap-2 text-xl font-semibold"><Fingerprint className="size-5 text-accent-bright" /> {t("com.id_t")}</h2>
         <p className="text-muted-foreground">{t("com.id_b")}</p>

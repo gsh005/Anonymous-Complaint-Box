@@ -271,5 +271,19 @@
  "status.actionable": "कार्रवाई योग्य",
  "status.under_investigation": "जाँच जारी",
  "status.closed_upheld": "सही पाई गई",
- "status.closed_not_upheld": "सही नहीं पाई गई"
+ "status.closed_not_upheld": "सही नहीं पाई गई",
+ "nav.key_short": "कुंजी",
+ "reg.pw_weak": "कमज़ोर: लंबा पासफ़्रेज़ रखें",
+ "reg.pw_ok": "ठीक",
+ "reg.pw_strong": "मज़बूत",
+ "form.role_group": "उनकी भूमिका",
+ "form.start_over": "फिर से शुरू करें",
+ "form.start_over_t": "यह ड्राफ़्ट मिटाएँ?",
+ "form.start_over_b": "इस फ़ॉर्म के सभी जवाब मिट जाएँगे। अभी कुछ भी भेजा नहीं गया है।",
+ "board.filter": "स्थिति से फ़िल्टर करें",
+ "board.showing": "{n} शिकायतें दिख रही हैं",
+ "c.page_title": "शिकायत का विवरण",
+ "home.live_head": "शृंखला शीर्ष",
+ "home.live_at": "{t} पर जाँचा गया",
+ "home.live_stale": "आख़िरी जाँच {t}, पुराना हो सकता है"
 }

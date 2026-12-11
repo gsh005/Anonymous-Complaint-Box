@@ -2,7 +2,7 @@ import * as React from "react"
 import { Link } from "react-router-dom"
 import { motion } from "motion/react"
 import { CheckCircle2, Download, KeyRound, ShieldAlert, Sparkles, UserCheck, Users } from "lucide-react"
-import { Button, buttonVariants, Card, Input, Label, Notice, SectionTitle, Switch, Mono } from "@/components/ui"
+import { Button, buttonVariants, Card, Field, Input, Notice, PasswordInput, SectionTitle, Switch, Mono } from "@/components/ui"
 import { Steps } from "@/components/TracePanel"
 import { desk, explain, post, type TraceStep } from "@/lib/api"
 import { py } from "@/lib/py"
@@ -17,7 +17,7 @@ export function Stepper({ steps, at }: { steps: string[]; at: number }) {
         <li key={i} aria-current={i === at ? "step" : undefined}
           className={cn("flex items-center gap-2 rounded-full border px-3 py-1.5 text-sm font-semibold",
             i < at ? "border-emerald-400/40 text-emerald-300" : i === at ? "border-accent-bright bg-accent/15 text-accent-bright" : "border-border text-muted-foreground")}>
-          {i < at ? <CheckCircle2 className="size-4" /> : <span className="font-mono text-xs">{i + 1}</span>} {s}
+          {i < at ? <CheckCircle2 className="size-4" aria-label="done:" /> : <span className="font-mono text-xs" aria-hidden>{i + 1}</span>} {s}
         </li>
       ))}
     </ol>
@@ -31,6 +31,21 @@ export function download(obj: unknown, name: string) {
   a.download = name
   a.click()
   setTimeout(() => URL.revokeObjectURL(url), 1000)
+}
+
+// Rough strength meter: length and character variety (shown as text + bar, never colour alone)
+function PasswordStrength({ pw }: { pw: string }) {
+  const { t } = useI18n()
+  const variety = [/[a-z]/, /[A-Z]/, /\d/, /[^\w]/].filter(r => r.test(pw)).length
+  const score = Math.min(4, Math.floor(pw.length / 4) + (variety >= 3 ? 1 : 0) - (pw.length < 8 ? 2 : 0))
+  const level = score <= 1 ? 0 : score <= 2 ? 1 : 2
+  const names = [t("reg.pw_weak"), t("reg.pw_ok"), t("reg.pw_strong")]
+  return (
+    <div className="flex items-center gap-3" aria-live="polite">
+      <div className="flex flex-1 gap-1" aria-hidden>{[0, 1, 2].map(i => <span key={i} className={cn("h-1.5 flex-1 rounded-full", i <= level ? ["bg-red-400", "bg-amber-300", "bg-emerald-400"][level] : "bg-white/10")} />)}</div>
+      <span className="text-sm text-muted-foreground">{names[level]}</span>
+    </div>
+  )
 }
 
 export default function Register() {
@@ -49,6 +64,7 @@ export default function Register() {
   const [joinNow, setJoinNow] = React.useState(true)
   const [saved, setSaved] = React.useState(false)
   const [ringSize, setRingSize] = React.useState<number | null>(null)
+  const [fieldErr, setFieldErr] = React.useState<{ kp?: string; kp2?: string }>({})
   const deskUrl = s.config?.desk_url ?? "http://127.0.0.1:5001"
   const labels = [t("reg.s0"), t("reg.s1"), t("reg.s2"), t("reg.s3"), t("reg.s4")]
 
@@ -80,8 +96,9 @@ export default function Register() {
   })
 
   const saveFile = () => run(async () => {
-    if (kp.length < 8) throw new Error(t("reg.pw_short"))
-    if (kp !== kp2) throw new Error(t("reg.pw_mismatch"))
+    const fe = { kp: kp.length < 8 ? t("reg.pw_short") : undefined, kp2: kp.length >= 8 && kp !== kp2 ? t("reg.pw_mismatch") : undefined }
+    setFieldErr(fe)
+    if (fe.kp || fe.kp2) { document.getElementById(fe.kp ? "kp" : "kp2")?.focus(); return }
     const out = await py("exportKeyFile", { password: kp, keepPending: !joinNow })
     download(out.file, `complaint-box-key-${out.file.public_key.slice(2, 10)}.json`)
     s.addTrace("Key file encrypted", out.trace)
@@ -125,10 +142,10 @@ export default function Register() {
             <form className="space-y-5" onSubmit={e => { e.preventDefault(); signIn() }}>
               <div className="flex items-center gap-3"><UserCheck className="size-6 text-accent-bright" /><h2 className="text-xl font-semibold">{t("reg.desk_title")}</h2></div>
               <p className="text-muted-foreground">{t("reg.desk_body")}</p>
-              <Label htmlFor="usn" hint={t("reg.usn_hint")}><span className="font-semibold">USN</span>
-                <Input id="usn" value={usn} onChange={e => setUsn(e.target.value)} placeholder="USN001" autoComplete="off" required /></Label>
-              <Label htmlFor="pw"><span className="font-semibold">{t("reg.college_pw")}</span>
-                <Input id="pw" type="password" value={pw} onChange={e => setPw(e.target.value)} autoComplete="off" required /></Label>
+              <Field id="usn" label={<>USN <span className="text-red-300" aria-hidden>*</span></>} hint={t("reg.usn_hint")}>
+                <Input value={usn} onChange={e => setUsn(e.target.value.trim())} placeholder="USN001" autoComplete="username" autoCapitalize="characters" spellCheck={false} required /></Field>
+              <Field id="pw" label={<>{t("reg.college_pw")} <span className="text-red-300" aria-hidden>*</span></>}>
+                <PasswordInput value={pw} onChange={e => setPw(e.target.value)} autoComplete="current-password" required /></Field>
               {s.config?.demo && <p className="text-sm text-amber-300">{t("reg.demo_hint")}</p>}
               <Button type="submit" loading={busy}>{t("reg.sign_in")}</Button>
             </form>
@@ -139,7 +156,7 @@ export default function Register() {
           <Card className="space-y-5">
             <div className="flex items-center gap-3"><KeyRound className="size-6 text-accent-bright" /><h2 className="text-xl font-semibold">{t("reg.keys_title")}</h2></div>
             <p className="text-muted-foreground">{t("reg.keys_body")}</p>
-            {s.pyState !== "ready" && busy && <p className="text-sm text-muted-foreground">{t("common.loading_crypto")}</p>}
+            {s.pyState !== "ready" && <Notice tone="info" focus={false}><span className="inline-flex items-center gap-2"><span className="size-2 animate-pulse rounded-full bg-amber-300" aria-hidden />{t("common.loading_crypto")}</span></Notice>}
             {trace.length > 0 && <Steps steps={trace} animate />}
             <Button onClick={makeKeys} loading={busy}>{t("reg.make_keys")}</Button>
           </Card>
@@ -156,10 +173,11 @@ export default function Register() {
             {!saved ? (
               <form className="space-y-4" onSubmit={e => { e.preventDefault(); saveFile() }}>
                 <Notice tone="warn" title={t("reg.file_warn_t")}>{t("reg.file_warn_b")}</Notice>
-                <Label htmlFor="kp" hint={t("reg.kp_hint")}><span className="font-semibold">{t("reg.kp")}</span>
-                  <Input id="kp" type="password" minLength={8} value={kp} onChange={e => setKp(e.target.value)} autoComplete="new-password" required /></Label>
-                <Label htmlFor="kp2"><span className="font-semibold">{t("reg.kp2")}</span>
-                  <Input id="kp2" type="password" value={kp2} onChange={e => setKp2(e.target.value)} autoComplete="new-password" required /></Label>
+                <Field id="kp" label={t("reg.kp")} hint={t("reg.kp_hint")} error={fieldErr.kp}>
+                  <PasswordInput value={kp} onChange={e => { setKp(e.target.value); if (fieldErr.kp && e.target.value.length >= 8) setFieldErr({ ...fieldErr, kp: undefined }) }} autoComplete="new-password" required /></Field>
+                <Field id="kp2" label={t("reg.kp2")} error={fieldErr.kp2}>
+                  <PasswordInput value={kp2} onChange={e => { setKp2(e.target.value); if (fieldErr.kp2 && e.target.value === kp) setFieldErr({ ...fieldErr, kp2: undefined }) }} autoComplete="new-password" required /></Field>
+                {kp && <PasswordStrength pw={kp} />}
                 <Switch id="joinnow" checked={joinNow} onChange={setJoinNow} label={t("reg.join_now")} description={t("reg.join_now_d")} />
                 <Button type="submit" loading={busy}><Download className="size-4" /> {t("reg.save_file")}</Button>
               </form>

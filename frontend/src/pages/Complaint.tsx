@@ -1,7 +1,7 @@
 import * as React from "react"
 import { Link, useParams } from "react-router-dom"
 import { ArrowLeft, BadgeCheck, MessageCircleQuestion, Send } from "lucide-react"
-import { Button, Card, Input, Mono, Notice, Textarea } from "@/components/ui"
+import { Button, Card, Input, Mono, Notice, Skeleton, Textarea } from "@/components/ui"
 import { Steps } from "@/components/TracePanel"
 import { ComplaintCard } from "./Board"
 import { download } from "./Register"
@@ -40,12 +40,13 @@ export default function ComplaintPage() {
   }
 
   if (err && !it) return <Notice tone="danger" title={t("common.error")}>{err}</Notice>
-  if (!it) return <p className="text-muted-foreground">{t("common.loading")}</p>
+  if (!it) return <div className="mx-auto max-w-3xl space-y-4" aria-busy="true"><Skeleton className="h-5 w-24" /><Skeleton className="h-60" /><Skeleton className="h-40" /></div>
   const k = s.config?.endorsement_k ?? 3
 
   return (
     <div className="mx-auto max-w-3xl space-y-6">
-      <Link to="/board" className="inline-flex items-center gap-1 text-sm font-semibold text-muted-foreground hover:text-foreground"><ArrowLeft className="size-4" /> {t("nav.board")}</Link>
+      <nav aria-label="Breadcrumb"><Link to="/board" className="inline-flex min-h-11 items-center gap-1 text-sm font-semibold text-muted-foreground hover:text-foreground"><ArrowLeft className="size-4" aria-hidden /> {t("nav.board")}</Link></nav>
+      <h1 className="sr-only">{t("c.page_title")}</h1>
       <ComplaintCard it={it} k={k} mine={mine} busy={busy}
         onEndorse={s.publicKey ? () => act(async () => { const r = await endorse(it.id, s.addTrace); setMsg(t("board.endorsed", { n: r.endorsements })); await load() }) : undefined} />
       {err && <Notice tone="danger">{err}</Notice>}

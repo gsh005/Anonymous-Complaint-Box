@@ -46,7 +46,9 @@
 }
 
 @layer base {
-  html { color-scheme: dark; }
+  html { color-scheme: dark; scroll-padding-top: 5.5rem; }
+  button, a, [role="button"], input, select, textarea, label { touch-action: manipulation; }
+  .tabular { font-variant-numeric: tabular-nums; }
   body {
     @apply bg-background text-foreground font-sans antialiased;
     font-size: 17px;

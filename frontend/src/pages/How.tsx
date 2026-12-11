@@ -1,7 +1,8 @@
 // "Under the hood": how every key is created, where it lives and what crosses the network.
 import * as React from "react"
-import { Building2, Cpu, Database, Eye, FlaskConical, Gavel, KeyRound, Laptop, Link2, Lock, Play, ScrollText, ShieldCheck, Stamp, Users } from "lucide-react"
+import { Building2, Cpu, Pause, RotateCcw, Database, Eye, FlaskConical, Gavel, KeyRound, Laptop, Link2, Lock, Play, ScrollText, ShieldCheck, Stamp, Users } from "lucide-react"
 import { AnimatedBeam } from "@/components/magicui/animated-beam"
+import { useReducedMotion } from "motion/react"
 import { BorderBeam } from "@/components/magicui/border-beam"
 import { Badge, Button, Card, Mono, Notice, SectionTitle } from "@/components/ui"
 import { explain, get } from "@/lib/api"
@@ -27,9 +28,20 @@ function FlowDiagram() {
   const srv = React.useRef<HTMLDivElement>(null)
   const board = React.useRef<HTMLDivElement>(null)
   const com = React.useRef<HTMLDivElement>(null)
-  const beam = { gradientStartColor: "#22d3ee", gradientStopColor: "#0891b2", pathColor: "#94a3b8", pathOpacity: 0.25 }
+  const reduce = useReducedMotion()
+  const [run, setRun] = React.useState(0)            // bump to replay
+  const [playing, setPlaying] = React.useState(!reduce)
+  // Motion conveys direction of data flow, plays twice then stops, and can be paused (auto-rotation-controls, WCAG 2.2.2)
+  const beam = { gradientStartColor: playing ? "#22d3ee" : "transparent", gradientStopColor: playing ? "#0891b2" : "transparent", pathColor: "#94a3b8", pathOpacity: 0.3, repeat: 1, repeatDelay: 0.5 }
   return (
-    <div ref={box} className="relative flex h-[30rem] w-full items-center justify-between overflow-hidden rounded-2xl border border-border bg-muted/40 p-4 sm:p-10">
+    <div className="space-y-2">
+    <div className="flex justify-end">
+      {playing
+        ? <button type="button" onClick={() => setPlaying(false)} className="inline-flex min-h-11 items-center gap-2 rounded-xl px-3 text-sm font-semibold text-muted-foreground hover:bg-white/5 hover:text-foreground"><Pause className="size-4" aria-hidden /> Pause animation</button>
+        : <button type="button" onClick={() => { setPlaying(true); setRun(r => r + 1) }} className="inline-flex min-h-11 items-center gap-2 rounded-xl px-3 text-sm font-semibold text-muted-foreground hover:bg-white/5 hover:text-foreground"><RotateCcw className="size-4" aria-hidden /> Play data flow</button>}
+    </div>
+    <div ref={box} key={run} role="img" aria-label="Data flow: your browser exchanges a blinded token with the desk, sends public keys and signed complaints to the complaint server, which publishes to the public board and serves the committee. The list below describes each arrow."
+      className="relative flex h-[30rem] w-full items-center justify-between overflow-hidden rounded-2xl border border-border bg-muted/40 p-4 sm:p-10">
       <div className="flex h-full flex-col justify-between">
         <Node ref={desk} icon={Stamp} title="Desk server" sub="checks USN once · blind-signs a token" />
         <Node ref={com} icon={Gavel} title="Committee" sub="reads queue · decrypts committee-only" />
@@ -45,6 +57,7 @@ function FlowDiagram() {
       <AnimatedBeam containerRef={box} fromRef={srv} toRef={board} {...beam} duration={3} delay={1.5} />
       <AnimatedBeam containerRef={box} fromRef={board} toRef={dev} curvature={40} {...beam} duration={4} delay={2.5} reverse />
       <AnimatedBeam containerRef={box} fromRef={srv} toRef={com} curvature={60} {...beam} duration={5} delay={3} />
+    </div>
     </div>
   )
 }
@@ -73,6 +86,7 @@ const KEYS = [
 
 export default function How() {
   const s = useSession()
+  const reduce = useReducedMotion()
   const { t } = useI18n()
   const [pg, setPg] = React.useState<any>(null)
   const [busy, setBusy] = React.useState(false)
@@ -127,7 +141,7 @@ export default function How() {
         {err && <Notice tone="danger">{err}</Notice>}
         {pg && (
           <Card className="relative space-y-5 overflow-hidden">
-            <BorderBeam size={140} duration={10} colorFrom="#22d3ee" colorTo="#a78bfa" />
+            {!reduce && <BorderBeam size={140} duration={4} colorFrom="#22d3ee" colorTo="#a78bfa" transition={{ repeat: 0 }} />}
             <div className="grid gap-5 lg:grid-cols-2">
               <div className="space-y-2">
                 <p className="font-semibold">{t("how.pg_ring")}</p>

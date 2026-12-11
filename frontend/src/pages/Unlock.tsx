@@ -1,7 +1,7 @@
 import * as React from "react"
 import { Link, useNavigate } from "react-router-dom"
 import { FileKey2, Users } from "lucide-react"
-import { Button, buttonVariants, Card, Input, Label, Notice, SectionTitle } from "@/components/ui"
+import { Button, buttonVariants, Card, Field, Notice, PasswordInput, SectionTitle } from "@/components/ui"
 import { Steps } from "@/components/TracePanel"
 import { explain, get, post, type TraceStep } from "@/lib/api"
 import { py } from "@/lib/py"
@@ -66,14 +66,15 @@ export default function Unlock() {
       ) : (
         <Card>
           <form className="space-y-5" onSubmit={unlock}>
-            <label htmlFor="kf" className="flex cursor-pointer flex-col items-center gap-3 rounded-2xl border-2 border-dashed border-border-strong bg-muted/50 p-8 text-center transition-colors hover:border-accent-bright">
-              <FileKey2 className="size-8 text-accent-bright" />
+            <label htmlFor="kf" className="flex cursor-pointer flex-col items-center gap-3 rounded-2xl border-2 border-dashed border-border-strong bg-muted/50 p-8 text-center transition-colors duration-200 hover:border-accent-bright focus-within:border-accent-bright focus-within:ring-2 focus-within:ring-accent-bright"
+              onDragOver={e => e.preventDefault()} onDrop={e => { e.preventDefault(); onFile(e.dataTransfer.files?.[0]) }}>
+              <FileKey2 className="size-8 text-accent-bright" aria-hidden />
               <span className="font-semibold">{name || t("unlock.choose")}</span>
               <span className="text-sm text-muted-foreground">{t("unlock.choose_hint")}</span>
               <input id="kf" type="file" accept="application/json,.json" className="sr-only" onChange={e => onFile(e.target.files?.[0])} />
             </label>
-            <Label htmlFor="kpw"><span className="font-semibold">{t("reg.kp")}</span>
-              <Input id="kpw" type="password" value={pw} onChange={e => setPw(e.target.value)} autoComplete="current-password" required /></Label>
+            <Field id="kpw" label={t("reg.kp")}>
+              <PasswordInput value={pw} onChange={e => setPw(e.target.value)} autoComplete="current-password" required /></Field>
             <Button type="submit" loading={busy} disabled={!file}>{t("unlock.open")}</Button>
             <p className="text-sm text-muted-foreground">{t("unlock.no_key")} <Link to="/register" className="font-semibold text-accent-bright underline-offset-4 hover:underline">{t("home.cta_join")}</Link></p>
           </form>
