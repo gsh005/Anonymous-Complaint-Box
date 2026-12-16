@@ -353,5 +353,8 @@
  "com.confirm_b": "This decision is final and is written to the public hash chain. It cannot be undone.",
  "home.live_head": "Chain head",
  "home.live_at": "checked {t}",
- "home.live_stale": "last checked {t}, may be out of date"
+ "home.live_stale": "last checked {t}, may be out of date",
+ "nav.logs": "Server log",
+ "app.waking": "The server is waking up (free hosting sleeps when idle). This takes up to a minute; the page will connect by itself.",
+ "app.connecting": "Connecting to the server…"
 }

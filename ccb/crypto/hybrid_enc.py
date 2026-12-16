@@ -20,6 +20,14 @@ def committee_keygen() -> tuple[int, Point]:
     return d, scalar_mult(d, G)
 
 
+def committee_key_from_seed(seed: bytes) -> int:
+    """Re-derive the committee private key from a secret seed (env var on hosts without a disk)."""
+    import hashlib, hmac
+    if len(seed) < 32:
+        raise ValueError("seed must be at least 32 bytes")
+    return int.from_bytes(hmac.new(seed, b"CCB-COMMITTEE-KEY", hashlib.sha512).digest(), "big") % (N_ORDER - 1) + 1
+
+
 def ecdh_secret(priv: int, pub: Point) -> bytes:
     S = scalar_mult(priv, pub)
     if S.x is None:

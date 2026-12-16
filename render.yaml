@@ -1,0 +1,52 @@
+# Render Blueprint: the two backend servers (desk + complaint server), on separate services.
+# Deploy: Render dashboard → New → Blueprint → pick this repo. The frontend is on Vercel (vercel.json).
+#
+# Free plan has no persistent disk: keys are re-derived from the generated *_SEED secrets on every start
+# (so they never change), but the SQLite data (ring, complaints, chain) resets when the service sleeps
+# after ~15 minutes idle or is redeployed. Fine for demos; see docs/DEPLOY.md for a persistent setup.
+services:
+  - type: web
+    name: anon-complaint-box-desk
+    runtime: python
+    plan: free
+    region: singapore
+    buildCommand: pip install -r requirements-server.txt
+    startCommand: gunicorn -c deploy/gunicorn.conf.py -b 0.0.0.0:$PORT "ccb.server.desk_app:production_app()"
+    healthCheckPath: /healthz
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
+      - key: DEMO_MODE
+        value: "1"
+      - key: CCB_DATA_DIR
+        value: /tmp/ccb-desk
+      - key: SECURE_COOKIES
+        value: "1"
+      - key: DESK_KEY_SEED
+        generateValue: true
+
+  - type: web
+    name: anon-complaint-box-api
+    runtime: python
+    plan: free
+    region: singapore
+    buildCommand: pip install -r requirements-server.txt
+    startCommand: gunicorn -c deploy/gunicorn.conf.py -b 0.0.0.0:$PORT "ccb.server.complaint_app:production_app()"
+    healthCheckPath: /healthz
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
+      - key: DEMO_MODE
+        value: "1"
+      - key: SERVER_LOG
+        value: "1"
+      - key: CCB_DATA_DIR
+        value: /tmp/ccb-box
+      - key: DESK_ORIGIN
+        value: ""            # the desk is reached through the frontend's own origin (Vercel rewrite)
+      - key: DESK_PUBKEY_URL
+        value: https://anon-complaint-box-desk.onrender.com
+      - key: COMMITTEE_KEY_SEED
+        generateValue: true
+      - key: COMMITTEE_PASSWORD
+        value: committee     # demo only: change it in the Render dashboard for anything real

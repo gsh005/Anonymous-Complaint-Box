@@ -59,6 +59,10 @@ def create_desk_app(pub, priv, db=":memory:", users=USERS, app_origin=None, secu
     def bad(code, detail, status=400):
         return jsonify(error=code, detail=detail), status
 
+    @app.get("/healthz")
+    def healthz():
+        return jsonify(ok=True)
+
     @app.post("/desk/login")
     def login():
         d = request.get_json(silent=True) or {}
@@ -98,8 +102,15 @@ def create_desk_app(pub, priv, db=":memory:", users=USERS, app_origin=None, secu
 
 
 def production_app():
+    """WSGI entry point. With DESK_KEY_SEED set (≥32 random bytes), the RSA key is re-derived from it on
+    every start, for hosts without a persistent disk; otherwise it lives in CCB_DATA_DIR."""
     logging.getLogger("werkzeug").disabled = True
-    pub, priv = load_or_create_desk_keys(C.DATA_DIR)
+    seed = os.getenv("DESK_KEY_SEED")
+    if seed:
+        pub, priv = blind.desk_keygen_from_seed(seed.encode())
+        os.makedirs(C.DATA_DIR, exist_ok=True)
+    else:
+        pub, priv = load_or_create_desk_keys(C.DATA_DIR)
     return create_desk_app(pub, priv, os.path.join(C.DATA_DIR, "desk.db"),
                            secure_cookie=os.getenv("SECURE_COOKIES") == "1")
 

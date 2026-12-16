@@ -21,10 +21,11 @@ const Verify = React.lazy(() => import("@/pages/Verify"))
 const Help = React.lazy(() => import("@/pages/Help"))
 const How = React.lazy(() => import("@/pages/How"))
 const Committee = React.lazy(() => import("@/pages/Committee"))
+const Logs = React.lazy(() => import("@/pages/Logs"))
 
 const TITLES: Record<string, string> = {
   "/": "Speak up without giving your name", "/register": "Join", "/unlock": "Open your key", "/submit": "File a complaint",
-  "/board": "Public board", "/mine": "Filed by me", "/verify": "Verify the log", "/help": "Get help", "/how": "Under the hood", "/committee": "Committee",
+  "/board": "Public board", "/mine": "Filed by me", "/verify": "Verify the log", "/help": "Get help", "/how": "Under the hood", "/committee": "Committee", "/logs": "Server log",
 }
 
 function PageSkeleton() {
@@ -52,6 +53,7 @@ const NAV = [
   { to: "/submit", key: "nav.submit" },
   { to: "/how", key: "nav.how" },
   { to: "/verify", key: "nav.verify" },
+  { to: "/logs", key: "nav.logs" },
   { to: "/help", key: "nav.help" },
 ]
 
@@ -165,6 +167,11 @@ export default function App() {
         </AnimatePresence>
       </header>
 
+      {s.backend !== "up" && (
+        <div role="status" className={cn("border-b px-4 py-2 text-center text-sm", s.backend === "waking" ? "border-amber-400/40 bg-amber-400/10 text-amber-200" : "border-border bg-muted text-muted-foreground")}>
+          {s.backend === "waking" ? t("app.waking") : t("app.connecting")}
+        </div>
+      )}
       <main id="main" tabIndex={-1} className={cn("mx-auto px-4 pb-28 pt-8 outline-none sm:pt-12", committee ? "max-w-[1400px]" : "max-w-6xl")}>
         <React.Suspense fallback={<PageSkeleton />}>
         <Routes>
@@ -179,6 +186,7 @@ export default function App() {
           <Route path="/help" element={<Help />} />
           <Route path="/how" element={<How />} />
           <Route path="/committee" element={<Committee />} />
+          <Route path="/logs" element={<Logs />} />
           <Route path="*" element={<Home />} />
         </Routes>
         </React.Suspense>

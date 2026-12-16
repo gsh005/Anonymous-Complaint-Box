@@ -24,10 +24,15 @@ Open http://127.0.0.1:5000.
 4. **Verify** re-checks the whole hash chain in your browser. **Committee** (password `committee`)
    shows the queue, decrypted committee-only answers, evidence checks, follow-ups and self-identification.
 
+## Live deployment
+
+The frontend is on Vercel and the two servers are on Render (`vercel.json`, `render.yaml`); see
+[`docs/DEPLOY.md`](docs/DEPLOY.md). The **Server log** page (`/logs`) shows what the backend checks for each request.
+
 ## Test
 
 ```bash
-python -m pytest                 # 50 tests: crypto, server, attacks, ML, browser + axe accessibility (Playwright)
+python -m pytest                 # 56 tests: crypto, server, attacks, ML, browser + axe accessibility (Playwright)
 python attacks/run_all.py        # each attack script prints PASS when rejected
 python -m bench.bench_lsag       # bench/results.csv + bench/lsag_timing.png
 python -m ccb.ml.train           # rebuilds the synthetic dataset, model and ccb/ml/data/report.md
@@ -37,6 +42,7 @@ python -m ccb.ml.train           # rebuilds the synthetic dataset, model and ccb
 
 - [`docs/GUIDE.md`](docs/GUIDE.md): how everything works: every key and how it is made, each request
   on the wire, the server set-up (local, systemd + nginx, Docker), configuration and the demo script.
+- [`docs/DEPLOY.md`](docs/DEPLOY.md): Vercel + Render deployment, environment variables, what resets on the free plan.
 - [`docs/decisions.md`](docs/decisions.md): where and why this build departs from `PROJECT_SPEC.md`.
 - [`docs/design.md`](docs/design.md): the UI design system (UI UX Pro Max) and components (21st.dev / Magic UI).
 - [`docs/ui-audit.md`](docs/ui-audit.md): audit against UI UX Pro Max rules, with 26 findings and fixes.

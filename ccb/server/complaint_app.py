@@ -24,12 +24,13 @@ from ..client_core import record_message, complaint_contexts, endorse_message, f
 from . import policy, verifier
 from .db import DB, Err
 from .directory import TARGETS
+from .events import ServerLog, enabled_default
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))          # .../ccb
 DIST = os.path.join(ROOT, "web", "dist")
 PY_FILES = {"ccb/__init__.py", "ccb/client_core.py", "ccb/crypto/__init__.py", "ccb/crypto/curve.py",
             "ccb/crypto/lsag.py", "ccb/crypto/blind.py", "ccb/crypto/chain.py", "ccb/crypto/encoding.py"}
-SPA_ROUTES = ("/", "/register", "/unlock", "/submit", "/board", "/verify", "/help", "/how", "/committee", "/mine")
+SPA_ROUTES = ("/", "/register", "/unlock", "/submit", "/board", "/verify", "/help", "/how", "/committee", "/mine", "/logs")
 STATUS_ORDER = {"actionable": 0, "pending": 1, "under_investigation": 2, "closed_upheld": 3, "closed_not_upheld": 4}
 
 
@@ -46,7 +47,20 @@ def create_app(db=":memory:", desk_pub=None, today=dt.date.today, committee_priv
     if committee_priv is None:
         committee_priv, _ = hybrid_enc.committee_keygen()
     committee_pub_hex = curve.point_to_hex(curve.scalar_mult(committee_priv, curve.G))
-    desk_origin = desk_origin or os.getenv("DESK_ORIGIN", "http://127.0.0.1:5001")
+    if desk_origin is None:
+        desk_origin = os.getenv("DESK_ORIGIN", "http://127.0.0.1:5001")   # "" = desk proxied on the same origin
+    slog = ServerLog(enabled_default(demo))
+    app.slog = slog
+    _desk = {"pub": desk_pub}
+
+    def get_desk_pub():
+        """desk_pub may be a dict, or a callable that fetches it (e.g. from the desk's /desk/pubkey)."""
+        if callable(_desk["pub"]):
+            got = _desk["pub"]()
+            if got is None:
+                raise Err("desk_unavailable", "the registration desk is not reachable yet, try again in a minute", 503)
+            _desk["pub"] = got
+        return _desk["pub"]
     clock = {"offset": 0}
     models_dir = os.path.abspath(os.path.join(C.DATA_DIR, "models"))
 
@@ -77,7 +91,7 @@ def create_app(db=":memory:", desk_pub=None, today=dt.date.today, committee_priv
         resp.headers["Permissions-Policy"] = "camera=(), geolocation=(), interest-cohort=()"
         resp.headers["Content-Security-Policy"] = (
             "default-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'unsafe-eval'; worker-src 'self' blob:; "
-            f"connect-src 'self' {desk_origin}; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; "
+            f"connect-src 'self' {desk_origin}".rstrip() + "; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; "
             "font-src 'self'; media-src 'self' blob:; frame-ancestors 'none'; base-uri 'none'; form-action 'self'")
         if request.path.startswith("/api/"):
             resp.headers["Cache-Control"] = "no-store"
@@ -122,6 +136,16 @@ def create_app(db=":memory:", desk_pub=None, today=dt.date.today, committee_priv
             abort(404)
         return send_from_directory(models_dir, name, mimetype="application/gzip")
 
+    @app.get("/healthz")
+    def healthz():
+        return jsonify(ok=True)
+
+    @app.get("/api/server-log")
+    def server_log():
+        """Demo log of what the server checked (see events.py). Empty when disabled."""
+        after = request.args.get("after", "0")
+        return jsonify(enabled=slog.enabled, events=slog.since(int(after) if after.isdigit() else 0))
+
     @app.get("/api/targets")
     def targets():
         return jsonify(TARGETS)
@@ -164,17 +188,27 @@ def create_app(db=":memory:", desk_pub=None, today=dt.date.today, committee_priv
         except ValueError:
             raise Err("bad_public_key")
         t = bytes.fromhex(tok)
-        with store.lock:
-            if not blind.verify_token(t, int(ts), desk_pub):
-                raise Err("bad_token")
-            if store.one("select 1 from token where t=?", tok):
-                raise Err("token_used")
-            if store.one("select 1 from ring where pk=?", pk):
-                raise Err("key_exists")
-            if len(store.ring_hex()) >= C.MAX_RING_SIZE:
-                raise Err("ring_full")
-            store.run("insert into token values(?)", tok)
-            store.run("insert into ring values(?)", pk)
+        ev = slog.event("register", day()).ref(pk[:20] + "…")
+        try:
+            with store.lock:
+                if not blind.verify_token(t, int(ts), get_desk_pub()):
+                    raise Err("bad_token")
+                ev.step("desk token signature", "s^e mod N == FDH(t) with the desk's public key")
+                if store.one("select 1 from token where t=?", tok):
+                    raise Err("token_used")
+                ev.step("token unused", f"t = {tok[:16]}…")
+                if store.one("select 1 from ring where pk=?", pk):
+                    raise Err("key_exists")
+                if len(store.ring_hex()) >= C.MAX_RING_SIZE:
+                    raise Err("ring_full")
+                store.run("insert into token values(?)", tok)
+                store.run("insert into ring values(?)", pk)
+                ev.step("joined ring", f"ring size {len(store.ring_hex())}, new ring hash {current_ring_hash()[:16]}…")
+        except Err as e:
+            ev.fail(e.code, {"bad_token": "desk token signature", "token_used": "token unused",
+                             "key_exists": "key not already in ring", "ring_full": "ring has room"}.get(e.code, "check"))
+            raise
+        ev.done()
         return jsonify(ok=True, ring_size=len(store.ring_hex()), ring_hash=current_ring_hash())
 
     # ------------------------------------------------------------------ complaints (spec 7.2)
@@ -182,24 +216,39 @@ def create_app(db=":memory:", desk_pub=None, today=dt.date.today, committee_priv
     def submit():
         d = body()
         r, sig = d.get("complaint"), d.get("signature")
-        verifier.validate_record(r)                                            # 1
+        ev = slog.event("complaint", day())
+        def chk(name, detail, fn):
+            try:
+                out = fn()
+            except Err as e:
+                ev.fail(e.code, name)
+                raise
+            ev.step(name, detail)
+            return out
+        chk("1 size + schema", "fields, enums, hex formats, text ≤ 4000", lambda: verifier.validate_record(r))
         msg, cid = record_message(r)
+        ev.ref(cid)
         ctx = complaint_contexts(r, cid)
-        verifier.validate_signature_shape(sig, ctx)                            # 3 (shape before maths)
+        chk("3 signature shape", f"{len(ctx)} key images present and on the curve", lambda: verifier.validate_signature_shape(sig, ctx))
         today = day()
         with store.lock:
-            ring = verifier.check_ring_and_verify(msg, sig, ctx, store.ring_hex(), min_ring)   # 2
-            verifier.check_round(r, today)                                     # 4
-            if store.one("select 1 from complaint where id=? or json_extract(record,'$.nonce')=?", cid, r["nonce"]):
-                raise Err("replay")
+            ring = chk("2 ring hash", "signature's ring_hash equals the published ring; ring ≥ minimum size",
+                       lambda: verifier.check_ring_and_verify(msg, sig, ctx, store.ring_hex(), min_ring))
+            chk("4 round + day", f"round {r['round_id']}, day {r['timestamp_day']}", lambda: verifier.check_round(r, today))
+            def replay():
+                if store.one("select 1 from complaint where id=? or json_extract(record,'$.nonce')=?", cid, r["nonce"]):
+                    raise Err("replay")
+            chk("4b replay", "complaint id and nonce not seen before", replay)
             im = sig["key_images"]
-            if store.seen(ctx[0], im[ctx[0]]):                                 # 5
-                raise Err("duplicate_round")
-            if store.seen(ctx[1], im[ctx[1]]):
-                raise Err("duplicate_target")
-            verifier.verify(msg, sig, ctx, ring)                               # 6
+            def dup(i, code):
+                if store.seen(ctx[i], im[ctx[i]]):
+                    raise Err(code)
+            chk("5 round key image", f"{ctx[0]} → {im[ctx[0]][:18]}… is new", lambda: dup(0, "duplicate_round"))
+            chk("5 target key image", f"{ctx[1]} → {im[ctx[1]][:18]}… is new", lambda: dup(1, "duplicate_target"))
+            chk("6 LSAG verify", f"ring of {len(ring)} keys, {len(ctx)} contexts: the loop closes at c0", lambda: verifier.verify(msg, sig, ctx, ring))
             for c in ctx:                                                      # 7
                 store.add_image(c, im[c])
+            ev.step("7 store key images", ", ".join(c.split(":")[0] for c in ctx))
             pr, reasons, mv, dup = None, [], None, 0
             plain = {k: v for k, v in r.items() if k != "committee_only"}
             plain["has_committee_only"] = bool(r.get("committee_only"))
@@ -207,6 +256,7 @@ def create_app(db=":memory:", desk_pub=None, today=dt.date.today, committee_priv
                 from ..ml.model import score
                 s = score(plain)
                 pr, reasons, mv = s["priority"], s["reasons"], s["model_version"]
+                ev.step("ML priority (advisory)", f"{pr:.2f} via {mv}")
             except Exception:
                 pass
             try:
@@ -214,14 +264,20 @@ def create_app(db=":memory:", desk_pub=None, today=dt.date.today, committee_priv
                 recent = [json.loads(x) for (x,) in store.all(
                     "select record from complaint where json_extract(record,'$.round_id')=?", r["round_id"])]
                 dup = int(is_near_duplicate(plain, [{k: v for k, v in x.items() if k != "committee_only"} for x in recent]))
+                ev.step("near-duplicate text", "flagged for the committee" if dup else "none", ok=True)
             except Exception:
                 pass
             st = "escrowed" if r["escrow"] else "pending"
             store.run("insert into complaint(id,record,sig,status,priority,reasons,model_version,duplicate) values(?,?,?,?,?,?,?,?)",
                       cid, json.dumps(r, ensure_ascii=False), json.dumps(sig), st, pr, json.dumps(reasons), mv, dup)
             seq = store.append("complaint", cid, r, sig, today)
-            if cid in policy.release_escrow(store, r, today) or st == "pending":
+            ev.step("8 hash chain", f"entry #{seq} → {store.head()['hash'][:16]}…")
+            released = policy.release_escrow(store, r, today)
+            if released:
+                ev.step("escrow", f"released {len(released)} sealed complaint(s) for this target")
+            if cid in released or st == "pending":
                 st = store.one("select status from complaint where id=?", cid)[0]
+        ev.done(f"accepted → {st}")
         return jsonify(complaint_id=cid, status=st, chain_seq=seq)
 
     @app.post("/api/complaints/<cid>/endorse")
@@ -237,14 +293,25 @@ def create_app(db=":memory:", desk_pub=None, today=dt.date.today, committee_priv
                 raise Err("not_found", status=404)
             if row[0].startswith("closed"):
                 raise Err("closed")
-            if store.seen(c, sig["key_images"][c]):
-                raise Err("duplicate_endorsement")
-            msg = endorse_message(cid)
-            ring = verifier.check_ring_and_verify(msg, sig, [c], store.ring_hex(), min_ring)
-            verifier.verify(msg, sig, [c], ring)
+            ev = slog.event("endorsement", day()).ref(cid)
+            try:
+                if store.seen(c, sig["key_images"][c]):
+                    raise Err("duplicate_endorsement")
+                ev.step("endorse key image is new", f"{c} → {sig['key_images'][c][:18]}… (the author's own image is already stored)")
+                msg = endorse_message(cid)
+                ring = verifier.check_ring_and_verify(msg, sig, [c], store.ring_hex(), min_ring)
+                ev.step("ring hash", f"{len(ring)} keys")
+                verifier.verify(msg, sig, [c], ring)
+                ev.step("LSAG verify", "valid")
+            except Err as e:
+                ev.fail(e.code, {"duplicate_endorsement": "endorse key image is new", "ring_mismatch": "ring hash",
+                                 "ring_too_small": "ring hash", "bad_signature": "LSAG verify"}.get(e.code, "check"))
+                raise
             store.add_image(c, sig["key_images"][c])
-            store.append("endorsement", cid, {"complaint_id": cid}, sig, day())
+            seq = store.append("endorsement", cid, {"complaint_id": cid}, sig, day())
             st = policy.refresh(store, cid, day())
+            ev.step("hash chain", f"entry #{seq}; {store.endorsements(cid)} endorsement(s), status {st}")
+            ev.done()
         return jsonify(endorsements=store.endorsements(cid), status=st)
 
     def item(cid, rec, st, full=False):
@@ -328,12 +395,15 @@ def create_app(db=":memory:", desk_pub=None, today=dt.date.today, committee_priv
             if not row or not store.one("select 1 from followup where q_id=? and complaint_id=?", q_id, cid):
                 raise Err("not_found", status=404)
             if sig["key_images"][c] != json.loads(row[0])["key_images"][c]:
+                slog.event("follow-up answer", day()).ref(cid).fail("not_author", "author key image matches")
                 raise Err("not_author", "only the author of this complaint can answer")
             msg = followup_message(cid, q_id, text)
             ring = verifier.check_ring_and_verify(msg, sig, [c], store.ring_hex(), min_ring)
             verifier.verify(msg, sig, [c], ring)
             store.run("insert into answer values(?,?,?,?)", q_id, text, json.dumps(sig), str(day()))
-            store.append("followup", cid, {"q_id": q_id, "answer": text}, sig, day())
+            seq = store.append("followup", cid, {"q_id": q_id, "answer": text}, sig, day())
+            slog.event("follow-up answer", day()).ref(cid).step("author key image matches", "author:<id> image equals the complaint's") \
+                .step("LSAG verify", f"ring of {len(ring)} keys").step("hash chain", f"entry #{seq}").done()
         return jsonify(ok=True)
 
     @app.get("/api/chain")
@@ -391,7 +461,12 @@ def create_app(db=":memory:", desk_pub=None, today=dt.date.today, committee_priv
         if not d.get("id") or d.get("status") not in C.DECISIONS:
             raise Err("bad_request")
         with store.lock:
-            st = policy.committee_decision(store, d["id"], d["status"], day())
+            try:
+                st = policy.committee_decision(store, d["id"], d["status"], day())
+            except Err as e:
+                slog.event("committee decision", day()).ref(d["id"]).fail(e.code, f"→ {d['status']}")
+                raise
+        slog.event("committee decision", day()).ref(d["id"]).step("status change", f"→ {st}, written to the hash chain").done()
         return jsonify(status=st)
 
     @app.post("/committee/api/evidence")
@@ -407,6 +482,7 @@ def create_app(db=":memory:", desk_pub=None, today=dt.date.today, committee_priv
             h = sha(f.read())
             match = h == json.loads(row[0])["evidence_hash"]
             st = policy.evidence_verified(store, cid, day()) if match else None
+        slog.event("evidence check", day()).ref(cid).step("SHA-256 of uploaded file", f"{h[:16]}… {'matches' if match else 'does NOT match'} the signed fingerprint", ok=match).done("matched" if match else "no match")
         return jsonify(match=match, file_hash=h, status=st)
 
     @app.post("/committee/api/followup")
@@ -448,6 +524,8 @@ def create_app(db=":memory:", desk_pub=None, today=dt.date.today, committee_priv
         if sig.get("ring_id") != "self" or not lsag.verify(identify_message(cid, chal), [P], sig, [c]):
             raise Err("bad_signature")
         match = sig["key_images"][c] == json.loads(row[0])["key_images"][c]
+        slog.event("self-identification", day()).ref(cid).step("proof signature (ring = [P])", "valid") \
+            .step("author key image", "matches" if match else "does not match", ok=match).done("identified" if match else "no match")
         return jsonify(match=match, public_key=pk)
 
     @app.post("/committee/api/demo/advance")
@@ -484,13 +562,38 @@ def load_or_create_committee_key(path):
     return d
 
 
+def desk_pub_fetcher(url):
+    """Fetch the desk's RSA public key over HTTPS (hosts with no shared disk). Retries while the desk wakes up."""
+    import urllib.request
+
+    def fetch():
+        for _ in range(12):
+            try:
+                base = url if url.startswith("http") else "https://" + url
+                with urllib.request.urlopen(base.rstrip("/") + "/desk/pubkey", timeout=10) as r:
+                    d = json.load(r)
+                return {"n": int(d["n"]), "e": int(d["e"])}
+            except Exception:
+                time.sleep(5)
+        return None
+    return fetch
+
+
 def production_app():
-    """WSGI entry point: gunicorn 'ccb.server.complaint_app:production_app()'."""
+    """WSGI entry point: gunicorn 'ccb.server.complaint_app:production_app()'.
+
+    Keys and the desk public key come from files in CCB_DATA_DIR, or, on hosts without a persistent
+    disk (Render free tier), from env vars: COMMITTEE_KEY_SEED (≥32 random bytes, hex or text) and
+    DESK_PUBKEY_URL (the desk's base URL; its public key is fetched from /desk/pubkey)."""
     logging.getLogger("werkzeug").disabled = True
     data = C.DATA_DIR
-    pub = json.load(open(os.path.join(data, "desk_pub.json")))
-    return create_app(os.path.join(data, "complaints.db"), pub,
-                      committee_priv=load_or_create_committee_key(os.path.join(data, "committee_key.json")))
+    os.makedirs(data, exist_ok=True)
+    seed = os.getenv("COMMITTEE_KEY_SEED")
+    committee = (hybrid_enc.committee_key_from_seed(seed.encode()) if seed
+                 else load_or_create_committee_key(os.path.join(data, "committee_key.json")))
+    pub_file = os.path.join(data, "desk_pub.json")
+    pub = desk_pub_fetcher(os.environ["DESK_PUBKEY_URL"]) if os.getenv("DESK_PUBKEY_URL") else json.load(open(pub_file))
+    return create_app(os.path.join(data, "complaints.db"), pub, committee_priv=committee)
 
 
 if __name__ == "__main__":
