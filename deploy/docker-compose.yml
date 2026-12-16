@@ -1,0 +1,32 @@
+# docker compose -f deploy/docker-compose.yml up --build
+# Desk and complaint server run as separate containers with SEPARATE volumes: they share only
+# the desk public key (copied by the 'share-pubkey' step), never a database.
+services:
+  desk:
+    build: { context: .., dockerfile: deploy/Dockerfile }
+    command: gunicorn -c deploy/gunicorn.conf.py -b 0.0.0.0:5001 "ccb.server.desk_app:production_app()"
+    environment:
+      APP_ORIGIN: https://complain.example.edu
+      SECURE_COOKIES: "1"
+    volumes: [desk-data:/data]
+  share-pubkey:
+    image: busybox
+    depends_on: [desk]
+    command: sh -c 'until [ -f /desk/desk_pub.json ]; do sleep 1; done; cp /desk/desk_pub.json /box/desk_pub.json'
+    volumes: [desk-data:/desk:ro, box-data:/box]
+  complaint:
+    build: { context: .., dockerfile: deploy/Dockerfile }
+    depends_on: { share-pubkey: { condition: service_completed_successfully } }
+    command: gunicorn -c deploy/gunicorn.conf.py -b 0.0.0.0:5000 "ccb.server.complaint_app:production_app()"
+    environment:
+      DESK_ORIGIN: https://desk.example.edu
+      COMMITTEE_PASSWORD: change-me-to-a-long-passphrase
+    volumes: [box-data:/data]
+  nginx:
+    image: nginx:1.27-alpine
+    depends_on: [desk, complaint]
+    ports: ["80:80", "443:443"]
+    volumes:
+      - ./nginx/complaint-box.conf:/etc/nginx/conf.d/default.conf:ro
+      - /etc/letsencrypt:/etc/letsencrypt:ro
+volumes: { desk-data: {}, box-data: {} }

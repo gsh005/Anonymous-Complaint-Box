@@ -1,0 +1,67 @@
+╔═════════════════════════════════════════════════════════════════════════════════════════╗
+║  TARGET: Campus Complaint Box - RECOMMENDED DESIGN SYSTEM                               ║
+╚═════════════════════════════════════════════════════════════════════════════════════════╝
+┌─────────────────────────────────────────────────────────────────────────────────────────┐
+├─── PATTERN ─────────────────────────────────────────────────────────────────────────────┤
+│  Name: Hero + Testimonials + CTA                                                        │
+│     Conversion: Social proof before CTA. Use a concise set of verified testimonials     │
+│     with photo, name, and role. CTA after social proof. Provide previous/next and       │
+│     pause controls; stop rotation on focus, hover, and reduced motion; announce slide   │
+│     position. Previous/next buttons and keyboard controls must expose every slide       │
+│     without dragging.                                                                   │
+│     CTA: Hero (sticky) + Post-testimonials                                              │
+│     Sections:                                                                           │
+│       1. Hero                                                                           │
+│       2. Problem statement                                                              │
+│       3. Solution overview                                                              │
+│       4. Testimonials carousel                                                          │
+│       5. CTA                                                                            │
+├─── STYLE ───────────────────────────────────────────────────────────────────────────────┤
+│  Name: Dark Mode (OLED)                                                                 │
+│     Mode Support: Light not-recommended | Dark supported                                │
+│     Keywords: Dark theme, low light, high contrast, deep black, midnight blue,          │
+│     eye-friendly, OLED, night mode, power efficient                                     │
+│     Best For: Night-mode apps, coding platforms, entertainment, eye-strain prevention,  │
+│     OLED devices, low-light                                                             │
+│     Performance: cost:low|drivers:none | Accessibility:                                 │
+│     risk:low|requires:contrast-text-4.5,keyboard,visible-focus,reduced-motion           │
+├─── COLORS ──────────────────────────────────────────────────────────────────────────────┤
+│     Primary:           #475569    (--color-primary)                                     │
+│     On Primary:        #FFFFFF    (--color-on-primary)                                  │
+│     Secondary:         #334155    (--color-secondary)                                   │
+│     On Secondary:      #FFFFFF    (--color-on-secondary)                                │
+│     Accent/CTA:        #0891B2    (--color-accent)                                      │
+│     On Accent/CTA:     #000000    (--color-on-accent)                                   │
+│     Background:        #0F172A    (--color-background)                                  │
+│     Foreground:        #FFFFFF    (--color-foreground)                                  │
+│     Card:              #192134    (--color-card)                                        │
+│     Card Foreground:   #FFFFFF    (--color-card-foreground)                             │
+│     Muted:             #131B2F    (--color-muted)                                       │
+│     Muted Foreground:  #94A3B8    (--color-muted-foreground)                            │
+│     Border:            rgba(255,255,255,0.08) (--color-border)                          │
+│     Destructive:       #DC2626    (--color-destructive)                                 │
+│     On Destructive:    #FFFFFF    (--color-on-destructive)                              │
+│     Ring:              #FFFFFF    (--color-ring)                                        │
+│     Notes: Protective grey + subtle teal on dark                                        │
+├─── TYPOGRAPHY ──────────────────────────────────────────────────────────────────────────┤
+│  Lexend / Source Sans 3                                                                 │
+│     Mood: corporate, trustworthy, accessible, readable, professional, clean             │
+│     Best For: Enterprise, government, healthcare, finance, accessibility-focused        │
+│     Google Fonts:                                                                       │
+│     https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&family=So  │
+│     urce+Sans+3:wght@300;400;500;600;700&display=swap                                   │
+│     CSS Import: @import url('https://fonts.googleapis.com/css2?family=Lexend:wght@3...  │
+├─── KEY EFFECTS ─────────────────────────────────────────────────────────────────────────┤
+│     Minimal glow (text-shadow: 0 0 10px), dark-to-light transitions, low white          │
+│     emission, high readability, visible focus                                           │
+├─── AVOID ───────────────────────────────────────────────────────────────────────────────┤
+│     Excessive decoration + Pure white backgrounds                                       │
+├─── PRE-DELIVERY CHECKLIST ──────────────────────────────────────────────────────────────┤
+│     [ ] No emojis as icons (use SVG: Heroicons/Lucide)                                  │
+│     [ ] cursor-pointer on all clickable elements                                        │
+│     [ ] Hover states with smooth transitions (150-300ms)                                │
+│     [ ] Light mode: text contrast 4.5:1 minimum                                         │
+│     [ ] Focus states visible for keyboard nav                                           │
+│     [ ] prefers-reduced-motion respected                                                │
+│     [ ] Responsive: 375px, 768px, 1024px, 1440px                                        │
+└─────────────────────────────────────────────────────────────────────────────────────────┘
