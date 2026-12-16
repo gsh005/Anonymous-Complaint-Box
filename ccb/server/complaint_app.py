@@ -202,6 +202,7 @@ def create_app(db=":memory:", desk_pub=None, today=dt.date.today, committee_priv
                 store.add_image(c, im[c])
             pr, reasons, mv, dup = None, [], None, 0
             plain = {k: v for k, v in r.items() if k != "committee_only"}
+            plain["has_committee_only"] = bool(r.get("committee_only"))
             try:
                 from ..ml.model import score
                 s = score(plain)
@@ -387,7 +388,7 @@ def create_app(db=":memory:", desk_pub=None, today=dt.date.today, committee_priv
     def change_status():
         committee()
         d = body()
-        if d.get("status") not in C.DECISIONS:
+        if not d.get("id") or d.get("status") not in C.DECISIONS:
             raise Err("bad_request")
         with store.lock:
             st = policy.committee_decision(store, d["id"], d["status"], day())

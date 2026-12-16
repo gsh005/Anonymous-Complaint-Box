@@ -2,7 +2,7 @@
 rejects, hides or deletes a complaint (rule 9)."""
 import os
 
-from .features import features, reasons
+from .features import features, reasons, lexicon_hits
 
 MODEL_PATH = os.path.join(os.path.dirname(__file__), "data", "model.joblib")
 _model = None
@@ -28,8 +28,9 @@ def score(complaint: dict) -> dict:
         version = m["version"]
     except Exception:
         f = features(c)
-        p = 0.35 + 0.12 * f[0] + 0.1 * f[2] + 0.08 * f[3] - 0.15 * f[4]
+        # f: [specifics, role_given, evidence, has_text, has_committee_only, lexicon_hits, escrow, ...]
+        p = 0.35 + 0.12 * f[0] + 0.1 * f[2] + 0.08 * max(f[3], f[4]) - 0.15 * f[5]
         version = "rule-fallback"
-    if c.get("category") in ("harassment", "ragging", "safety"):
-        p = 0.85 * p + 0.15          # urgent categories float up, never down
+    if c.get("category") in ("harassment", "ragging", "safety") and lexicon_hits(c.get("text")) == 0:
+        p = 0.85 * p + 0.15          # urgent categories float up unless joke/abuse words are present
     return {"priority": round(float(min(1.0, max(0.0, p))), 4), "reasons": reasons(c), "model_version": version}

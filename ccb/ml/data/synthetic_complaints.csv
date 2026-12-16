@@ -1,0 +1,721 @@
+category,role,when,where,witnesses,evidence_hash,has_committee_only,escrow,text,lang,label
+other,staff,this_week,,yes,,False,False,Drinking water cooler in lecture hall 3 on Monday has been leaking and dirty for days.,en,genuine
+safety,other,this_week,lab,,,False,False,ಹಾಸ್ಟೆಲ್ ಬಿ ಬ್ಲಾಕ್ ಮೆಟ್ಟಿಲುಗಳ ಬಳಿ ಇಂದು ಬೆಳಗ್ಗೆ ನೀರು ಸೋರಿ ಜಾರುವ ಪರಿಸ್ಥಿತಿ ಇದೆ.,kn,genuine
+bribe,staff,,,,,True,False,,hi,genuine
+safety,staff,this_week,lab,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,Exposed electrical wiring near lecture hall 3 has been sparking last night with no repair.,en,unclear
+safety,other,,lab,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,ತರಗತಿ ಕೊಠಡಿ ಮೆಟ್ಟಿಲುಗಳ ಬಳಿ ನಿನ್ನೆ ನೀರು ಸೋರಿ ಜಾರುವ ಪರಿಸ್ಥಿತಿ ಇದೆ.,kn,genuine
+ragging,senior,,,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,True,False,,hi,genuine
+ragging,senior,this_week,lab,yes,,False,False,the office clerk hit juniors and mocked us inside the admin office last night.,en,genuine
+other,staff,this_week,,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,ಗ್ರಂಥಾಲಯ ನಲ್ಲಿ ನಿನ್ನೆ ಕುಡಿಯುವ ನೀರಿನ ವ್ಯವಸ್ಥೆ ತುಂಬಾ ಕೊಳಕಾಗಿದೆ.,kn,genuine
+other,staff,,lab,yes,,False,False,कक्षा 3 में इस हफ्ते पीने के पानी की मशीन कई दिनों से खराब और गंदी है।,hi,genuine
+bribe,staff,,,,,True,False,the coordinator demanded cash for signing my bonafide certificate in the CS lab last night.,en,genuine
+bribe,staff,,,,,True,False,,kn,genuine
+harassment,teacher,this_week,lab,yes,,False,False,लैब में कल रात सीनियर छात्र ने सबके सामने मुझ पर चिल्लाया और फेल करने की धमकी दी।,hi,genuine
+safety,other,this_week,lab,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,Broken handrail and wet stairs at the admin office after class caused two students to slip.,en,genuine
+harassment,teacher,this_week,lab,yes,,False,False,ಗ್ರಂಥಾಲಯ ನಲ್ಲಿ ಕಳೆದ ರಾತ್ರಿ ಅಧ್ಯಾಪಕರು ಎಲ್ಲರ ಮುಂದೆ ನನ್ನ ಮೇಲೆ ಕೂಗಾಡಿ ಫೇಲ್ ಮಾಡುತ್ತೇನೆ ಎಂದು ಬೆದರಿಸಿದರು.,kn,genuine
+safety,staff,this_week,lab,,,False,False,लैब के पास आज सुबह बिजली के खुले तारों से चिंगारी निकल रही है।,hi,genuine
+other,staff,,,,,True,False,,en,genuine
+bribe,staff,,lab,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,True,ತರಗತಿ ಕೊಠಡಿ ನಲ್ಲಿ ಈ ವಾರ ಹಾಲ್ ಟಿಕೆಟ್ ಕೊಡಲು ಗುಮಾಸ್ತರು ಹಣ ಕೇಳಿದರು.,kn,genuine
+unfair_marks,teacher,this_week,lab,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,हॉस्टल ब्लॉक बी में इस हफ्ते प्राइवेट ट्यूशन न लेने पर कर्मचारी ने मेरे अंक कम कर दिए।,hi,genuine
+safety,staff,,,,,True,False,,en,genuine
+unfair_marks,teacher,this_week,,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,True,ಗ್ರಂಥಾಲಯ ನಲ್ಲಿ ನಿನ್ನೆ ಟ್ಯೂಷನ್‌ಗೆ ಬರಲಿಲ್ಲ ಎಂದು ಸಿಬ್ಬಂದಿ ಆಂತರಿಕ ಅಂಕ ಕಡಿಮೆ ಮಾಡಿದರು.,kn,genuine
+other,staff,,,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,True,False,कक्षा 3 में कल पीने के पानी की मशीन कई दिनों से खराब और गंदी है।,hi,genuine
+ragging,senior,this_week,lab,yes,,False,True,the coordinator locked new students in Block B hostel this week and demanded personal tasks.,en,genuine
+bribe,staff,this_week,lab,yes,,False,False,,kn,genuine
+bribe,staff,this_week,lab,yes,,False,True,कक्षा 3 में आज सुबह हॉल टिकट देने के लिए शिक्षक ने पैसे मांगे।,hi,genuine
+harassment,teacher,this_week,,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,True,the coordinator shouted at me in lecture hall 3 after class and threatened to fail me if I complained.,en,genuine
+unfair_marks,teacher,this_week,lab,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,ಹಾಸ್ಟೆಲ್ ಬಿ ಬ್ಲಾಕ್ ನಲ್ಲಿ ನಿನ್ನೆ ಟ್ಯೂಷನ್‌ಗೆ ಬರಲಿಲ್ಲ ಎಂದು ಗುಮಾಸ್ತರು ಆಂತರಿಕ ಅಂಕ ಕಡಿಮೆ ಮಾಡಿದರು.,kn,genuine
+harassment,staff,this_week,lab,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,कक्षा 3 के पास कल रात कर्मचारी ने मेरे साथ अनुचित व्यवहार किया।,hi,unclear
+unfair_marks,teacher,this_week,lab,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,,en,genuine
+ragging,senior,this_week,,yes,,False,True,ಗ್ರಂಥಾಲಯ ನಲ್ಲಿ ಇಂದು ಬೆಳಗ್ಗೆ ಸಿಬ್ಬಂದಿ ಮೊದಲ ವರ್ಷದ ವಿದ್ಯಾರ್ಥಿಗಳನ್ನು ನಿಲ್ಲಿಸಿ ಫೋನ್ ಕಿತ್ತುಕೊಂಡರು.,kn,genuine
+safety,other,this_week,lab,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,लैब की सीढ़ियों पर इस हफ्ते टूटी रेलिंग और पानी से फिसलन बनी हुई है।,hi,genuine
+safety,staff,,lab,yes,,False,False,Exposed electrical wiring near Block B hostel has been sparking on Monday with no repair.,en,genuine
+safety,other,,,yes,,False,False,ಲ್ಯಾಬ್ ಮೆಟ್ಟಿಲುಗಳ ಬಳಿ ಈ ವಾರ ನೀರು ಸೋರಿ ಜಾರುವ ಪರಿಸ್ಥಿತಿ ಇದೆ.,kn,genuine
+ragging,senior,this_week,lab,yes,,False,False,कार्यालय के अंदर कल सीनियर छात्र ने जूनियर्स के साथ मारपीट और बदसलूकी की।,hi,genuine
+safety,staff,this_week,,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,True,Exposed electrical wiring near the library corridor has been sparking yesterday with no repair.,en,genuine
+safety,staff,,lab,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"ಲ್ಯಾಬ್ ಬಳಿ ನಿನ್ನೆ ವಿದ್ಯುತ್ ತಂತಿ ಅಪಾಯಕಾರಿಯಾಗಿ ತೆರೆದಿದೆ, ಯಾರೂ ಸರಿಪಡಿಸಿಲ್ಲ.",kn,genuine
+ragging,senior,this_week,lab,yes,,False,False,कार्यालय में कल शिक्षक ने फर्स्ट ईयर के छात्रों को खड़ा रखा और फोन छीन लिए।,hi,genuine
+bribe,organizer,this_week,lab,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,a senior student asked for extra money in Block B hostel yesterday to approve event attendance.,en,genuine
+other,staff,this_week,lab,yes,,False,False,ಲ್ಯಾಬ್ ನಲ್ಲಿ ನಿನ್ನೆ ಕುಡಿಯುವ ನೀರಿನ ವ್ಯವಸ್ಥೆ ತುಂಬಾ ಕೊಳಕಾಗಿದೆ.,kn,genuine
+harassment,staff,,,,,True,False,पुस्तकालय के पास आज सुबह शिक्षक ने मेरे साथ अनुचित व्यवहार किया।,hi,genuine
+safety,staff,this_week,lab,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,Exposed electrical wiring near Block B hostel has been sparking on Monday with no repair.,en,genuine
+safety,other,this_week,,yes,,False,False,ಗ್ರಂಥಾಲಯ ಮೆಟ್ಟಿಲುಗಳ ಬಳಿ ನಿನ್ನೆ ನೀರು ಸೋರಿ ಜಾರುವ ಪರಿಸ್ಥಿತಿ ಇದೆ.,kn,genuine
+harassment,teacher,this_week,,yes,,False,True,कक्षा 3 में इस हफ्ते शिक्षक ने सबके सामने मुझ पर चिल्लाया और फेल करने की धमकी दी।,hi,genuine
+ragging,senior,this_week,lab,,,False,False,the coordinator hit juniors and mocked us inside lecture hall 3 last night.,en,genuine
+ragging,senior,this_week,,yes,,False,True,ಗ್ರಂಥಾಲಯ ನಲ್ಲಿ ಕಳೆದ ರಾತ್ರಿ ಹಿರಿಯ ವಿದ್ಯಾರ್ಥಿ ಮೊದಲ ವರ್ಷದ ವಿದ್ಯಾರ್ಥಿಗಳನ್ನು ನಿಲ್ಲಿಸಿ ಫೋನ್ ಕಿತ್ತುಕೊಂಡರು.,kn,genuine
+safety,staff,this_week,lab,yes,,False,False,कार्यालय के पास आज सुबह बिजली के खुले तारों से चिंगारी निकल रही है।,hi,fake
+ragging,senior,this_week,lab,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,,en,genuine
+bribe,staff,this_week,,yes,,False,False,ಗ್ರಂಥಾಲಯ ಕಚೇರಿಯಲ್ಲಿ ಕಳೆದ ರಾತ್ರಿ ಪ್ರಮಾಣಪತ್ರ ನೀಡಲು ಅಧ್ಯಾಪಕರು ಲಂಚ ಕೇಳಿದರು.,kn,genuine
+bribe,staff,,lab,yes,,False,False,हॉस्टल ब्लॉक बी कार्यालय में आज सुबह सर्टिफिकेट के लिए शिक्षक ने रिश्वत मांगी।,hi,genuine
+unfair_marks,teacher,,,,,True,False,,en,genuine
+bribe,staff,this_week,lab,yes,,False,False,ಗ್ರಂಥಾಲಯ ನಲ್ಲಿ ಕಳೆದ ರಾತ್ರಿ ಹಾಲ್ ಟಿಕೆಟ್ ಕೊಡಲು ಸಿಬ್ಬಂದಿ ಹಣ ಕೇಳಿದರು.,kn,genuine
+unfair_marks,teacher,,lab,yes,,False,False,हॉस्टल ब्लॉक बी में आज सुबह प्राइवेट ट्यूशन न लेने पर कर्मचारी ने मेरे अंक कम कर दिए।,hi,genuine
+ragging,senior,this_week,lab,,,False,False,a senior student hit juniors and mocked us inside the CS lab yesterday.,en,genuine
+safety,other,this_week,lab,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,ತರಗತಿ ಕೊಠಡಿ ಮೆಟ್ಟಿಲುಗಳ ಬಳಿ ಇಂದು ಬೆಳಗ್ಗೆ ನೀರು ಸೋರಿ ಜಾರುವ ಪರಿಸ್ಥಿತಿ ಇದೆ.,kn,genuine
+ragging,senior,this_week,lab,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,कार्यालय के अंदर आज सुबह शिक्षक ने जूनियर्स के साथ मारपीट और बदसलूकी की।,hi,genuine
+harassment,teacher,this_week,lab,yes,,False,False,the instructor shouted at me in the canteen area this week and threatened to fail me if I complained.,en,genuine
+ragging,senior,this_week,,yes,,False,False,ಗ್ರಂಥಾಲಯ ನಲ್ಲಿ ನಿನ್ನೆ ಅಧ್ಯಾಪಕರು ಮೊದಲ ವರ್ಷದ ವಿದ್ಯಾರ್ಥಿಗಳನ್ನು ನಿಲ್ಲಿಸಿ ಫೋನ್ ಕಿತ್ತುಕೊಂಡರು.,kn,genuine
+harassment,staff,this_week,lab,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,लैब के पास आज सुबह शिक्षक ने मेरे साथ अनुचित व्यवहार किया।,hi,genuine
+harassment,senior,this_week,lab,yes,,False,False,,en,genuine
+other,staff,this_week,,yes,,False,False,ತರಗತಿ ಕೊಠಡಿ ನಲ್ಲಿ ಈ ವಾರ ಕುಡಿಯುವ ನೀರಿನ ವ್ಯವಸ್ಥೆ ತುಂಬಾ ಕೊಳಕಾಗಿದೆ.,kn,genuine
+harassment,staff,this_week,,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,हॉस्टल ब्लॉक बी के पास कल शिक्षक ने मेरे साथ अनुचित व्यवहार किया।,hi,unclear
+safety,staff,this_week,lab,yes,,False,False,Exposed electrical wiring near the library corridor has been sparking on Monday with no repair.,en,genuine
+ragging,senior,this_week,,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,True,ಕಚೇರಿ ಒಳಗೆ ಇಂದು ಬೆಳಗ್ಗೆ ಅಧ್ಯಾಪಕರು ಜೂನಿಯರ್ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಹೊಡೆದು ಕಿರುಕುಳ ನೀಡಿದರು.,kn,genuine
+bribe,staff,this_week,,yes,,False,False,लैब कार्यालय में आज सुबह सर्टिफिकेट के लिए सीनियर छात्र ने रिश्वत मांगी।,hi,genuine
+unfair_marks,teacher,this_week,lab,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,the instructor refused to evaluate my lab record fairly in the canteen area this morning.,en,genuine
+harassment,staff,,,,,True,True,ಹಾಸ್ಟೆಲ್ ಬಿ ಬ್ಲಾಕ್ ಹತ್ತಿರ ಈ ವಾರ ಗುಮಾಸ್ತರು ಅನುಚಿತವಾಗಿ ವರ್ತಿಸಿ ನನ್ನನ್ನು ತಡೆದರು.,kn,genuine
+harassment,staff,this_week,,yes,,False,False,कक्षा 3 के पास इस हफ्ते कर्मचारी ने मेरे साथ अनुचित व्यवहार किया।,hi,genuine
+bribe,organizer,this_week,,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,the office clerk asked for extra money in Block B hostel last night to approve event attendance.,en,genuine
+safety,staff,this_week,lab,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"ಗ್ರಂಥಾಲಯ ಬಳಿ ಇಂದು ಬೆಳಗ್ಗೆ ವಿದ್ಯುತ್ ತಂತಿ ಅಪಾಯಕಾರಿಯಾಗಿ ತೆರೆದಿದೆ, ಯಾರೂ ಸರಿಪಡಿಸಿಲ್ಲ.",kn,fake
+safety,staff,this_week,lab,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,कार्यालय के पास आज सुबह बिजली के खुले तारों से चिंगारी निकल रही है।,hi,genuine
+safety,staff,,,yes,,False,False,,en,genuine
+safety,staff,this_week,,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"ಲ್ಯಾಬ್ ಬಳಿ ಇಂದು ಬೆಳಗ್ಗೆ ವಿದ್ಯುತ್ ತಂತಿ ಅಪಾಯಕಾರಿಯಾಗಿ ತೆರೆದಿದೆ, ಯಾರೂ ಸರಿಪಡಿಸಿಲ್ಲ.",kn,genuine
+harassment,staff,this_week,lab,yes,,False,False,लैब के पास कल क्लर्क ने मेरे साथ अनुचित व्यवहार किया।,hi,genuine
+other,staff,this_week,lab,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,Drinking water cooler in lecture hall 3 last night has been leaking and dirty for days.,en,genuine
+ragging,senior,this_week,lab,yes,,False,False,ಕಚೇರಿ ಒಳಗೆ ಇಂದು ಬೆಳಗ್ಗೆ ಹಿರಿಯ ವಿದ್ಯಾರ್ಥಿ ಜೂನಿಯರ್ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಹೊಡೆದು ಕಿರುಕುಳ ನೀಡಿದರು.,kn,genuine
+ragging,senior,this_week,lab,yes,,False,False,हॉस्टल ब्लॉक बी के अंदर कल रात शिक्षक ने जूनियर्स के साथ मारपीट और बदसलूकी की।,hi,fake
+harassment,staff,this_week,lab,,,False,False,the coordinator touched me inappropriately in the CS lab last night even after I said no.,en,genuine
+bribe,staff,this_week,lab,yes,,False,False,,kn,genuine
+safety,staff,this_week,lab,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,True,लैब के पास आज सुबह बिजली के खुले तारों से चिंगारी निकल रही है।,hi,genuine
+harassment,teacher,this_week,,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,the lab assistant shouted at me in the library corridor on Monday and threatened to fail me if I complained.,en,genuine
+ragging,senior,this_week,lab,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,ಕಚೇರಿ ನಲ್ಲಿ ನಿನ್ನೆ ಸಿಬ್ಬಂದಿ ಮೊದಲ ವರ್ಷದ ವಿದ್ಯಾರ್ಥಿಗಳನ್ನು ನಿಲ್ಲಿಸಿ ಫೋನ್ ಕಿತ್ತುಕೊಂಡರು.,kn,genuine
+bribe,staff,,,,,True,True,,hi,genuine
+safety,other,this_week,lab,yes,,False,False,Broken handrail and wet stairs at the admin office this week caused two students to slip.,en,genuine
+harassment,teacher,this_week,lab,,,False,False,ಹಾಸ್ಟೆಲ್ ಬಿ ಬ್ಲಾಕ್ ನಲ್ಲಿ ಇಂದು ಬೆಳಗ್ಗೆ ಗುಮಾಸ್ತರು ಎಲ್ಲರ ಮುಂದೆ ನನ್ನ ಮೇಲೆ ಕೂಗಾಡಿ ಫೇಲ್ ಮಾಡುತ್ತೇನೆ ಎಂದು ಬೆದರಿಸಿದರು.,kn,genuine
+safety,staff,this_week,lab,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,True,कक्षा 3 के पास आज सुबह बिजली के खुले तारों से चिंगारी निकल रही है।,hi,genuine
+ragging,senior,this_week,lab,yes,,False,False,the office clerk hit juniors and mocked us inside the CS lab this week.,en,genuine
+unfair_marks,teacher,,lab,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,ಹಾಸ್ಟೆಲ್ ಬಿ ಬ್ಲಾಕ್ ನಲ್ಲಿ ಕಳೆದ ರಾತ್ರಿ ಟ್ಯೂಷನ್‌ಗೆ ಬರಲಿಲ್ಲ ಎಂದು ಸಿಬ್ಬಂದಿ ಆಂತರಿಕ ಅಂಕ ಕಡಿಮೆ ಮಾಡಿದರು.,kn,genuine
+harassment,staff,this_week,lab,yes,,False,False,पुस्तकालय के पास आज सुबह क्लर्क ने मेरे साथ अनुचित व्यवहार किया।,hi,genuine
+ragging,senior,,,yes,,False,False,the instructor hit juniors and mocked us inside the library corridor this morning.,en,genuine
+other,staff,,,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,True,False,,kn,genuine
+ragging,senior,this_week,lab,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,कार्यालय के अंदर कल क्लर्क ने जूनियर्स के साथ मारपीट और बदसलूकी की।,hi,genuine
+harassment,teacher,,,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,True,False,,en,genuine
+harassment,teacher,this_week,lab,,,False,False,ಹಾಸ್ಟೆಲ್ ಬಿ ಬ್ಲಾಕ್ ನಲ್ಲಿ ನಿನ್ನೆ ಹಿರಿಯ ವಿದ್ಯಾರ್ಥಿ ಎಲ್ಲರ ಮುಂದೆ ನನ್ನ ಮೇಲೆ ಕೂಗಾಡಿ ಫೇಲ್ ಮಾಡುತ್ತೇನೆ ಎಂದು ಬೆದರಿಸಿದರು.,kn,genuine
+harassment,staff,,lab,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,लैब के पास कल कर्मचारी ने मेरे साथ अनुचित व्यवहार किया।,hi,genuine
+harassment,staff,this_week,lab,yes,,False,False,the lab assistant touched me inappropriately in the CS lab last night even after I said no.,en,genuine
+other,staff,this_week,lab,yes,,False,False,ಗ್ರಂಥಾಲಯ ನಲ್ಲಿ ಈ ವಾರ ಕುಡಿಯುವ ನೀರಿನ ವ್ಯವಸ್ಥೆ ತುಂಬಾ ಕೊಳಕಾಗಿದೆ.,kn,genuine
+safety,other,this_week,lab,yes,,False,False,पुस्तकालय की सीढ़ियों पर इस हफ्ते टूटी रेलिंग और पानी से फिसलन बनी हुई है।,hi,unclear
+bribe,staff,this_week,lab,yes,,False,False,the lab assistant asked for 2000 rupees in the CS lab this week to release my hall ticket.,en,genuine
+bribe,staff,,,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,True,False,ಗ್ರಂಥಾಲಯ ನಲ್ಲಿ ಕಳೆದ ರಾತ್ರಿ ಹಾಲ್ ಟಿಕೆಟ್ ಕೊಡಲು ಅಧ್ಯಾಪಕರು ಹಣ ಕೇಳಿದರು.,kn,genuine
+ragging,senior,this_week,lab,yes,,False,False,हॉस्टल ब्लॉक बी में कल रात सीनियर छात्र ने फर्स्ट ईयर के छात्रों को खड़ा रखा और फोन छीन लिए।,hi,genuine
+harassment,teacher,,lab,yes,,False,False,the coordinator shouted at me in the canteen area this morning and threatened to fail me if I complained.,en,genuine
+unfair_marks,teacher,,lab,,,False,False,ಕಚೇರಿ ನಲ್ಲಿ ಇಂದು ಬೆಳಗ್ಗೆ ಟ್ಯೂಷನ್‌ಗೆ ಬರಲಿಲ್ಲ ಎಂದು ಸಿಬ್ಬಂದಿ ಆಂತರಿಕ ಅಂಕ ಕಡಿಮೆ ಮಾಡಿದರು.,kn,genuine
+safety,staff,,,,,True,False,पुस्तकालय के पास कल बिजली के खुले तारों से चिंगारी निकल रही है।,hi,genuine
+harassment,senior,,,yes,,False,False,the coordinator kept following me near lecture hall 3 on Monday and refused to leave.,en,genuine
+harassment,staff,,lab,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,ಗ್ರಂಥಾಲಯ ಹತ್ತಿರ ಇಂದು ಬೆಳಗ್ಗೆ ಗುಮಾಸ್ತರು ಅನುಚಿತವಾಗಿ ವರ್ತಿಸಿ ನನ್ನನ್ನು ತಡೆದರು.,kn,genuine
+harassment,staff,this_week,lab,yes,,False,False,पुस्तकालय के पास कल रात सीनियर छात्र ने मेरे साथ अनुचित व्यवहार किया।,hi,genuine
+ragging,senior,this_week,,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,the office clerk locked new students in the admin office on Monday and demanded personal tasks.,en,genuine
+ragging,senior,,,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,True,True,,kn,genuine
+ragging,senior,,lab,yes,,False,False,कार्यालय के अंदर कल रात शिक्षक ने जूनियर्स के साथ मारपीट और बदसलूकी की।,hi,genuine
+ragging,senior,,,,,True,False,the office clerk forced first-year students to stand outside the canteen area after class and took our phones.,en,genuine
+ragging,senior,,lab,yes,,False,False,ಗ್ರಂಥಾಲಯ ಒಳಗೆ ಈ ವಾರ ಗುಮಾಸ್ತರು ಜೂನಿಯರ್ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಹೊಡೆದು ಕಿರುಕುಳ ನೀಡಿದರು.,kn,genuine
+safety,staff,this_week,lab,yes,,False,False,कक्षा 3 के पास आज सुबह बिजली के खुले तारों से चिंगारी निकल रही है।,hi,unclear
+harassment,teacher,this_week,lab,yes,,False,False,,en,genuine
+harassment,staff,this_week,lab,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,ಗ್ರಂಥಾಲಯ ಹತ್ತಿರ ಕಳೆದ ರಾತ್ರಿ ಸಿಬ್ಬಂದಿ ಅನುಚಿತವಾಗಿ ವರ್ತಿಸಿ ನನ್ನನ್ನು ತಡೆದರು.,kn,genuine
+ragging,senior,this_week,lab,,,False,False,हॉस्टल ब्लॉक बी में आज सुबह कर्मचारी ने फर्स्ट ईयर के छात्रों को खड़ा रखा और फोन छीन लिए।,hi,genuine
+harassment,teacher,this_week,lab,,,False,False,the office clerk shouted at me in Block B hostel on Monday and threatened to fail me if I complained.,en,genuine
+safety,other,this_week,lab,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,ಹಾಸ್ಟೆಲ್ ಬಿ ಬ್ಲಾಕ್ ಮೆಟ್ಟಿಲುಗಳ ಬಳಿ ಕಳೆದ ರಾತ್ರಿ ನೀರು ಸೋರಿ ಜಾರುವ ಪರಿಸ್ಥಿತಿ ಇದೆ.,kn,genuine
+safety,other,this_week,,yes,,False,False,,hi,genuine
+safety,other,this_week,lab,yes,,False,False,Broken handrail and wet stairs at the library corridor this morning caused two students to slip.,en,genuine
+harassment,teacher,,lab,yes,,False,False,ಲ್ಯಾಬ್ ನಲ್ಲಿ ಈ ವಾರ ಗುಮಾಸ್ತರು ಎಲ್ಲರ ಮುಂದೆ ನನ್ನ ಮೇಲೆ ಕೂಗಾಡಿ ಫೇಲ್ ಮಾಡುತ್ತೇನೆ ಎಂದು ಬೆದರಿಸಿದರು.,kn,genuine
+ragging,senior,,lab,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,कार्यालय के अंदर आज सुबह शिक्षक ने जूनियर्स के साथ मारपीट और बदसलूकी की।,hi,genuine
+ragging,senior,,lab,yes,,False,False,the coordinator locked new students in the canteen area on Monday and demanded personal tasks.,en,genuine
+harassment,teacher,this_week,lab,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,ತರಗತಿ ಕೊಠಡಿ ನಲ್ಲಿ ಕಳೆದ ರಾತ್ರಿ ಸಿಬ್ಬಂದಿ ಎಲ್ಲರ ಮುಂದೆ ನನ್ನ ಮೇಲೆ ಕೂಗಾಡಿ ಫೇಲ್ ಮಾಡುತ್ತೇನೆ ಎಂದು ಬೆದರಿಸಿದರು.,kn,genuine
+harassment,staff,,lab,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,हॉस्टल ब्लॉक बी के पास इस हफ्ते सीनियर छात्र ने मेरे साथ अनुचित व्यवहार किया।,hi,genuine
+safety,staff,this_week,lab,,,False,True,Exposed electrical wiring near the canteen area has been sparking last night with no repair.,en,genuine
+safety,staff,,lab,yes,,False,False,"ಗ್ರಂಥಾಲಯ ಬಳಿ ಕಳೆದ ರಾತ್ರಿ ವಿದ್ಯುತ್ ತಂತಿ ಅಪಾಯಕಾರಿಯಾಗಿ ತೆರೆದಿದೆ, ಯಾರೂ ಸರಿಪಡಿಸಿಲ್ಲ.",kn,genuine
+safety,staff,this_week,,,,False,False,पुस्तकालय के पास कल बिजली के खुले तारों से चिंगारी निकल रही है।,hi,genuine
+harassment,teacher,this_week,lab,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,True,,en,genuine
+ragging,senior,this_week,lab,yes,,False,False,ಲ್ಯಾಬ್ ಒಳಗೆ ನಿನ್ನೆ ಗುಮಾಸ್ತರು ಜೂನಿಯರ್ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಹೊಡೆದು ಕಿರುಕುಳ ನೀಡಿದರು.,kn,genuine
+unfair_marks,teacher,this_week,lab,,,False,False,लैब में इस हफ्ते प्राइवेट ट्यूशन न लेने पर कर्मचारी ने मेरे अंक कम कर दिए।,hi,genuine
+unfair_marks,teacher,this_week,lab,yes,,False,False,the office clerk cut my internal marks in the library corridor after class after I refused private tuition.,en,genuine
+harassment,teacher,this_week,lab,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,ತರಗತಿ ಕೊಠಡಿ ನಲ್ಲಿ ಕಳೆದ ರಾತ್ರಿ ಹಿರಿಯ ವಿದ್ಯಾರ್ಥಿ ಎಲ್ಲರ ಮುಂದೆ ನನ್ನ ಮೇಲೆ ಕೂಗಾಡಿ ಫೇಲ್ ಮಾಡುತ್ತೇನೆ ಎಂದು ಬೆದರಿಸಿದರು.,kn,genuine
+bribe,staff,,lab,yes,,False,False,कक्षा 3 में इस हफ्ते हॉल टिकट देने के लिए सीनियर छात्र ने पैसे मांगे।,hi,genuine
+safety,staff,this_week,,yes,,False,False,Exposed electrical wiring near the library corridor has been sparking yesterday with no repair.,en,genuine
+other,staff,,lab,yes,,False,True,,kn,genuine
+ragging,senior,this_week,lab,yes,,False,True,कक्षा 3 में कल रात शिक्षक ने फर्स्ट ईयर के छात्रों को खड़ा रखा और फोन छीन लिए।,hi,genuine
+bribe,organizer,,,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,True,False,a senior student asked for extra money in the library corridor this week to approve event attendance.,en,genuine
+other,staff,this_week,lab,yes,,False,False,ಹಾಸ್ಟೆಲ್ ಬಿ ಬ್ಲಾಕ್ ನಲ್ಲಿ ಇಂದು ಬೆಳಗ್ಗೆ ಕುಡಿಯುವ ನೀರಿನ ವ್ಯವಸ್ಥೆ ತುಂಬಾ ಕೊಳಕಾಗಿದೆ.,kn,genuine
+bribe,staff,this_week,lab,yes,,False,False,,hi,genuine
+bribe,staff,this_week,lab,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,a senior student demanded cash for signing my bonafide certificate in the CS lab yesterday.,en,genuine
+unfair_marks,teacher,this_week,lab,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,ಹಾಸ್ಟೆಲ್ ಬಿ ಬ್ಲಾಕ್ ನಲ್ಲಿ ಕಳೆದ ರಾತ್ರಿ ಟ್ಯೂಷನ್‌ಗೆ ಬರಲಿಲ್ಲ ಎಂದು ಹಿರಿಯ ವಿದ್ಯಾರ್ಥಿ ಆಂತರಿಕ ಅಂಕ ಕಡಿಮೆ ಮಾಡಿದರು.,kn,genuine
+other,other,,,,,False,False,"Not good behaviour from the coordinator yesterday, please look into this.",en,unclear
+harassment,teacher,,lab,,,False,False,ತರಗತಿ ಕೊಠಡಿ ತರಗತಿಯಲ್ಲಿ ಇಂದು ಬೆಳಗ್ಗೆ ನನಗೆ ಅಸಹಜ ಅನಿಸುತ್ತದೆ.,kn,unclear
+other,staff,,,yes,,False,False,हॉस्टल ब्लॉक बी में कल रात सीनियर छात्र का व्यवहार ठीक नहीं है।,hi,unclear
+safety,other,,lab,,,False,False,"Please check the condition of Block B hostel on Monday, it seems unsafe.",en,unclear
+safety,other,,,yes,,False,False,ಕಚೇರಿ ಪರಿಸ್ಥಿತಿ ಈ ವಾರ ಸುರಕ್ಷಿತವಾಗಿಲ್ಲ ಎಂದು ಅನಿಸುತ್ತದೆ.,kn,unclear
+harassment,teacher,this_week,,yes,,False,False,कार्यालय की क्लास में इस हफ्ते मुझे असहज महसूस होता है।,hi,fake
+safety,other,,,,,False,False,"Please check the condition of the library corridor on Monday, it seems unsafe.",en,unclear
+harassment,teacher,this_week,,,,False,False,ಗ್ರಂಥಾಲಯ ತರಗತಿಯಲ್ಲಿ ಇಂದು ಬೆಳಗ್ಗೆ ನನಗೆ ಅಸಹಜ ಅನಿಸುತ್ತದೆ.,kn,unclear
+harassment,teacher,,,,,False,False,लैब की क्लास में इस हफ्ते मुझे असहज महसूस होता है।,hi,unclear
+other,other,this_week,lab,,,False,True,"Not good behaviour from the instructor on Monday, please look into this.",en,unclear
+other,staff,,,,,False,True,ಹಾಸ್ಟೆಲ್ ಬಿ ಬ್ಲಾಕ್ ಕಚೇರಿಯಲ್ಲಿ ಇಂದು ಬೆಳಗ್ಗೆ ಸಿಬ್ಬಂದಿ ಸರಿಯಾಗಿ ಸ್ಪಂದಿಸುತ್ತಿಲ್ಲ.,kn,unclear
+harassment,teacher,,,,,False,False,हॉस्टल ब्लॉक बी की क्लास में कल मुझे असहज महसूस होता है।,hi,unclear
+unfair_marks,teacher,this_week,lab,,,False,False,Grading in the admin office yesterday did not seem fair to me.,en,unclear
+safety,other,,,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,ಲ್ಯಾಬ್ ಪರಿಸ್ಥಿತಿ ನಿನ್ನೆ ಸುರಕ್ಷಿತವಾಗಿಲ್ಲ ಎಂದು ಅನಿಸುತ್ತದೆ.,kn,unclear
+other,other,,,,,False,True,"पुस्तकालय में आज सुबह कुछ ठीक नहीं लग रहा है, कृपया देखें।",hi,unclear
+unfair_marks,teacher,,,,,True,False,,en,fake
+harassment,teacher,,,,,False,True,ಹಾಸ್ಟೆಲ್ ಬಿ ಬ್ಲಾಕ್ ತರಗತಿಯಲ್ಲಿ ಕಳೆದ ರಾತ್ರಿ ನನಗೆ ಅಸಹಜ ಅನಿಸುತ್ತದೆ.,kn,unclear
+other,staff,,,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,कक्षा 3 में कल क्लर्क का व्यवहार ठीक नहीं है।,hi,unclear
+harassment,teacher,this_week,,,,False,True,I feel uncomfortable during sessions in Block B hostel this week.,en,unclear
+harassment,teacher,,,,,False,False,ತರಗತಿ ಕೊಠಡಿ ತರಗತಿಯಲ್ಲಿ ಇಂದು ಬೆಳಗ್ಗೆ ನನಗೆ ಅಸಹಜ ಅನಿಸುತ್ತದೆ.,kn,unclear
+other,staff,this_week,,,,False,False,कार्यालय में आज सुबह क्लर्क का व्यवहार ठीक नहीं है।,hi,unclear
+safety,other,this_week,,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"Please check the condition of Block B hostel on Monday, it seems unsafe.",en,unclear
+other,staff,,,,,False,False,ಕಚೇರಿ ಕಚೇರಿಯಲ್ಲಿ ಕಳೆದ ರಾತ್ರಿ ಅಧ್ಯಾಪಕರು ಸರಿಯಾಗಿ ಸ್ಪಂದಿಸುತ್ತಿಲ್ಲ.,kn,unclear
+other,other,,lab,,,False,False,"कक्षा 3 में कल रात कुछ ठीक नहीं लग रहा है, कृपया देखें।",hi,unclear
+other,other,this_week,,,,False,False,Something is not right with how Block B hostel handles students this morning.,en,unclear
+harassment,teacher,this_week,,yes,,False,False,ಕಚೇರಿ ತರಗತಿಯಲ್ಲಿ ಈ ವಾರ ನನಗೆ ಅಸಹಜ ಅನಿಸುತ್ತದೆ.,kn,unclear
+safety,other,this_week,,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,कक्षा 3 की हालत कल सुरक्षित नहीं लग रही है।,hi,unclear
+unfair_marks,teacher,,,,,False,False,Grading in lecture hall 3 last night did not seem fair to me.,en,unclear
+other,other,this_week,,,,False,False,"ಹಾಸ್ಟೆಲ್ ಬಿ ಬ್ಲಾಕ್ ನಲ್ಲಿ ಕಳೆದ ರಾತ್ರಿ ಏನೋ ಸರಿಯಿಲ್ಲ, ದಯವಿಟ್ಟು ಪರಿಶೀಲಿಸಿ.",kn,unclear
+other,other,,,,,True,True,,hi,unclear
+safety,other,,,,,True,False,"Please check the condition of lecture hall 3 this morning, it seems unsafe.",en,unclear
+other,staff,,,yes,,False,False,ತರಗತಿ ಕೊಠಡಿ ಕಚೇರಿಯಲ್ಲಿ ಇಂದು ಬೆಳಗ್ಗೆ ಗುಮಾಸ್ತರು ಸರಿಯಾಗಿ ಸ್ಪಂದಿಸುತ್ತಿಲ್ಲ.,kn,unclear
+other,other,,,,,True,False,,hi,unclear
+other,staff,,lab,,,False,False,There are ongoing problems with a senior student in lecture hall 3 yesterday.,en,unclear
+harassment,teacher,,,,,True,False,ಲ್ಯಾಬ್ ತರಗತಿಯಲ್ಲಿ ಕಳೆದ ರಾತ್ರಿ ನನಗೆ ಅಸಹಜ ಅನಿಸುತ್ತದೆ.,kn,unclear
+safety,other,,lab,yes,,False,False,कक्षा 3 की हालत आज सुबह सुरक्षित नहीं लग रही है।,hi,unclear
+other,staff,this_week,,,,False,False,There are ongoing problems with the office clerk in the CS lab yesterday.,en,unclear
+other,other,,lab,yes,,False,False,"ಗ್ರಂಥಾಲಯ ನಲ್ಲಿ ಇಂದು ಬೆಳಗ್ಗೆ ಏನೋ ಸರಿಯಿಲ್ಲ, ದಯವಿಟ್ಟು ಪರಿಶೀಲಿಸಿ.",kn,unclear
+harassment,teacher,,,,,True,False,हॉस्टल ब्लॉक बी की क्लास में इस हफ्ते मुझे असहज महसूस होता है।,hi,unclear
+other,staff,this_week,,yes,,False,True,There are ongoing problems with the instructor in lecture hall 3 after class.,en,unclear
+safety,other,,,,,True,False,ಲ್ಯಾಬ್ ಪರಿಸ್ಥಿತಿ ನಿನ್ನೆ ಸುರಕ್ಷಿತವಾಗಿಲ್ಲ ಎಂದು ಅನಿಸುತ್ತದೆ.,kn,unclear
+other,other,,,,,False,False,"हॉस्टल ब्लॉक बी में इस हफ्ते कुछ ठीक नहीं लग रहा है, कृपया देखें।",hi,genuine
+harassment,teacher,,,,,False,True,I feel uncomfortable during sessions in the canteen area yesterday.,en,unclear
+harassment,teacher,this_week,lab,,,False,False,ಗ್ರಂಥಾಲಯ ತರಗತಿಯಲ್ಲಿ ನಿನ್ನೆ ನನಗೆ ಅಸಹಜ ಅನಿಸುತ್ತದೆ.,kn,unclear
+other,other,,,yes,,False,False,"लैब में इस हफ्ते कुछ ठीक नहीं लग रहा है, कृपया देखें।",hi,unclear
+unfair_marks,teacher,this_week,,,,False,False,Grading in the canteen area on Monday did not seem fair to me.,en,unclear
+other,staff,,,,,False,False,ಹಾಸ್ಟೆಲ್ ಬಿ ಬ್ಲಾಕ್ ಕಚೇರಿಯಲ್ಲಿ ನಿನ್ನೆ ಸಿಬ್ಬಂದಿ ಸರಿಯಾಗಿ ಸ್ಪಂದಿಸುತ್ತಿಲ್ಲ.,kn,unclear
+safety,other,,,yes,,False,False,कार्यालय की हालत कल सुरक्षित नहीं लग रही है।,hi,unclear
+harassment,teacher,,,,,False,False,I feel uncomfortable during sessions in the library corridor this week.,en,unclear
+safety,other,,,,,False,False,ಗ್ರಂಥಾಲಯ ಪರಿಸ್ಥಿತಿ ನಿನ್ನೆ ಸುರಕ್ಷಿತವಾಗಿಲ್ಲ ಎಂದು ಅನಿಸುತ್ತದೆ.,kn,unclear
+harassment,teacher,this_week,,,,False,False,पुस्तकालय की क्लास में कल मुझे असहज महसूस होता है।,hi,unclear
+other,staff,this_week,,,,False,False,There are ongoing problems with the coordinator in the CS lab after class.,en,unclear
+harassment,teacher,,,,,True,False,ಲ್ಯಾಬ್ ತರಗತಿಯಲ್ಲಿ ಕಳೆದ ರಾತ್ರಿ ನನಗೆ ಅಸಹಜ ಅನಿಸುತ್ತದೆ.,kn,unclear
+other,staff,,,,,False,False,हॉस्टल ब्लॉक बी में कल कर्मचारी का व्यवहार ठीक नहीं है।,hi,unclear
+safety,other,,,,,False,True,"Please check the condition of the CS lab this morning, it seems unsafe.",en,unclear
+other,other,,,,,False,False,"ತರಗತಿ ಕೊಠಡಿ ನಲ್ಲಿ ಕಳೆದ ರಾತ್ರಿ ಏನೋ ಸರಿಯಿಲ್ಲ, ದಯವಿಟ್ಟು ಪರಿಶೀಲಿಸಿ.",kn,unclear
+safety,other,,lab,,,False,True,पुस्तकालय की हालत इस हफ्ते सुरक्षित नहीं लग रही है।,hi,unclear
+harassment,teacher,this_week,,,,False,False,I feel uncomfortable during sessions in the admin office after class.,en,unclear
+other,staff,,,,,False,False,ಹಾಸ್ಟೆಲ್ ಬಿ ಬ್ಲಾಕ್ ಕಚೇರಿಯಲ್ಲಿ ಇಂದು ಬೆಳಗ್ಗೆ ಗುಮಾಸ್ತರು ಸರಿಯಾಗಿ ಸ್ಪಂದಿಸುತ್ತಿಲ್ಲ.,kn,unclear
+safety,other,this_week,,,,False,False,कक्षा 3 की हालत इस हफ्ते सुरक्षित नहीं लग रही है।,hi,unclear
+other,staff,,lab,,,False,False,There are ongoing problems with the coordinator in the canteen area after class.,en,unclear
+safety,other,,,,,False,False,ಲ್ಯಾಬ್ ಪರಿಸ್ಥಿತಿ ಈ ವಾರ ಸುರಕ್ಷಿತವಾಗಿಲ್ಲ ಎಂದು ಅನಿಸುತ್ತದೆ.,kn,unclear
+other,other,,,,,False,True,"हॉस्टल ब्लॉक बी में कल कुछ ठीक नहीं लग रहा है, कृपया देखें।",hi,unclear
+other,other,,,,,True,False,,en,unclear
+other,other,this_week,lab,,,False,False,"ಹಾಸ್ಟೆಲ್ ಬಿ ಬ್ಲಾಕ್ ನಲ್ಲಿ ನಿನ್ನೆ ಏನೋ ಸರಿಯಿಲ್ಲ, ದಯವಿಟ್ಟು ಪರಿಶೀಲಿಸಿ.",kn,unclear
+harassment,teacher,this_week,lab,,,False,False,कार्यालय की क्लास में आज सुबह मुझे असहज महसूस होता है।,hi,unclear
+other,other,,,,,False,False,"Not good behaviour from the instructor last night, please look into this.",en,unclear
+safety,other,,lab,yes,,False,False,ತರಗತಿ ಕೊಠಡಿ ಪರಿಸ್ಥಿತಿ ನಿನ್ನೆ ಸುರಕ್ಷಿತವಾಗಿಲ್ಲ ಎಂದು ಅನಿಸುತ್ತದೆ.,kn,unclear
+other,other,this_week,,,,False,False,"कक्षा 3 में कल कुछ ठीक नहीं लग रहा है, कृपया देखें।",hi,unclear
+harassment,teacher,,,,,True,True,I feel uncomfortable during sessions in the CS lab this morning.,en,genuine
+safety,other,this_week,,yes,,False,True,ತರಗತಿ ಕೊಠಡಿ ಪರಿಸ್ಥಿತಿ ನಿನ್ನೆ ಸುರಕ್ಷಿತವಾಗಿಲ್ಲ ಎಂದು ಅನಿಸುತ್ತದೆ.,kn,unclear
+other,other,,lab,,,False,False,"कक्षा 3 में कल कुछ ठीक नहीं लग रहा है, कृपया देखें।",hi,unclear
+safety,other,,,yes,,False,False,"Please check the condition of the CS lab this week, it seems unsafe.",en,unclear
+other,other,,,,,False,False,"ಲ್ಯಾಬ್ ನಲ್ಲಿ ಇಂದು ಬೆಳಗ್ಗೆ ಏನೋ ಸರಿಯಿಲ್ಲ, ದಯವಿಟ್ಟು ಪರಿಶೀಲಿಸಿ.",kn,unclear
+safety,other,,lab,,,False,False,,hi,unclear
+harassment,teacher,,,yes,,False,False,I feel uncomfortable during sessions in the library corridor this morning.,en,unclear
+harassment,teacher,,,,,False,False,ಗ್ರಂಥಾಲಯ ತರಗತಿಯಲ್ಲಿ ನಿನ್ನೆ ನನಗೆ ಅಸಹಜ ಅನಿಸುತ್ತದೆ.,kn,unclear
+safety,other,,,,,False,False,लैब की हालत कल सुरक्षित नहीं लग रही है।,hi,unclear
+safety,other,,,,,False,False,"Please check the condition of lecture hall 3 this morning, it seems unsafe.",en,unclear
+harassment,teacher,,,,,False,False,ಕಚೇರಿ ತರಗತಿಯಲ್ಲಿ ಈ ವಾರ ನನಗೆ ಅಸಹಜ ಅನಿಸುತ್ತದೆ.,kn,unclear
+other,staff,,,,,False,False,हॉस्टल ब्लॉक बी में कल रात कर्मचारी का व्यवहार ठीक नहीं है।,hi,unclear
+other,other,this_week,,,,False,False,Something is not right with how the CS lab handles students yesterday.,en,unclear
+other,other,,,,,False,False,"ಹಾಸ್ಟೆಲ್ ಬಿ ಬ್ಲಾಕ್ ನಲ್ಲಿ ಈ ವಾರ ಏನೋ ಸರಿಯಿಲ್ಲ, ದಯವಿಟ್ಟು ಪರಿಶೀಲಿಸಿ.",kn,unclear
+other,staff,,,,,False,False,पुस्तकालय में आज सुबह शिक्षक का व्यवहार ठीक नहीं है।,hi,unclear
+unfair_marks,teacher,this_week,lab,,,False,False,Grading in the canteen area yesterday did not seem fair to me.,en,genuine
+harassment,teacher,this_week,lab,,,False,False,ಲ್ಯಾಬ್ ತರಗತಿಯಲ್ಲಿ ಈ ವಾರ ನನಗೆ ಅಸಹಜ ಅನಿಸುತ್ತದೆ.,kn,unclear
+other,other,,,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"हॉस्टल ब्लॉक बी में इस हफ्ते कुछ ठीक नहीं लग रहा है, कृपया देखें।",hi,unclear
+other,staff,,,yes,,False,True,There are ongoing problems with the coordinator in the library corridor this week.,en,unclear
+other,other,,,yes,,False,False,"ಗ್ರಂಥಾಲಯ ನಲ್ಲಿ ಈ ವಾರ ಏನೋ ಸರಿಯಿಲ್ಲ, ದಯವಿಟ್ಟು ಪರಿಶೀಲಿಸಿ.",kn,unclear
+other,other,,lab,,,False,False,"कार्यालय में आज सुबह कुछ ठीक नहीं लग रहा है, कृपया देखें।",hi,unclear
+other,other,,,,,True,True,,en,unclear
+other,other,,,,,False,True,"ತರಗತಿ ಕೊಠಡಿ ನಲ್ಲಿ ನಿನ್ನೆ ಏನೋ ಸರಿಯಿಲ್ಲ, ದಯವಿಟ್ಟು ಪರಿಶೀಲಿಸಿ.",kn,unclear
+safety,other,,,,,True,False,,hi,unclear
+safety,other,,,yes,,False,True,"Please check the condition of Block B hostel yesterday, it seems unsafe.",en,unclear
+other,staff,,,,,False,False,ಕಚೇರಿ ಕಚೇರಿಯಲ್ಲಿ ಕಳೆದ ರಾತ್ರಿ ಗುಮಾಸ್ತರು ಸರಿಯಾಗಿ ಸ್ಪಂದಿಸುತ್ತಿಲ್ಲ.,kn,unclear
+other,other,,lab,yes,,False,False,"लैब में कल कुछ ठीक नहीं लग रहा है, कृपया देखें।",hi,unclear
+safety,other,,,,,False,False,"Please check the condition of the CS lab last night, it seems unsafe.",en,genuine
+safety,other,,,yes,,False,False,,kn,unclear
+other,staff,,,,,False,False,पुस्तकालय में इस हफ्ते कर्मचारी का व्यवहार ठीक नहीं है।,hi,fake
+other,other,,,,,False,False,Something is not right with how lecture hall 3 handles students on Monday.,en,unclear
+harassment,teacher,this_week,,yes,,False,False,ಕಚೇರಿ ತರಗತಿಯಲ್ಲಿ ನಿನ್ನೆ ನನಗೆ ಅಸಹಜ ಅನಿಸುತ್ತದೆ.,kn,unclear
+harassment,teacher,this_week,lab,,,False,True,कक्षा 3 की क्लास में आज सुबह मुझे असहज महसूस होता है।,hi,unclear
+other,other,this_week,lab,,,False,False,"Not good behaviour from the coordinator last night, please look into this.",en,unclear
+other,staff,,,,,False,False,ಕಚೇರಿ ಕಚೇರಿಯಲ್ಲಿ ನಿನ್ನೆ ಸಿಬ್ಬಂದಿ ಸರಿಯಾಗಿ ಸ್ಪಂದಿಸುತ್ತಿಲ್ಲ.,kn,unclear
+harassment,teacher,this_week,,,,False,False,कार्यालय की क्लास में आज सुबह मुझे असहज महसूस होता है।,hi,unclear
+other,staff,,,,,False,False,There are ongoing problems with the coordinator in the library corridor this week.,en,unclear
+safety,other,this_week,lab,,,False,False,ಹಾಸ್ಟೆಲ್ ಬಿ ಬ್ಲಾಕ್ ಪರಿಸ್ಥಿತಿ ಈ ವಾರ ಸುರಕ್ಷಿತವಾಗಿಲ್ಲ ಎಂದು ಅನಿಸುತ್ತದೆ.,kn,unclear
+safety,other,this_week,lab,yes,,False,False,हॉस्टल ब्लॉक बी की हालत आज सुबह सुरक्षित नहीं लग रही है।,hi,unclear
+other,staff,,,,,False,False,There are ongoing problems with the instructor in Block B hostel this morning.,en,unclear
+harassment,teacher,,,,,False,False,ತರಗತಿ ಕೊಠಡಿ ತರಗತಿಯಲ್ಲಿ ಈ ವಾರ ನನಗೆ ಅಸಹಜ ಅನಿಸುತ್ತದೆ.,kn,unclear
+other,staff,,,,,False,False,लैब में कल रात कर्मचारी का व्यवहार ठीक नहीं है।,hi,unclear
+safety,other,,lab,,,False,False,"Please check the condition of lecture hall 3 on Monday, it seems unsafe.",en,fake
+other,other,,,,,False,False,"ತರಗತಿ ಕೊಠಡಿ ನಲ್ಲಿ ಇಂದು ಬೆಳಗ್ಗೆ ಏನೋ ಸರಿಯಿಲ್ಲ, ದಯವಿಟ್ಟು ಪರಿಶೀಲಿಸಿ.",kn,unclear
+harassment,teacher,,,,,False,False,लैब की क्लास में आज सुबह मुझे असहज महसूस होता है।,hi,unclear
+safety,other,,,,,True,False,,en,unclear
+other,staff,,,,,False,True,ತರಗತಿ ಕೊಠಡಿ ಕಚೇರಿಯಲ್ಲಿ ಕಳೆದ ರಾತ್ರಿ ಗುಮಾಸ್ತರು ಸರಿಯಾಗಿ ಸ್ಪಂದಿಸುತ್ತಿಲ್ಲ.,kn,unclear
+other,other,,lab,,,False,False,"पुस्तकालय में कल रात कुछ ठीक नहीं लग रहा है, कृपया देखें।",hi,unclear
+other,other,,,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,Something is not right with how Block B hostel handles students on Monday.,en,unclear
+harassment,teacher,,,,,True,False,ಗ್ರಂಥಾಲಯ ತರಗತಿಯಲ್ಲಿ ಇಂದು ಬೆಳಗ್ಗೆ ನನಗೆ ಅಸಹಜ ಅನಿಸುತ್ತದೆ.,kn,unclear
+other,staff,,lab,yes,,False,False,कक्षा 3 में कल रात शिक्षक का व्यवहार ठीक नहीं है।,hi,unclear
+other,other,,,,,False,False,"Not good behaviour from a senior student this morning, please look into this.",en,unclear
+other,other,,lab,,,False,False,"ಗ್ರಂಥಾಲಯ ನಲ್ಲಿ ಕಳೆದ ರಾತ್ರಿ ಏನೋ ಸರಿಯಿಲ್ಲ, ದಯವಿಟ್ಟು ಪರಿಶೀಲಿಸಿ.",kn,unclear
+other,other,,,,,False,False,"कक्षा 3 में आज सुबह कुछ ठीक नहीं लग रहा है, कृपया देखें।",hi,unclear
+other,other,,,,,False,False,Something is not right with how Block B hostel handles students this morning.,en,unclear
+safety,other,,,,,True,False,,kn,unclear
+other,staff,,,,,True,False,कार्यालय में कल रात शिक्षक का व्यवहार ठीक नहीं है।,hi,unclear
+other,other,this_week,,,,False,False,"Not good behaviour from the coordinator on Monday, please look into this.",en,unclear
+other,other,,lab,,,False,False,"ಲ್ಯಾಬ್ ನಲ್ಲಿ ನಿನ್ನೆ ಏನೋ ಸರಿಯಿಲ್ಲ, ದಯವಿಟ್ಟು ಪರಿಶೀಲಿಸಿ.",kn,unclear
+safety,other,,,,,True,False,,hi,unclear
+harassment,teacher,,,,,True,False,,en,unclear
+harassment,teacher,,,,,False,False,,kn,genuine
+harassment,teacher,,,,,False,False,कार्यालय की क्लास में इस हफ्ते मुझे असहज महसूस होता है।,hi,unclear
+other,other,this_week,,,,False,False,Something is not right with how the admin office handles students yesterday.,en,unclear
+other,other,this_week,,,,False,False,"ಹಾಸ್ಟೆಲ್ ಬಿ ಬ್ಲಾಕ್ ನಲ್ಲಿ ಇಂದು ಬೆಳಗ್ಗೆ ಏನೋ ಸರಿಯಿಲ್ಲ, ದಯವಿಟ್ಟು ಪರಿಶೀಲಿಸಿ.",kn,unclear
+other,other,,,,,False,False,"कार्यालय में कल रात कुछ ठीक नहीं लग रहा है, कृपया देखें।",hi,unclear
+other,staff,,lab,yes,,False,False,There are ongoing problems with the instructor in the CS lab on Monday.,en,unclear
+safety,other,this_week,lab,,,False,False,ತರಗತಿ ಕೊಠಡಿ ಪರಿಸ್ಥಿತಿ ಇಂದು ಬೆಳಗ್ಗೆ ಸುರಕ್ಷಿತವಾಗಿಲ್ಲ ಎಂದು ಅನಿಸುತ್ತದೆ.,kn,unclear
+other,staff,this_week,,,,False,False,कार्यालय में कल कर्मचारी का व्यवहार ठीक नहीं है।,hi,unclear
+other,other,,,yes,,False,False,"Not good behaviour from the lab assistant on Monday, please look into this.",en,unclear
+safety,other,,,,,False,False,ಲ್ಯಾಬ್ ಪರಿಸ್ಥಿತಿ ಕಳೆದ ರಾತ್ರಿ ಸುರಕ್ಷಿತವಾಗಿಲ್ಲ ಎಂದು ಅನಿಸುತ್ತದೆ.,kn,unclear
+other,other,,,,,False,True,rofl xd this the CS lab thing is dumb this morning,en,unclear
+other,other,,,,,False,False,ಅಧ್ಯಾಪಕರು ಮೂರ್ಖ ಹುಚ್ಚ ಹಹಹ ಈ ವಾರ,kn,unclear
+other,other,,,,,False,False,हाहा बस ऐसे ही मज़ाक कर रहा था कल रात,hi,fake
+other,other,,,,,False,False,prank complaint just testing asdf in the canteen area after class,en,fake
+other,other,,,,,False,False,ಗ್ರಂಥಾಲಯ ನಲ್ಲಿ ಬೋರ್ ಆಗ್ತಿದೆ ತಮಾಷೆ ಕಳೆದ ರಾತ್ರಿ,kn,fake
+other,other,,,,,False,True,हाहा कक्षा 3 में बस मज़ाक है कल,hi,fake
+other,other,,lab,yes,,False,False,lol the lab assistant in Block B hostel is so boring haha last night,en,fake
+other,other,,,yes,,False,False,ಗ್ರಂಥಾಲಯ ನಲ್ಲಿ ಬೋರ್ ಆಗ್ತಿದೆ ತಮಾಷೆ ನಿನ್ನೆ,kn,fake
+other,other,,,,,False,False,क्लर्क बेवकूफ और पागल है हाहा कल रात,hi,fake
+other,other,,,,,False,False,prank complaint just testing asdf in lecture hall 3 yesterday,en,fake
+other,other,,,,,False,False,ಹಹಹ ತರಗತಿ ಕೊಠಡಿ ನಲ್ಲಿ ತಮಾಷೆ ಅಷ್ಟೇ ನಿನ್ನೆ,kn,unclear
+other,other,,,yes,,False,False,हाहा हॉस्टल ब्लॉक बी में बस मज़ाक है कल रात,hi,fake
+other,other,,,,,False,False,rofl xd this the CS lab thing is dumb on Monday,en,fake
+other,other,this_week,,,,False,False,ಹಾಸ್ಟೆಲ್ ಬಿ ಬ್ಲಾಕ್ ನಲ್ಲಿ ಬೋರ್ ಆಗ್ತಿದೆ ತಮಾಷೆ ಈ ವಾರ,kn,fake
+other,other,this_week,,,,False,False,हॉस्टल ब्लॉक बी में बोर हो रहा था मजाक में लिखा आज सुबह,hi,fake
+other,other,this_week,,,,False,False,rofl xd this the library corridor thing is dumb last night,en,fake
+other,other,,,yes,,False,False,ಹಿರಿಯ ವಿದ್ಯಾರ್ಥಿ ಮೂರ್ಖ ಹುಚ್ಚ ಹಹಹ ನಿನ್ನೆ,kn,fake
+other,other,,,,,False,False,हाहा बस ऐसे ही मज़ाक कर रहा था कल,hi,fake
+other,other,,,yes,,False,False,rofl xd this Block B hostel thing is dumb on Monday,en,fake
+other,other,this_week,,,,False,False,ಗುಮಾಸ್ತರು ಮೂರ್ಖ ಹುಚ್ಚ ಹಹಹ ಕಳೆದ ರಾತ್ರಿ,kn,fake
+other,other,this_week,,,,False,False,कर्मचारी बेवकूफ और पागल है हाहा आज सुबह,hi,fake
+other,other,this_week,lab,,,False,False,joke joke joke qwerty testing 123 this week,en,fake
+other,other,,,,,False,False,ಹಹಹ ಗ್ರಂಥಾಲಯ ನಲ್ಲಿ ತಮಾಷೆ ಅಷ್ಟೇ ಇಂದು ಬೆಳಗ್ಗೆ,kn,fake
+other,other,this_week,,,,False,False,हाहा बस ऐसे ही मज़ाक कर रहा था कल रात,hi,fake
+other,other,,,,,False,True,rofl xd this the CS lab thing is dumb this week,en,unclear
+other,other,,lab,,,False,True,ತರಗತಿ ಕೊಠಡಿ ನಲ್ಲಿ ಬೋರ್ ಆಗ್ತಿದೆ ತಮಾಷೆ ಇಂದು ಬೆಳಗ್ಗೆ,kn,fake
+other,other,,,yes,,False,False,सीनियर छात्र बेवकूफ और पागल है हाहा कल रात,hi,fake
+other,other,,,yes,,False,False,joke joke joke qwerty testing 123 last night,en,fake
+other,other,,lab,,,False,False,ಅಧ್ಯಾಪಕರು ಮೂರ್ಖ ಹುಚ್ಚ ಹಹಹ ನಿನ್ನೆ,kn,fake
+other,other,,,,,False,False,पुस्तकालय में बोर हो रहा था मजाक में लिखा इस हफ्ते,hi,genuine
+other,other,,lab,,,False,False,prank complaint just testing asdf in the canteen area this morning,en,fake
+other,other,,,,,False,False,ತರಗತಿ ಕೊಠಡಿ ನಲ್ಲಿ ಬೋರ್ ಆಗ್ತಿದೆ ತಮಾಷೆ ಇಂದು ಬೆಳಗ್ಗೆ,kn,fake
+other,other,,,,,False,False,हाहा लैब में बस मज़ाक है कल रात,hi,fake
+other,other,this_week,,,,False,False,rofl xd this the library corridor thing is dumb this week,en,fake
+other,other,,,,,False,False,ಹಾಸ್ಟೆಲ್ ಬಿ ಬ್ಲಾಕ್ ನಲ್ಲಿ ಬೋರ್ ಆಗ್ತಿದೆ ತಮಾಷೆ ಕಳೆದ ರಾತ್ರಿ,kn,fake
+other,other,,,,,False,False,लैब में बोर हो रहा था मजाक में लिखा आज सुबह,hi,fake
+other,other,,,,,False,False,bored in the canteen area lmao whatever last night,en,fake
+other,other,,lab,,,False,False,ಹಹಹ ಲ್ಯಾಬ್ ನಲ್ಲಿ ತಮಾಷೆ ಅಷ್ಟೇ ಇಂದು ಬೆಳಗ್ಗೆ,kn,fake
+other,other,,,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,हाहा बस ऐसे ही मज़ाक कर रहा था इस हफ्ते,hi,fake
+other,other,,,,,False,False,joke joke joke qwerty testing 123 after class,en,fake
+other,other,,,yes,,False,False,ಗ್ರಂಥಾಲಯ ನಲ್ಲಿ ಬೋರ್ ಆಗ್ತಿದೆ ತಮಾಷೆ ನಿನ್ನೆ,kn,fake
+other,other,,lab,,,False,False,पुस्तकालय में बोर हो रहा था मजाक में लिखा आज सुबह,hi,fake
+other,other,,,,,False,False,bored in Block B hostel lmao whatever after class,en,fake
+other,other,,,,,False,False,ಕಚೇರಿ ನಲ್ಲಿ ಬೋರ್ ಆಗ್ತಿದೆ ತಮಾಷೆ ಈ ವಾರ,kn,fake
+other,other,this_week,lab,yes,,False,False,कर्मचारी बेवकूफ और पागल है हाहा इस हफ्ते,hi,fake
+other,other,,,,,False,True,prank complaint just testing asdf in the library corridor on Monday,en,fake
+other,other,,,yes,,False,False,ಹಹಹ ಸುಮ್ಮನೆ ಟೆಸ್ಟ್ ಮಾಡ್ತಿದ್ದೇನೆ ತಮಾಷೆ ಇಂದು ಬೆಳಗ್ಗೆ,kn,unclear
+other,other,,,,,False,True,कर्मचारी बेवकूफ और पागल है हाहा कल रात,hi,fake
+other,other,,,,,False,True,prank complaint just testing asdf in the canteen area after class,en,unclear
+other,other,this_week,,,,False,False,ಹಹಹ ಕಚೇರಿ ನಲ್ಲಿ ತಮಾಷೆ ಅಷ್ಟೇ ಇಂದು ಬೆಳಗ್ಗೆ,kn,fake
+other,other,,,,,False,False,क्लर्क बेवकूफ और पागल है हाहा इस हफ्ते,hi,fake
+other,other,,,,,False,False,lol a senior student in Block B hostel is so boring haha after class,en,fake
+other,other,,,,,False,False,ಹಹಹ ಗ್ರಂಥಾಲಯ ನಲ್ಲಿ ತಮಾಷೆ ಅಷ್ಟೇ ಈ ವಾರ,kn,fake
+other,other,,,,,False,False,हॉस्टल ब्लॉक बी में बोर हो रहा था मजाक में लिखा कल,hi,fake
+other,other,,lab,,,False,False,the office clerk is an idiot and stupid lol on Monday,en,fake
+other,other,this_week,,,,False,False,ಹಹಹ ಗ್ರಂಥಾಲಯ ನಲ್ಲಿ ತಮಾಷೆ ಅಷ್ಟೇ ಇಂದು ಬೆಳಗ್ಗೆ,kn,fake
+other,other,,,,,False,False,हाहा कार्यालय में बस मज़ाक है आज सुबह,hi,fake
+other,other,,,,,False,False,a senior student is an idiot and stupid lol last night,en,fake
+other,other,,,yes,,False,False,ಸಿಬ್ಬಂದಿ ಮೂರ್ಖ ಹುಚ್ಚ ಹಹಹ ಇಂದು ಬೆಳಗ್ಗೆ,kn,fake
+other,other,this_week,,,,False,False,हाहा कक्षा 3 में बस मज़ाक है आज सुबह,hi,fake
+other,other,,lab,yes,,False,False,prank complaint just testing asdf in Block B hostel last night,en,fake
+other,other,,,,,False,False,ಹಹಹ ತರಗತಿ ಕೊಠಡಿ ನಲ್ಲಿ ತಮಾಷೆ ಅಷ್ಟೇ ಕಳೆದ ರಾತ್ರಿ,kn,genuine
+other,other,,,,,False,False,हाहा बस ऐसे ही मज़ाक कर रहा था कल,hi,fake
+other,other,this_week,lab,,,False,False,prank complaint just testing asdf in the admin office after class,en,fake
+other,other,,,,,False,False,ಗುಮಾಸ್ತರು ಮೂರ್ಖ ಹುಚ್ಚ ಹಹಹ ನಿನ್ನೆ,kn,fake
+other,other,,,,,False,False,क्लर्क बेवकूफ और पागल है हाहा इस हफ्ते,hi,unclear
+other,other,,,,,False,False,rofl xd this the CS lab thing is dumb yesterday,en,fake
+other,other,,,,,False,True,ಹಹಹ ಹಾಸ್ಟೆಲ್ ಬಿ ಬ್ಲಾಕ್ ನಲ್ಲಿ ತಮಾಷೆ ಅಷ್ಟೇ ಈ ವಾರ,kn,fake
+other,other,,,,,False,False,हाहा बस ऐसे ही मज़ाक कर रहा था आज सुबह,hi,fake
+other,other,this_week,,,,False,False,the lab assistant is an idiot and stupid lol this week,en,fake
+other,other,,lab,,,False,False,ಹಹಹ ಸುಮ್ಮನೆ ಟೆಸ್ಟ್ ಮಾಡ್ತಿದ್ದೇನೆ ತಮಾಷೆ ಈ ವಾರ,kn,fake
+other,other,,lab,,,False,False,शिक्षक बेवकूफ और पागल है हाहा कल,hi,fake
+other,other,,lab,,,False,False,bored in the admin office lmao whatever last night,en,fake
+other,other,,,,,False,False,ಸಿಬ್ಬಂದಿ ಮೂರ್ಖ ಹುಚ್ಚ ಹಹಹ ಇಂದು ಬೆಳಗ್ಗೆ,kn,fake
+other,other,this_week,,,,False,False,पुस्तकालय में बोर हो रहा था मजाक में लिखा आज सुबह,hi,fake
+other,other,,,yes,,False,False,rofl xd this the canteen area thing is dumb this week,en,fake
+other,other,,,,,False,False,ಹಹಹ ಸುಮ್ಮನೆ ಟೆಸ್ಟ್ ಮಾಡ್ತಿದ್ದೇನೆ ತಮಾಷೆ ನಿನ್ನೆ,kn,fake
+other,other,this_week,,,,False,False,हाहा कक्षा 3 में बस मज़ाक है इस हफ्ते,hi,fake
+other,other,,,,,False,False,bored in the library corridor lmao whatever on Monday,en,fake
+other,other,,,,,False,False,ಹಹಹ ಗ್ರಂಥಾಲಯ ನಲ್ಲಿ ತಮಾಷೆ ಅಷ್ಟೇ ಕಳೆದ ರಾತ್ರಿ,kn,fake
+other,other,,,,,False,False,हाहा बस ऐसे ही मज़ाक कर रहा था आज सुबह,hi,fake
+other,other,,,,,False,False,rofl xd this the CS lab thing is dumb last night,en,fake
+other,other,this_week,,,,False,True,ಕಚೇರಿ ನಲ್ಲಿ ಬೋರ್ ಆಗ್ತಿದೆ ತಮಾಷೆ ಕಳೆದ ರಾತ್ರಿ,kn,fake
+other,other,,lab,,,False,True,हाहा बस ऐसे ही मज़ाक कर रहा था कल रात,hi,genuine
+other,other,,lab,,,False,False,bored in lecture hall 3 lmao whatever this week,en,fake
+other,other,,,,,False,False,ಲ್ಯಾಬ್ ನಲ್ಲಿ ಬೋರ್ ಆಗ್ತಿದೆ ತಮಾಷೆ ಇಂದು ಬೆಳಗ್ಗೆ,kn,fake
+other,other,,,,,False,False,हाहा हॉस्टल ब्लॉक बी में बस मज़ाक है कल रात,hi,fake
+other,other,,,,,False,True,bored in the admin office lmao whatever this morning,en,fake
+other,other,,,yes,,False,False,ಹಹಹ ಹಾಸ್ಟೆಲ್ ಬಿ ಬ್ಲಾಕ್ ನಲ್ಲಿ ತಮಾಷೆ ಅಷ್ಟೇ ಕಳೆದ ರಾತ್ರಿ,kn,fake
+other,other,,,yes,,False,False,कर्मचारी बेवकूफ और पागल है हाहा आज सुबह,hi,fake
+other,other,,,,,False,False,a senior student is an idiot and stupid lol this week,en,fake
+other,other,,,,,False,False,ಹಿರಿಯ ವಿದ್ಯಾರ್ಥಿ ಮೂರ್ಖ ಹುಚ್ಚ ಹಹಹ ನಿನ್ನೆ,kn,fake
+other,other,,lab,,,False,False,कक्षा 3 में बोर हो रहा था मजाक में लिखा कल,hi,fake
+other,other,,,yes,,False,False,bored in the canteen area lmao whatever yesterday,en,fake
+other,other,,,,,False,False,ಗುಮಾಸ್ತರು ಮೂರ್ಖ ಹುಚ್ಚ ಹಹಹ ಈ ವಾರ,kn,fake
+other,other,,,yes,,False,False,हाहा बस ऐसे ही मज़ाक कर रहा था कल,hi,fake
+other,other,,,yes,,False,False,bored in the canteen area lmao whatever yesterday,en,fake
+other,other,,,,,False,False,ಹಿರಿಯ ವಿದ್ಯಾರ್ಥಿ ಮೂರ್ಖ ಹುಚ್ಚ ಹಹಹ ಈ ವಾರ,kn,fake
+other,other,,lab,,,False,False,शिक्षक बेवकूफ और पागल है हाहा आज सुबह,hi,fake
+other,other,,,,,False,False,lol the coordinator in the library corridor is so boring haha this week,en,fake
+other,other,,,,,False,False,ಗುಮಾಸ್ತರು ಮೂರ್ಖ ಹುಚ್ಚ ಹಹಹ ಕಳೆದ ರಾತ್ರಿ,kn,fake
+other,other,,,,,False,False,हाहा कार्यालय में बस मज़ाक है आज सुबह,hi,fake
+other,other,this_week,,,,False,False,joke joke joke qwerty testing 123 this morning,en,fake
+other,other,,,,,False,False,ಹಹಹ ತರಗತಿ ಕೊಠಡಿ ನಲ್ಲಿ ತಮಾಷೆ ಅಷ್ಟೇ ಈ ವಾರ,kn,fake
+other,other,,,,,False,False,लैब में बोर हो रहा था मजाक में लिखा कल,hi,fake
+other,other,,,yes,,False,False,rofl xd this the admin office thing is dumb this morning,en,fake
+other,other,,,,,False,False,ಹಹಹ ಹಾಸ್ಟೆಲ್ ಬಿ ಬ್ಲಾಕ್ ನಲ್ಲಿ ತಮಾಷೆ ಅಷ್ಟೇ ಕಳೆದ ರಾತ್ರಿ,kn,fake
+other,other,,,,,False,False,सीनियर छात्र बेवकूफ और पागल है हाहा कल,hi,fake
+other,other,,,,,False,False,prank complaint just testing asdf in lecture hall 3 this morning,en,fake
+other,other,this_week,,,,False,False,ಲ್ಯಾಬ್ ನಲ್ಲಿ ಬೋರ್ ಆಗ್ತಿದೆ ತಮಾಷೆ ಕಳೆದ ರಾತ್ರಿ,kn,fake
+other,other,,,,,False,False,कर्मचारी बेवकूफ और पागल है हाहा इस हफ्ते,hi,fake
+other,other,,lab,,,False,True,bored in the admin office lmao whatever on Monday,en,fake
+other,other,,lab,,,False,False,ಹಹಹ ಸುಮ್ಮನೆ ಟೆಸ್ಟ್ ಮಾಡ್ತಿದ್ದೇನೆ ತಮಾಷೆ ಇಂದು ಬೆಳಗ್ಗೆ,kn,fake
+other,other,,,,,False,False,हाहा बस ऐसे ही मज़ाक कर रहा था आज सुबह,hi,fake
+other,other,,,,,False,False,lol the office clerk in the CS lab is so boring haha yesterday,en,fake
+other,other,,,,,False,False,ಹಹಹ ಸುಮ್ಮನೆ ಟೆಸ್ಟ್ ಮಾಡ್ತಿದ್ದೇನೆ ತಮಾಷೆ ಕಳೆದ ರಾತ್ರಿ,kn,fake
+other,other,,,,,False,False,क्लर्क बेवकूफ और पागल है हाहा आज सुबह,hi,fake
+other,other,,,,,False,False,joke joke joke qwerty testing 123 last night,en,fake
+other,other,,,,,False,False,ಹಿರಿಯ ವಿದ್ಯಾರ್ಥಿ ಮೂರ್ಖ ಹುಚ್ಚ ಹಹಹ ಈ ವಾರ,kn,fake
+other,other,,,,,False,True,हाहा कक्षा 3 में बस मज़ाक है आज सुबह,hi,fake
+other,other,,,,,False,True,the lab assistant is an idiot and stupid lol last night,en,fake
+other,other,,,,,False,False,ಹಹಹ ಸುಮ್ಮನೆ ಟೆಸ್ಟ್ ಮಾಡ್ತಿದ್ದೇನೆ ತಮಾಷೆ ನಿನ್ನೆ,kn,fake
+other,other,,,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,True,सीनियर छात्र बेवकूफ और पागल है हाहा कल रात,hi,genuine
+other,other,,,yes,,False,False,prank complaint just testing asdf in the canteen area this week,en,fake
+other,other,,,,,False,False,ಹಹಹ ತರಗತಿ ಕೊಠಡಿ ನಲ್ಲಿ ತಮಾಷೆ ಅಷ್ಟೇ ಕಳೆದ ರಾತ್ರಿ,kn,fake
+other,other,,,,,False,False,कार्यालय में बोर हो रहा था मजाक में लिखा इस हफ्ते,hi,fake
+other,other,,lab,,,False,False,prank complaint just testing asdf in the canteen area yesterday,en,fake
+other,other,,,,,False,False,ಹಿರಿಯ ವಿದ್ಯಾರ್ಥಿ ಮೂರ್ಖ ಹುಚ್ಚ ಹಹಹ ಕಳೆದ ರಾತ್ರಿ,kn,fake
+other,other,,,,,False,False,हाहा हॉस्टल ब्लॉक बी में बस मज़ाक है इस हफ्ते,hi,fake
+other,other,,,,,False,False,the instructor is an idiot and stupid lol last night,en,fake
+other,other,this_week,,,,False,True,ಹಹಹ ಗ್ರಂಥಾಲಯ ನಲ್ಲಿ ತಮಾಷೆ ಅಷ್ಟೇ ಇಂದು ಬೆಳಗ್ಗೆ,kn,fake
+other,other,,,,,False,False,हाहा कार्यालय में बस मज़ाक है कल रात,hi,fake
+other,other,,,,,False,False,rofl xd this Block B hostel thing is dumb this morning,en,fake
+other,other,,,,,False,False,ಅಧ್ಯಾಪಕರು ಮೂರ್ಖ ಹುಚ್ಚ ಹಹಹ ಕಳೆದ ರಾತ್ರಿ,kn,fake
+other,other,,,,,False,False,हाहा बस ऐसे ही मज़ाक कर रहा था कल रात,hi,fake
+other,other,,,,,False,False,the coordinator is an idiot and stupid lol this morning,en,fake
+other,other,,,,,False,False,ಹಹಹ ಸುಮ್ಮನೆ ಟೆಸ್ಟ್ ಮಾಡ್ತಿದ್ದೇನೆ ತಮಾಷೆ ಇಂದು ಬೆಳಗ್ಗೆ,kn,fake
+other,other,,,,,False,True,शिक्षक बेवकूफ और पागल है हाहा कल,hi,fake
+other,other,,lab,,,False,False,rofl xd this the canteen area thing is dumb after class,en,fake
+other,other,this_week,,,,False,False,ತರಗತಿ ಕೊಠಡಿ ನಲ್ಲಿ ಬೋರ್ ಆಗ್ತಿದೆ ತಮಾಷೆ ಕಳೆದ ರಾತ್ರಿ,kn,fake
+harassment,other,this_week,office,,,False,False,"Eve teasing Adhartal area mein badh gayi hai, mahilaye ghar se nikalne mein dari rehti hain. Sadar naman.",en,genuine
+other,other,,,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,True,False,,hi,fake
+unfair_marks,staff,this_week,office,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"Namaste sir, सरकारी स्कूल Raipur में छात्रवृत्ति 3000 रुपए अभी तक नहीं आई। कृपया जल्द कार्रवाई करें।",hi,genuine
+unfair_marks,staff,this_week,office,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"Dear officer, Teacher transfer Patna school se 10 din pehle hua tha, replacement abhi tak nahi mila, class khali padi hai. Otherwise we will protest.",en,genuine
+other,other,,,,,True,False,"Namaste sir, जल आपूर्ति विभाग Jabalpur में शिकायत के बाद भी पानी की लाइन ठीक नहीं कर रहा। Kripya jald samadhan karein.",hi,genuine
+other,other,this_week,office,yes,,False,False,"Namaste sir, Illegal water connection Jaipur mein hone se hamari colony mein paani ka pressure kam ho gaya hai. Please take urgent action.",en,genuine
+safety,other,this_week,office,,,False,True,"Dear officer, Electricity wire loose latak rahi hai Ward 12 mein, accident ka khatra hai, turant thik karwaye. Thank you.",en,genuine
+safety,other,,,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,True,False,,hi,genuine
+harassment,other,,office,,,False,False,"Namaste sir, Illegal encroachment aur jua Napier Town mohalle mein khule aam chal raha hai, police mook drashak bani hai. Please take urgent action.",en,unclear
+unfair_marks,staff,this_week,office,yes,,False,False,"Respected Sir, स्कूल Jaipur में शौचालय की स्थिति बहुत खराब है, बच्चियां स्कूल आने से कतरा रही हैं।",hi,fake
+unfair_marks,staff,,office,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"छात्र का प्रमाण पत्र Kotwali area स्कूल से 3 days से नहीं मिल रहा, दाखिले में दिक्कत हो रही है। Sadar naman.",hi,genuine
+safety,other,this_week,,,,False,False,"Sir/Madam, बिजली का खंभा टूट कर सड़क पर गिरा है Gandhi Nagar में, दुर्घटना हो सकती है, कृपया जल्दी हटवाएं। Kripya jald samadhan karein.",hi,genuine
+safety,other,this_week,,yes,,False,False,"बिजली का बिल 500 रुपए गलत आया है Sector 7 पते पर, इसे ठीक करवाएं।",hi,genuine
+unfair_marks,staff,,,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,True,False,"Dear officer, Teacher transfer Jaipur school se two weeks pehle hua tha, replacement abhi tak nahi mila, class khali padi hai. Otherwise we will protest.",en,genuine
+safety,other,,,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"Sewage line Kotwali area mein block ho gayi hai, ghar ke andar gandi nali ka kachra bhar raha hai. Kripya jald samadhan karein.",en,genuine
+bribe,staff,,office,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,Government scheme ka labh Kavita Singh ko Kotwali area mein tabhi mila jab 1000 rupaye commission diya. Thank you.,en,genuine
+safety,other,,office,yes,,False,False,"Transformer blast ho gaya Ward 12 mein, area mein bijli nahi hai a month se, jaldi replace karwaye. Kripya jald samadhan karein.",en,genuine
+safety,other,this_week,office,yes,,False,False,"गंदगी की वजह से Varanasi में मक्खी मच्छर बहुत बढ़ गए हैं, महामारी फैलने का डर है। Kripya jald samadhan karein.",hi,genuine
+bribe,staff,,office,,,False,False,"भ्रष्ट अधिकारी Bhopal में बिना घूस लिए फाइल आगे नहीं बढ़ाता, कई बार शिकायत कर चुके हैं। Kripya jald samadhan karein.",hi,genuine
+other,other,this_week,office,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"Dear officer, Hamare Ranchi mohalle mein pichle 10 din se paani nahi aa raha hai, jaldi thik karwaye. Sadar naman.",en,genuine
+safety,other,,office,yes,,False,False,"Respected Sir, बिजली का बिल 3000 रुपए गलत आया है Indore पते पर, इसे ठीक करवाएं। Otherwise we will protest.",hi,genuine
+unfair_marks,staff,this_week,,yes,,False,False,"छात्र का प्रमाण पत्र Raipur स्कूल से 15 din से नहीं मिल रहा, दाखिले में दिक्कत हो रही है। Please take urgent action.",hi,genuine
+harassment,other,this_week,office,yes,,False,False,"Respected Sir, मोहल्ले में Indore में असामाजिक तत्वों का आतंक है, रात को शराब पीकर हंगामा करते हैं। Thank you.",hi,genuine
+harassment,other,this_week,,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"Sir/Madam, Illegal encroachment aur jua Jaipur mohalle mein khule aam chal raha hai, police mook drashak bani hai. Thank you.",en,genuine
+harassment,other,this_week,office,yes,,False,False,"Respected Sir, Chn snatching hui thi Bhopal mein, police ne case follow up nhi kiya.",en,genuine
+harassment,other,,,,,True,False,"Respected Sir, Illegal encroachment aur jua Madan Mahal mohalle mein khule aam chal raha hai, police mook drashak bani hai. Otherwise we will protest.",en,genuine
+unfair_marks,staff,this_week,office,,,False,False,"छात्र का प्रमाण पत्र Gwalior स्कूल से 2 hafte से नहीं मिल रहा, दाखिले में दिक्कत हो रही है।",hi,genuine
+bribe,staff,this_week,,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"भ्रष्ट अधिकारी Gwalior में बिना घूस लिए फाइल आगे नहीं बढ़ाता, कई बार शिकायत कर चुके हैं।",hi,genuine
+unfair_marks,staff,this_week,office,yes,,False,False,"Sarkari school Adhartal mein 10 din se teacher nahi aa raha h, padhai band hai. Kripya jald samadhan karein.",en,genuine
+harassment,other,this_week,office,yes,,False,False,"Respected Sir, गुमशुदगी की रिपोर्ट Jaipur थाने में a month पहले दी थी, अभी तक कोई तलाश शुरू नहीं हुई। Bahut pareshaan hain hum log.",hi,genuine
+unfair_marks,staff,,office,yes,,False,False,"School building Gwalior mein chhat tapakti hai barish mein, khatarnak sthiti hai. Otherwise we will protest.",en,genuine
+other,other,this_week,office,yes,,False,False,"Sir humara water tanker Nagpur area mein nahi aata, complaint diye a month ho gaye.",en,genuine
+other,other,this_week,office,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"महोदय, पिछले 1 mahine से हमारे इलाके Gwalior में पानी की सप्लाई बंद है, कृपया जल्दी ठीक करवाएं। Bahut pareshaan hain hum log.",hi,genuine
+harassment,other,this_week,office,yes,,False,False,"मोहल्ले में Sector 7 में असामाजिक तत्वों का आतंक है, रात को शराब पीकर हंगामा करते हैं। कृपया जल्द कार्रवाई करें।",hi,genuine
+harassment,other,this_week,,yes,,False,False,"Respected Sir, पुलिस थाना Bhopal में तैनात कर्मचारी रिश्वत मांग रहा है काम करने के लिए। Bahut pareshaan hain hum log.",hi,unclear
+unfair_marks,staff,this_week,office,,,False,False,"Sarkari school Lucknow mein two weeks se teacher nahi aa raha hai, padhai band hai. कृपया जल्द कार्रवाई करें।",hi,genuine
+other,other,,office,yes,,False,False,"Dear officer, Sir humara water tanker Raipur area mein nahi aata, complaint diye 1 hafta ho gaye.",en,genuine
+safety,other,this_week,office,yes,,False,True,"Respected Sir, Kachra Kanpur colony ke khali plot mein daala ja raha hai, badbu aur bimari ka khatra hai. Sadar naman.",en,genuine
+bribe,staff,this_week,office,yes,,False,False,"Dear officer, Clerk ne 3000 rupaye maange Indore office mein pension file aage badhane ke liye, ghoos lena band karwaye. Please take urgent action.",en,genuine
+bribe,staff,,office,,,False,False,"महोदय, Government scheme ka labh Sunita Patel ko Wright Town mein tabhi mila jab 3000 rupaye commission diya. कृपया जल्द कार्रवाई करें।",hi,genuine
+bribe,staff,this_week,office,,,False,False,"Namaste sir, सरकारी दफ्तर Ranchi में बिना रिश्वत दिए कोई फाइल आगे नहीं बढ़ती। Sadar naman.",hi,fake
+other,other,this_week,,yes,,False,False,"Sir/Madam, जल संकट Bhopal क्षेत्र में 5 din से गंभीर बना हुआ है, पानी के लिए दूर तक जाना पड़ रहा है। Please take urgent action.",hi,genuine
+safety,other,this_week,office,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"Namaste sir, गंदगी की वजह से Kanpur में मक्खी मच्छर बहुत बढ़ गए हैं, महामारी फैलने का डर है। Otherwise we will protest.",hi,genuine
+unfair_marks,staff,this_week,,,,False,False,"Sir/Madam, Sarkari school Ranchi mein 1 mahine se teacher nahi aa raha hai, padhai band hai.",en,genuine
+unfair_marks,staff,this_week,office,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"Sir/Madam, School building Jaipur mein chhat tapakti hai barish mein, khatarnak sthiti hai. कृपया जल्द कार्रवाई करें।",hi,genuine
+unfair_marks,staff,this_week,office,yes,,False,False,"Sir/Madam, Sarkari school Madan Mahal mein 10 din se teacher nahi aa raha hai, padhai band hai. Thank you.",en,genuine
+safety,other,this_week,office,yes,,False,False,"गंदगी की वजह से Bhopal में मक्खी मच्छर बहुत बढ़ गए हैं, महामारी फैलने का डर है। Please take urgent action.",hi,genuine
+other,other,this_week,office,,,False,False,"Borewell Ward 12 me kharab pada hai 10 din se, paani ki bahut dikkat ho rahi hai, koi repair nahi kar raha. कृपया जल्द कार्रवाई करें।",hi,genuine
+safety,other,this_week,office,yes,,False,True,"Power cut every day in Madan Mahal for hours, complaint filed 2 hafte ago no action.",en,genuine
+other,other,this_week,office,yes,,False,False,"Respected Sir, Illegal water connection Gandhi Nagar mein hone se hamari colony mein paani ka pressure kam ho gaya hai. Otherwise we will protest.",en,genuine
+safety,other,this_week,office,yes,,False,True,"High voltage ki wajah se Napier Town mein kai gharo ke appliance jal gaye, compensation chahiye. Thank you.",en,genuine
+other,other,this_week,office,yes,,False,False,"Dear officer, पिछले 3 days से हमारे इलाके Bhopal में पानी की सप्लाई बंद है, कृपया जल्दी ठीक करवाएं।",hi,unclear
+harassment,other,this_week,office,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"Eve teasing Gandhi Nagar area mein badh gayi hai, mahilaye ghar se nikalne mein dari rehti hain.",en,genuine
+other,other,,,,,True,False,"महोदय, टंकी का पानी Gwalior में सीवर के पानी से मिल गया है, तुरंत जांच करवाएं। Please take urgent action.",hi,genuine
+unfair_marks,staff,,,,,True,True,,hi,genuine
+harassment,other,this_week,office,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"Respected Sir, पुलिस थाना Kanpur में तैनात कर्मचारी रिश्वत मांग रहा है काम करने के लिए।",hi,genuine
+other,other,,office,yes,,False,False,"Municipal water connection Raipur mein kaat diya gaya bina notice diye, paani ke bina pareshani ho rahi hai. Kripya jald samadhan karein.",en,genuine
+bribe,staff,this_week,office,,,False,False,"Respected Sir, Bhopal office mein kaam karwane ke liye clerk 10000 rupaye ghoos maang raha hai.",en,genuine
+harassment,other,this_week,office,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"महोदय, Eve teasing Napier Town area mein badh gayi hai, mahilaye ghar se nikalne mein dari rehti hain.",hi,genuine
+unfair_marks,staff,this_week,,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"Teacher transfer Bhopal school se 1 hafta pehle hua tha, replacement abhi tak nhi mila, class khali padi h. Bahut pareshaan hain hum log.",en,genuine
+bribe,staff,this_week,,yes,,False,False,"महोदय, Bina ghoos diye Kanpur sarkari office mein koi kaam nahi hota, staff khule aam paise maangta hai. Bahut pareshaan hain hum log.",hi,genuine
+other,other,,office,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"Municipal water connection Kanpur mein kaat diya gaya bina notice diye, paani ke bina pareshani ho rahi hai.",en,genuine
+other,other,this_week,office,yes,,False,False,"Water quality test chahiye Ranchi area mein, paani ka rang peela aa raha hai 3 din se. Please take urgent action.",en,genuine
+unfair_marks,staff,this_week,office,yes,,False,False,"निजी स्कूल Raipur में फीस मनमानी बढ़ाई जा रही है, शिक्षा विभाग कार्रवाई नहीं कर रहा। Bahut pareshaan hain hum log.",hi,genuine
+other,other,this_week,office,,,False,False,"Dear officer, पानी की टंकी Kotwali area में गंदा पानी आ रहा है, बीमारी फैलने का डर है। Thank you.",hi,genuine
+harassment,other,this_week,office,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"Sir/Madam, मोहल्ले में Varanasi में असामाजिक तत्वों का आतंक है, रात को शराब पीकर हंगामा करते हैं। Bahut pareshaan hain hum log.",hi,genuine
+safety,other,,office,,,False,False,"महोदय, High voltage ki wajah se Napier Town mein kai gharo ke appliance jal gaye, compensation chahiye. Bahut pareshaan hn hum log.",hi,unclear
+other,other,this_week,,yes,,False,False,"Water supply valve Madan Mahal colony mein kharab hai, sirf ek ghanta paani aata hai roz. Kripya jald samadhan karein.",en,genuine
+harassment,other,this_week,office,,,False,False,"मोहल्ले में Ward 12 में असामाजिक तत्वों का आतंक है, रात को शराब पीकर हंगामा करते हैं। Kripya jald samadhan karein.",hi,genuine
+safety,other,this_week,office,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"Public toilet Nagpur ke paas bahut ganda hai, safai nahi hoti kai dino se. Please take urgent action.",en,genuine
+bribe,staff,this_week,,yes,,False,False,Government scheme ka labh Ashok Gupta ko Bhopal mein tabhi mila jab 3000 rupaye commission diya.,en,unclear
+safety,other,this_week,office,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,True,"Dear officer, बिजली का बिल 10000 रुपए गलत आया है Jaipur पते पर, इसे ठीक करवाएं। Kripya jald samadhan karein.",hi,genuine
+bribe,staff,,office,,,False,False,सरकारी दफ्तर Model Town में बिना रिश्वत दिए कोई फाइल आगे नहीं बढ़ती।,hi,genuine
+bribe,staff,this_week,,yes,,False,False,Gandhi Nagar office mein kaam karwane ke liye clerk 5000 rupaye ghoos maang raha hai. Otherwise we will protest.,en,genuine
+harassment,other,this_week,office,,,False,False,"Chain snatching hui thi Lucknow mein, police ne case follow up nahi kiya.",en,genuine
+harassment,other,this_week,office,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"Chn snatching hui thi Indore mein, police ne case follow up nahi kiya. Sadar naman.",en,genuine
+unfair_marks,staff,,,,,True,False,,hi,genuine
+safety,other,this_week,,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"बिजली विभाग Kanpur में one week से शिकायत के बावजूद फॉल्ट ठीक नहीं कर रहा, पूरा मोहल्ला अंधेरे में है। Otherwise we will protest.",hi,genuine
+safety,other,this_week,office,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"Sir/Madam, Kachra collection van Adhartal area mein bilkul nahi aati, ghar ghar se kachra sadak par phenkna padta hai. Bahut pareshaan hain hum log.",en,genuine
+safety,other,this_week,office,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"Namaste sir, बिजली का खंभा टूट कर सड़क पर गिरा है Jabalpur में, दुर्घटना हो सकती है, कृपया जल्दी हटवाएं। Sadar naman.",hi,genuine
+bribe,staff,this_week,office,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,True,"सरकारी टेंडर Model Town में बिना कमीशन दिए पास नहीं होता, यह भ्रष्टाचार जांच योग्य है। Kripya jald samadhan karein.",hi,fake
+other,other,,,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,True,False,,en,genuine
+harassment,other,this_week,,yes,,False,False,"मोहल्ले में Kotwali area में असामाजिक तत्वों का आतंक है, रात को शराब पीकर हंगामा करते हैं। Sadar naman.",hi,genuine
+harassment,other,this_week,office,yes,,False,False,"Namaste sir, पुलिस थाना Nagpur में तैनात कर्मचारी रिश्वत मांग रहा है काम करने के लिए।",hi,genuine
+safety,other,,office,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"Dear officer, Street sweeping Gwalior area mein band ho gayi hai two weeks se, dust aur kachra jama ho gaya hai. Kripya jald samadhan karein.",en,genuine
+safety,other,this_week,office,,,False,False,"Streetlights Jabalpur mein 3 din se band h, raat ko andhera rehta hai bijli na hone se. Otherwise we will protest.",en,genuine
+harassment,other,this_week,office,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"गुमशुदगी की रिपोर्ट Varanasi थाने में 15 din पहले दी थी, अभी तक कोई तलाश शुरू नहीं हुई। कृपया जल्द कार्रवाई करें।",hi,genuine
+other,other,this_week,,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"महोदय, Low water pressure in Indore pipeline, taps mein paani bahut kam aata hai subah. Kripya jald samadhan karein.",hi,genuine
+safety,other,,,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,True,False,,hi,genuine
+bribe,staff,this_week,office,yes,,False,True,"महोदय, निर्माण अनुमति Varanasi नगर निगम से 500 रुपए रिश्वत दिए बिना नहीं मिल रही। Kripya jald samadhan karein.",hi,genuine
+safety,other,this_week,,,,False,False,"महोदय, कचरा गाड़ी Lucknow में नहीं आती है one week से, गली में गंदगी फैली है।",hi,genuine
+unfair_marks,staff,this_week,office,yes,,False,True,"Teacher transfer Ranchi school se two weeks pehle hua tha, replacement abhi tak nahi mila, class khali padi hai. Thank you.",en,genuine
+harassment,other,this_week,office,yes,,False,False,"Sir/Madam, Theft complaint diye 10 din ho gaye Napier Town mein, koi action nahi hua abhi tak. Sadar naman.",en,genuine
+unfair_marks,staff,this_week,office,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"Teacher transfer Jabalpur school se one week pehle hua tha, replacement abhi tak nahi mila, class khali padi hai.",en,genuine
+safety,other,this_week,office,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"Respected Sir, Sewage line Sector 7 mein block ho gayi hai, ghar ke andar gandi nali ka kachra bhar raha hai. Otherwise we will protest.",en,genuine
+safety,other,,office,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"Respected Sir, Sewage line Bhopal mein block ho gayi hai, ghar ke andar gandi nali ka kachra bhar raha hai. Otherwise we will protest.",en,genuine
+bribe,staff,,office,yes,,False,False,"महोदय, Officer Jabalpur mein bina paise liye certificate nahi de raha, complaint chahiye.",hi,genuine
+harassment,other,,office,yes,,False,False,"Eve teasing Patna area mein badh gayi h, mahilaye ghar se nikalne mein dari rehti hain.",en,genuine
+other,other,,office,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,True,"Sir/Madam, हैंडपंप Jabalpur में खराब पड़ा है 2 hafte से, गांव में पानी की भारी किल्लत है। Please take urgent action.",hi,genuine
+bribe,staff,this_week,,yes,,False,False,"Panchayat Kanpur mein yojna ka paisa bina commission diye release nahi hota, sarpanch ghoos maangta hai.",en,genuine
+bribe,staff,this_week,office,,,False,False,"Dear officer, रिश्वत की मांग Ward 12 कार्यालय में हर छोटे काम के लिए की जाती है, यह भ्रष्टाचार बंद होना चाहिए। Bahut pareshaan hain hum log.",hi,genuine
+safety,other,,,,,True,False,"गंदगी की वजह से Jaipur में मक्खी मच्छर बहुत बढ़ गए हैं, महामारी फैलने का डर है। Sadar naman.",hi,genuine
+bribe,staff,this_week,,,,False,False,"सरकारी टेंडर Gandhi Nagar में बिना कमीशन दिए पास नहीं होता, यह भ्रष्टाचार जांच योग्य है।",hi,genuine
+safety,other,this_week,office,,,False,False,"महोदय, Sewage line Civil Lines mein block ho gayi hai, ghar ke andar gandi nali ka kachra bhar raha hai. Kripya jald samadhan karein.",hi,genuine
+harassment,other,,,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,True,"Namaste sir, पुलिस थाना Kotwali area में तैनात कर्मचारी रिश्वत मांग रहा है काम करने के लिए।",hi,genuine
+safety,other,,office,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"Namaste sir, Electricity wire loose latak rahi h Jaipur mein, accident ka khatra hai, turant thik karwaye. कृपया जल्द कार्रवाई करें।",hi,genuine
+safety,other,this_week,office,yes,,False,False,"Dear officer, बिजली का खंभा टूट कर सड़क पर गिरा है Lucknow में, दुर्घटना हो सकती है, कृपया जल्दी हटवाएं। कृपया जल्द कार्रवाई करें।",hi,genuine
+safety,other,this_week,office,,,False,False,"Dear officer, Public toilet Jabalpur ke paas bahut ganda hai, safai nahi hoti kai dino se.",en,genuine
+unfair_marks,staff,this_week,,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"छात्र का प्रमाण पत्र Varanasi स्कूल से 1 mahine से नहीं मिल रहा, दाखिले में दिक्कत हो रही है। Please take urgent action.",hi,genuine
+bribe,staff,,,,,True,False,निर्माण अनुमति Patna नगर निगम से 3000 रुपए रिश्वत दिए बिना नहीं मिल रही। Bahut pareshaan hain hum log.,hi,genuine
+unfair_marks,staff,,office,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,सरकारी स्कूल Napier Town में छात्रवृत्ति 1500 रुपए अभी तक नहीं आई। Sadar naman.,hi,genuine
+harassment,other,this_week,,,,False,False,"Namaste sir, Illegal encroachment aur jua Jabalpur mohalle mein khule aam chal raha hai, police mook drashak bani hai. Sadar naman.",en,genuine
+unfair_marks,staff,this_week,,,,False,False,"Teacher transfer Jaipur school se 2 hafte pehle hua tha, replacement abhi tak nhi mila, class khali padi h. Please take urgent action.",en,genuine
+unfair_marks,staff,this_week,office,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"Namaste sir, Sarkari school Ward 12 mein 1 hafta se teacher nhi aa raha hai, padhai band hai. Thank you.",en,genuine
+bribe,staff,this_week,office,yes,,False,False,"महोदय, सरकारी टेंडर Bhopal में बिना कमीशन दिए पास नहीं होता, यह भ्रष्टाचार जांच योग्य है। Thank you.",hi,fake
+safety,other,this_week,office,,,False,False,"Sewage line Kotwali area mein block ho gayi hai, ghar ke andar gandi nali ka kachra bhar raha hai.",en,genuine
+safety,other,,office,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"Respected Sir, बिजली विभाग Napier Town में 2 hafte से शिकायत के बावजूद फॉल्ट ठीक नहीं कर रहा, पूरा मोहल्ला अंधेरे में है। Otherwise we will protest.",hi,genuine
+other,other,this_week,office,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,जल आपूर्ति विभाग Model Town में शिकायत के बाद भी पानी की लाइन ठीक नहीं कर रहा। Otherwise we will protest.,hi,genuine
+safety,other,,office,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"High voltage ki wajah se Ranchi mein kai gharo ke appliance jal gaye, compensation chahiye.",en,genuine
+bribe,staff,this_week,,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"Respected Sir, Clerk ne 500 rupaye maange Wright Town office mein pension file aage badhane ke liye, ghoos lena band karwaye.",en,genuine
+safety,other,this_week,office,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"Sir/Madam, बिजली का खंभा टूट कर सड़क पर गिरा है Jaipur में, दुर्घटना हो सकती है, कृपया जल्दी हटवाएं।",hi,genuine
+bribe,staff,this_week,,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"Respected Sir, Government scheme ka labh Ramesh Kumar ko Varanasi mein tabhi mila jab 500 rupaye commission diya.",en,genuine
+safety,other,this_week,,yes,,False,False,"गली में कचरा जलाया जा रहा है Shastri Colony में, dhuye se saans lene mein takleef ho rahi hai. Sadar naman.",hi,genuine
+bribe,staff,this_week,office,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,True,"Clerk ne 1000 rupaye maange Wright Town office mein pension file aage badhane ke liye, ghoos lena band karwaye. Sadar naman.",en,genuine
+other,other,this_week,office,,,False,False,जल आपूर्ति विभाग Shastri Colony में शिकायत के बाद भी पानी की लाइन ठीक नहीं कर रहा। Please take urgent action.,hi,genuine
+unfair_marks,staff,this_week,office,yes,,False,False,"Dear officer, निजी स्कूल Indore में फीस मनमानी बढ़ाई जा रही है, शिक्षा विभाग कार्रवाई नहीं कर रहा। Sadar naman.",hi,genuine
+bribe,staff,this_week,office,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"महोदय, Officer Varanasi mein bina paise liye certificate nahi de raha, complaint chahiye. Thank you.",hi,genuine
+safety,other,this_week,,yes,,False,False,"Dear officer, Electricity wire loose latak rahi hai Kotwali area mein, accident ka khatra hai, turant thik karwaye.",en,genuine
+unfair_marks,staff,this_week,,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"Teacher transfer Indore school se 10 din pehle hua tha, replacement abhi tak nahi mila, class khali padi hai. Sadar naman.",en,genuine
+other,other,this_week,office,,,False,False,"Sir/Madam, Sir humara water tanker Sector 7 area mein nahi aata, complaint diye 20 din ho gaye. Bahut pareshaan hain hum log.",en,genuine
+other,other,this_week,office,,,False,False,"Namaste sir, हैंडपंप Napier Town में खराब पड़ा है 20 din से, गांव में पानी की भारी किल्लत है। Kripya jald samadhan karein.",hi,genuine
+unfair_marks,staff,,office,yes,,False,False,"महोदय, स्कूल Kotwali area में शौचालय की स्थिति बहुत खराब है, बच्चियां स्कूल आने से कतरा रही हैं। Please take urgent action.",hi,genuine
+other,other,,office,,,False,False,"Sir/Madam, Low water pressure in Adhartal pipeline, taps mein paani bahut kam aata h subah. Bahut pareshaan hain hum log.",en,genuine
+bribe,staff,this_week,office,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,निर्माण अनुमति Jaipur नगर निगम से 5000 रुपए रिश्वत दिए बिना नहीं मिल रही। कृपया जल्द कार्रवाई करें।,hi,genuine
+safety,other,,office,yes,,False,False,"महोदय, Garbage dump Kotwali area mohalle ke beech mein bana diya gaya h, badbu aur bimari phail rahi hai. Kripya jald samadhan karein.",hi,genuine
+safety,other,this_week,,yes,,False,False,"सफाई कर्मचारी Varanasi मोहल्ले में 5 din से नहीं आया, शिकायत करने पर भी सुनवाई नहीं। Sadar naman.",hi,genuine
+safety,other,this_week,office,yes,,False,False,"Transformer blast ho gaya Lucknow mein, area mein bijli nahi hai 20 din se, jaldi replace karwaye. Thank you.",en,genuine
+harassment,other,this_week,,yes,,False,False,"Sir/Madam, Chn snatching hui thi Lucknow mein, police ne case follow up nahi kiya. Bahut pareshaan hain hum log.",en,genuine
+bribe,staff,this_week,,yes,,False,False,Government scheme ka labh Ashok Gupta ko Kanpur mein tabhi mila jab 5000 rupaye commission diya. कृपया जल्द कार्रवाई करें।,hi,genuine
+other,other,this_week,office,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"Dear officer, Water quality test chahiye Bhopal area mein, paani ka rang peela aa raha hai 20 din se. कृपया जल्द कार्रवाई करें।",hi,genuine
+safety,other,this_week,office,,,False,False,"Respected Sir, गली में कचरा जलाया जा रहा है Wright Town में, dhuye se saans lene mein takleef ho rahi hai. Sadar naman.",hi,genuine
+unfair_marks,staff,,office,,,False,False,"महोदय, School building Jabalpur mein chhat tapakti hai barish mein, khatarnak sthiti hai.",hi,genuine
+other,other,this_week,office,,,False,False,There has been no water supply in Napier Town for the last a month. Please resolve urgently.,en,genuine
+unfair_marks,staff,this_week,,,,False,False,"महोदय, Sarkari school Napier Town mein two weeks se teacher nahi aa raha hai, padhai band hai.",hi,genuine
+unfair_marks,staff,,office,,,False,False,"महोदय, School building Madan Mahal mein chhat tapakti hai barish mein, khatarnak sthiti hai. Kripya jald samadhan karein.",hi,genuine
+safety,other,this_week,office,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"महोदय, गली में कचरा जलाया जा रहा है Jabalpur में, dhuye se saans lene mein takleef ho rahi h. Kripya jald samadhan karein.",hi,genuine
+safety,other,,,,,True,False,,en,genuine
+safety,other,,,,,True,False,,hi,genuine
+safety,other,this_week,office,yes,,False,False,"Namaste sir, Streetlights Ward 12 mein two weeks se band hai, raat ko andhera rehta hai bijli na hone se. Otherwise we will protest.",en,genuine
+bribe,staff,,,,,False,False,"महोदय, Clerk ne 10000 rupaye maange Civil Lines office mein pension file aage badhane ke liye, ghoos lena band karwaye. Bahut pareshaan hn hum log.",hi,genuine
+unfair_marks,staff,this_week,office,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"Respected Sir, स्कूल Jabalpur में शौचालय की स्थिति बहुत खराब है, बच्चियां स्कूल आने से कतरा रही हैं। Otherwise we will protest.",hi,genuine
+bribe,staff,this_week,office,yes,,False,False,सरकारी दफ्तर Kanpur में बिना रिश्वत दिए कोई फाइल आगे नहीं बढ़ती। Otherwise we will protest.,hi,genuine
+unfair_marks,staff,,,,,True,False,,hi,genuine
+harassment,other,,,,,True,False,"गुमशुदगी की रिपोर्ट Raipur थाने में 10 din पहले दी थी, अभी तक कोई तलाश शुरू नहीं हुई। Please take urgent action.",hi,genuine
+bribe,staff,,,yes,,False,False,"Namaste sir, Government scheme ka labh Deepak Chouhan ko Wright Town mein tabhi mila jab 2000 rupaye commission diya. Bahut pareshaan hain hum log.",en,genuine
+bribe,staff,,,,,False,False,"Namaste sir, सरकारी दफ्तर Bhopal में बिना रिश्वत दिए कोई फाइल आगे नहीं बढ़ती। Otherwise we will protest.",hi,genuine
+unfair_marks,staff,this_week,,,,False,False,"Sir/Madam, Sarkari school Bhopal mein one week se teacher nahi aa raha hai, padhai band hai.",en,genuine
+bribe,staff,this_week,,,,False,False,"भ्रष्ट अधिकारी Ranchi में बिना घूस लिए फाइल आगे नहीं बढ़ाता, कई बार शिकायत कर चुके हैं। कृपया जल्द कार्रवाई करें।",hi,genuine
+other,other,,office,yes,,False,False,"Respected Sir, जल आपूर्ति विभाग Shastri Colony में शिकायत के बाद भी पानी की लाइन ठीक नहीं कर रहा।",hi,genuine
+harassment,other,this_week,office,yes,,False,False,"Dear officer, Illegal encroachment aur jua Ranchi mohalle mein khule aam chal raha hai, police mook drashak bani hai. Sadar naman.",en,genuine
+bribe,staff,this_week,,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"Clerk ne 1000 rupaye maange Sector 7 office mein pension file aage badhane ke liye, ghoos lena band karwaye. Bahut pareshaan hain hum log.",en,genuine
+unfair_marks,staff,this_week,office,,,False,False,"Respected Sir, स्कूल Bhopal में शौचालय की स्थिति बहुत खराब है, बच्चियां स्कूल आने से कतरा रही हैं। Bahut pareshaan hain hum log.",hi,fake
+other,other,this_week,,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"Namaste sir, जल आपूर्ति विभाग Adhartal में शिकायत के बाद भी पानी की लाइन ठीक नहीं कर रहा। Thank you.",hi,genuine
+unfair_marks,staff,this_week,,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,True,"Respected Sir, सरकारी स्कूल Napier Town में छात्रवृत्ति 500 रुपए अभी तक नहीं आई।",hi,genuine
+harassment,other,,,yes,,False,False,"Eve teasing Adhartal area mein badh gayi hai, mahilaye ghar se nikalne mein dari rehti hain. Please take urgent action.",en,genuine
+harassment,other,this_week,office,,,False,False,"महोदय, Theft complaint diye one week ho gaye Nagpur mein, koi action nahi hua abhi tak. Otherwise we will protest.",hi,genuine
+bribe,staff,,,,,True,False,"महोदय, सरकारी टेंडर Gwalior में बिना कमीशन दिए पास नहीं होता, यह भ्रष्टाचार जांच योग्य है।",hi,genuine
+bribe,staff,this_week,,,,False,False,"Inspector Ranchi area mein business license ke liye bribe maang raha hai, video proof available hai. Thank you.",en,genuine
+unfair_marks,staff,,,,,True,False,"Dear officer, सरकारी स्कूल Ranchi में छात्रवृत्ति 500 रुपए अभी तक नहीं आई। Kripya jald samadhan karein.",hi,genuine
+bribe,staff,this_week,,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"भ्रष्ट अधिकारी Patna में बिना घूस लिए फाइल आगे नहीं बढ़ाता, कई बार शिकायत कर चुके हैं।",hi,genuine
+unfair_marks,staff,this_week,office,,,False,False,"महोदय, सरकारी स्कूल Shastri Colony में छात्रवृत्ति 1000 रुपए अभी तक नहीं आई।",hi,genuine
+safety,other,,office,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"Respected Sir, बिजली विभाग Ward 12 में a month से शिकायत के बावजूद फॉल्ट ठीक नहीं कर रहा, पूरा मोहल्ला अंधेरे में है। Thank you.",hi,genuine
+safety,other,,office,,,False,True,"महोदय, सफाई कर्मचारी Sector 7 मोहल्ले में one week से नहीं आया, शिकायत करने पर भी सुनवाई नहीं। Kripya jald samadhan karein.",hi,fake
+safety,other,this_week,,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"Garbage dump Model Town mohalle ke beech mein bana diya gaya hai, badbu aur bimari phail rahi hai. Otherwise we will protest.",en,genuine
+other,other,this_week,office,yes,,False,False,"महोदय, Borewell Indore me kharab pada hai 1 hafta se, paani ki bahut dikkat ho rahi hai, koi repair nahi kar raha.",hi,genuine
+other,other,this_week,office,yes,,False,False,"महोदय, जल संकट Jaipur क्षेत्र में 1 hafta से गंभीर बना हुआ है, पानी के लिए दूर तक जाना पड़ रहा है। Sadar naman.",hi,genuine
+unfair_marks,staff,this_week,office,yes,,False,False,"निजी स्कूल Wright Town में फीस मनमानी बढ़ाई जा रही है, शिक्षा विभाग कार्रवाई नहीं कर रहा। Bahut pareshaan hn hum log.",hi,genuine
+other,other,this_week,office,,,False,False,"महोदय, पिछले 3 din से हमारे इलाके Indore में पानी की सप्लाई बंद है, कृपया जल्दी ठीक करवाएं। Bahut pareshaan hain hum log.",hi,fake
+unfair_marks,staff,this_week,office,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"Sarkari school Raipur mein 5 din se teacher nhi aa raha hai, padhai band hai.",en,genuine
+bribe,staff,,,,,False,False,"रिश्वत की मांग Bhopal कार्यालय में हर छोटे काम के लिए की जाती है, यह भ्रष्टाचार बंद होना चाहिए। Kripya jald samadhan karein.",hi,genuine
+safety,other,this_week,office,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"सफाई कर्मचारी Wright Town मोहल्ले में 3 days से नहीं आया, शिकायत करने पर भी सुनवाई नहीं। कृपया जल्द कार्रवाई करें।",hi,genuine
+harassment,other,this_week,office,yes,,False,False,"Illegal encroachment aur jua Gandhi Nagar mohalle mein khule aam chal raha hai, police mook drashak bani hai. Thank you.",en,genuine
+harassment,other,this_week,office,,,False,True,"Namaste sir, गुमशुदगी की रिपोर्ट Varanasi थाने में 10 din पहले दी थी, अभी तक कोई तलाश शुरू नहीं हुई।",hi,genuine
+harassment,other,this_week,office,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"Theft complaint diye one week ho gaye Adhartal mein, koi action nahi hua abhi tak. Please take urgent action.",en,genuine
+unfair_marks,staff,this_week,office,yes,,False,False,"Sir/Madam, छात्र का प्रमाण पत्र Kanpur स्कूल से 1 mahine से नहीं मिल रहा, दाखिले में दिक्कत हो रही है। Otherwise we will protest.",hi,fake
+safety,other,,,,,False,False,"Respected Sir, बिजली का बिल 5000 रुपए गलत आया है Patna पते पर, इसे ठीक करवाएं। कृपया जल्द कार्रवाई करें।",hi,genuine
+safety,other,,,yes,,False,True,"Power cut every day in Wright Town for hours, complain filed 20 din ago no action. Thank you.",en,genuine
+harassment,other,,office,,,False,True,"Illegal encroachment aur jua Ranchi mohalle mein khule aam chal raha hai, police mook drashak bani hai.",en,genuine
+safety,other,this_week,,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"बिजली का बिल 10000 रुपए गलत आया है Varanasi पते पर, इसे ठीक करवाएं। कृपया जल्द कार्रवाई करें।",hi,genuine
+safety,other,,,,,True,False,"महोदय, Kachra Kanpur colony ke khali plot mein daala ja raha hai, badbu aur bimari ka khatra hai. Sadar naman.",hi,genuine
+other,other,this_week,office,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"Dear officer, Paani ki tanker mangwane ke liye Bhopal nagar nigam ko 5 din pehle likha tha, koi tanker nahi bheja gaya. Kripya jald samadhan karein.",en,genuine
+safety,other,this_week,office,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,True,"Kachra Raipur colony ke khali plot mein daala ja raha hai, badbu aur bimari ka khatra hai. Otherwise we will protest.",en,genuine
+safety,other,,,,,True,False,,en,genuine
+safety,other,this_week,,,,False,False,"Namaste sir, Kachra Napier Town colony ke khali plot mein daala ja raha hai, badbu aur bimari ka khatra hai. कृपया जल्द कार्रवाई करें।",hi,genuine
+unfair_marks,staff,this_week,,yes,,False,False,सरकारी स्कूल Varanasi में छात्रवृत्ति 10000 रुपए अभी तक नहीं आई। Bahut pareshaan hain hum log.,hi,genuine
+safety,other,this_week,,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"बिजली विभाग Ward 12 में one week से शिकायत के बावजूद फॉल्ट ठीक नहीं कर रहा, पूरा मोहल्ला अंधेरे में है। Thank you.",hi,genuine
+safety,other,,,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"Sir/Madam, Power cut every day in Kotwali area for hours, complaint filed 10 din ago no action. Sadar naman.",en,genuine
+unfair_marks,staff,,,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,True,False,"महोदय, सरकारी स्कूल Wright Town में छात्रवृत्ति 1500 रुपए अभी तक नहीं आई।",hi,genuine
+harassment,other,this_week,,yes,,False,False,"मोहल्ले में Ranchi में असामाजिक तत्वों का आतंक है, रात को शराब पीकर हंगामा करते हैं।",hi,genuine
+unfair_marks,staff,this_week,,yes,,False,False,"Sarkari school Model Town mein 3 din se teacher nahi aa raha hai, padhai band hai. Sadar naman.",en,unclear
+other,other,this_week,,,,False,False,"पिछले two weeks से हमारे इलाके Raipur में पानी की सप्लाई बंद है, कृपया जल्दी ठीक करवाएं। Sadar naman.",hi,genuine
+other,other,this_week,,,,False,False,"Sir/Madam, हैंडपंप Civil Lines में खराब पड़ा है two weeks से, गांव में पानी की भारी किल्लत है।",hi,genuine
+other,other,,,,,True,False,,hi,genuine
+unfair_marks,staff,,office,,,False,False,"Namaste sir, स्कूल Wright Town में शौचालय की स्थिति बहुत खराब है, बच्चियां स्कूल आने से कतरा रही हैं। Otherwise we will protest.",hi,genuine
+other,other,,,,,True,False,,hi,genuine
+unfair_marks,staff,this_week,,,,False,False,"महोदय, Sarkari school Patna mein 2 hafte se teacher nahi aa raha hai, padhai band hai. Thank you.",hi,genuine
+bribe,staff,this_week,,yes,,False,False,"Sir/Madam, भ्रष्ट अधिकारी Wright Town में बिना घूस लिए फाइल आगे नहीं बढ़ाता, कई बार शिकायत कर चुके हैं।",hi,genuine
+harassment,other,,office,yes,,False,False,"महोदय, पुलिस थाना Madan Mahal में तैनात कर्मचारी रिश्वत मांग रहा है काम करने के लिए। Kripya jald samadhan karein.",hi,genuine
+bribe,staff,this_week,office,yes,,False,False,"Dear officer, सरकारी टेंडर Bhopal में बिना कमीशन दिए पास नहीं होता, यह भ्रष्टाचार जांच योग्य है। Bahut pareshaan hain hum log.",hi,genuine
+safety,other,,,,,True,True,"Dear officer, नाली Civil Lines में जाम पड़ी है 10 din से, सफाई विभाग को कई बार बताया लेकिन कोई कार्रवाई नहीं हुई। Thank you.",hi,genuine
+unfair_marks,staff,,office,,,False,False,"छात्र का प्रमाण पत्र Adhartal स्कूल से 1 mahine से नहीं मिल रहा, दाखिले में दिक्कत हो रही है। Kripya jald samadhan karein.",hi,genuine
+bribe,staff,this_week,office,yes,,False,False,Government scheme ka labh Rajesh Verma ko Napier Town mein tabhi mila jab 2000 rupaye commission diya. कृपया जल्द कार्रवाई करें।,hi,genuine
+other,other,this_week,,,,False,False,There has been no water supply in Gandhi Nagar for the last 1 hafta. Please resolve urgently. Please take urgent action.,en,genuine
+unfair_marks,staff,,office,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"School building Bhopal mein chhat tapakti hai barish mein, khatarnak sthiti hai. Kripya jald samadhan karein.",en,genuine
+harassment,other,this_week,office,,,False,False,"Dear officer, Eve teasing Wright Town area mein badh gayi hai, mahilaye ghar se nikalne mein dari rehti hain. Otherwise we will protest.",en,genuine
+other,other,,,,,False,False,"Dear officer, Paani ki tanker mangwane ke liye Ranchi nagar nigam ko 3 days pehle likha tha, koi tanker nahi bheja gaya. Sadar naman.",en,genuine
+bribe,staff,,office,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,True,"महोदय, Model Town office mein kaam karwane ke liye clerk 1500 rupaye ghoos maang raha hai. Kripya jald samadhan karein.",hi,genuine
+harassment,other,,,,,True,False,,hi,genuine
+safety,other,this_week,,yes,,False,True,"Dear officer, Public toilet Gandhi Nagar ke paas bahut ganda hai, safai nahi hoti kai dino se.",en,genuine
+safety,other,this_week,office,yes,,False,False,"Dear officer, नाली Napier Town में जाम पड़ी है 5 din से, सफाई विभाग को कई बार बताया लेकिन कोई कार्रवाई नहीं हुई। Kripya jald samadhan karein.",hi,genuine
+safety,other,,office,yes,,False,False,"Respected Sir, Kachra Nagpur colony ke khali plot mein daala ja raha hai, badbu aur bimari ka khatra hai. Otherwise we will protest.",en,genuine
+other,other,this_week,office,yes,,False,False,"महोदय, जल आपूर्ति विभाग Gandhi Nagar में शिकायत के बाद भी पानी की लाइन ठीक नहीं कर रहा।",hi,genuine
+safety,other,,,,,True,True,,hi,genuine
+safety,other,this_week,office,yes,,False,False,"Transformer blast ho gaya Gandhi Nagar mein, area mein bijli nahi hai 3 din se, jaldi replace karwaye. Kripya jald samadhan karein.",en,genuine
+safety,other,this_week,office,yes,,False,False,"Dear officer, नया बिजली कनेक्शन Varanasi में 20 din से पेंडिंग है, आवेदन के बावजूद बिजली विभाग जवाब नहीं दे रहा। Kripya jald samadhan karein.",hi,genuine
+other,other,this_week,office,yes,,False,False,"Hamare Bhopal mohalle mein pichle 3 days se paani nahi aa raha hai, jaldi thik karwaye. Kripya jald samadhan karein.",en,genuine
+unfair_marks,staff,,office,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"Sir/Madam, सरकारी स्कूल Napier Town में छात्रवृत्ति 5000 रुपए अभी तक नहीं आई। Thank you.",hi,genuine
+bribe,staff,this_week,,yes,,False,False,Government scheme ka labh Ashok Gupta ko Gandhi Nagar mein tabhi mila jab 2000 rupaye commission diya. Please take urgent action.,en,genuine
+harassment,other,this_week,office,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"Theft complain diye a month ho gaye Gandhi Nagar mein, koi action nhi hua abhi tak.",en,genuine
+safety,other,this_week,office,yes,,False,False,"महोदय, Street sweeping Varanasi area mein band ho gayi hai one week se, dust aur kachra jama ho gaya hai. Sadar naman.",hi,genuine
+other,other,this_week,office,yes,,False,False,"Respected Sir, Sir humara water tanker Napier Town area mein nahi aata, complaint diye 5 din ho gaye. Please take urgent action.",en,genuine
+safety,other,this_week,office,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"Electricity wire loose latak rahi hai Adhartal mein, accident ka khatra hai, turant thik karwaye.",en,genuine
+bribe,staff,,office,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"Namaste sir, Panchayat Bhopal mein yojna ka paisa bina commission diye release nahi hota, sarpanch ghoos maangta hai. Please take urgent action.",en,genuine
+safety,other,,,,,True,False,"महोदय, Electricity wire loose latak rahi h Kanpur mein, accident ka khatra hai, turant thik karwaye. Thank you.",hi,genuine
+bribe,staff,this_week,office,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"Sir/Madam, Clerk ne 3000 rupaye maange Sector 7 office mein pension file aage badhane ke liye, ghoos lena band karwaye. Otherwise we will protest.",en,genuine
+unfair_marks,staff,,,,,True,False,,en,genuine
+harassment,other,,office,,,False,False,"Respected Sir, Theft complaint diye 1 hafta ho gaye Lucknow mein, koi action nahi hua abhi tak. Thank you.",en,genuine
+safety,other,this_week,office,yes,,False,False,"Kachra collection van Bhopal area mein bilkul nahi aati, ghar ghar se kachra sadak par phenkna padta hai. Please take urgent action.",en,genuine
+safety,other,,,,,True,False,"Respected Sir, सफाई विभाग Civil Lines में डोर टू डोर कचरा कलेक्शन बंद कर चुका है 3 days से। Thank you.",hi,fake
+bribe,staff,,office,,,False,False,"Namaste sir, सरकारी दफ्तर Jaipur में बिना रिश्वत दिए कोई फाइल आगे नहीं बढ़ती।",hi,genuine
+harassment,other,this_week,office,yes,,False,False,"Respected Sir, Illegal encroachment aur jua Model Town mohalle mein khule aam chal raha hai, police mook drashak bani hai.",en,genuine
+safety,other,this_week,office,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,True,"Sir/Madam, गली में कचरा जलाया जा रहा है Raipur में, dhuye se saans lene mein takleef ho rahi hai. Thank you.",hi,unclear
+safety,other,this_week,office,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"सफाई कर्मचारी Bhopal मोहल्ले में 20 din से नहीं आया, शिकायत करने पर भी सुनवाई नहीं। Otherwise we will protest.",hi,genuine
+unfair_marks,staff,,,,,True,False,,hi,genuine
+bribe,staff,this_week,office,,,False,False,"Respected Sir, भ्रष्ट अधिकारी Kotwali area में बिना घूस लिए फाइल आगे नहीं बढ़ाता, कई बार शिकायत कर चुके हैं। Thank you.",hi,genuine
+harassment,other,,office,,,False,False,"मोहल्ले में Lucknow में असामाजिक तत्वों का आतंक है, रात को शराब पीकर हंगामा करते हैं।",hi,genuine
+harassment,other,this_week,,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"Namaste sir, मोहल्ले में Model Town में असामाजिक तत्वों का आतंक है, रात को शराब पीकर हंगामा करते हैं। Thank you.",hi,genuine
+bribe,staff,this_week,,yes,,False,False,Lucknow office mein kaam karwane ke liye clerk 1000 rupaye ghoos maang raha hai. Otherwise we will protest.,en,genuine
+safety,other,this_week,,yes,,False,False,"महोदय, कचरा गाड़ी Wright Town में नहीं आती है a month से, गली में गंदगी फैली है। Otherwise we will protest.",hi,genuine
+bribe,staff,this_week,office,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"Respected Sir, Kotwali area office mein kaam karwane ke liye clerk 500 rupaye ghoos maang raha hai. Thank you.",en,genuine
+safety,other,this_week,office,,,False,False,"Sir/Madam, बिजली का बिल 1000 रुपए गलत आया है Napier Town पते पर, इसे ठीक करवाएं। Kripya jald samadhan karein.",hi,genuine
+harassment,other,this_week,office,,,False,False,"मोहल्ले में Madan Mahal में असामाजिक तत्वों का आतंक है, रात को शराब पीकर हंगामा करते हैं। Bahut pareshaan hain hum log.",hi,genuine
+harassment,other,,,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,True,False,"Sir/Madam, गुमशुदगी की रिपोर्ट Kanpur थाने में 1 hafta पहले दी थी, अभी तक कोई तलाश शुरू नहीं हुई। Bahut pareshaan hain hum log.",hi,genuine
+harassment,other,,,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,True,"महोदय, मोहल्ले में Raipur में असामाजिक तत्वों का आतंक है, रात को शराब पीकर हंगामा करते हैं। Please take urgent action.",hi,genuine
+unfair_marks,staff,this_week,office,yes,,False,False,"Dear officer, Teacher transfer Raipur school se 1 hafta pehle hua tha, replacement abhi tak nahi mila, class khali padi hai. Please take urgent action.",en,genuine
+bribe,staff,,,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,True,False,"Sir/Madam, Bina ghoos diye Jabalpur sarkari office mein koi kaam nahi hota, staff khule aam paise maangta hai. कृपया जल्द कार्रवाई करें।",hi,genuine
+harassment,other,this_week,office,yes,,False,False,"Illegal encroachment aur jua Lucknow mohalle mein khule aam chal raha h, police mook drashak bani hai. Thank you.",en,genuine
+other,other,this_week,office,yes,,False,False,"महोदय, Hamare Sector 7 mohalle mein pichle 10 din se paani nhi aa raha hai, jldi thik karwaye. Bahut pareshaan hain hum log.",hi,genuine
+bribe,staff,this_week,office,yes,,False,False,"महोदय, सरकारी दफ्तर Ward 12 में बिना रिश्वत दिए कोई फाइल आगे नहीं बढ़ती। Thank you.",hi,genuine
+harassment,other,this_week,office,,,False,False,"गुमशुदगी की रिपोर्ट Patna थाने में 3 din पहले दी थी, अभी तक कोई तलाश शुरू नहीं हुई। Kripya jald samadhan karein.",hi,genuine
+harassment,other,this_week,,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"Eve teasing Kanpur area mein badh gayi hai, mahilaye ghar se nikalne mein dari rehti hain. Please take urgent action.",en,genuine
+other,other,,,,,True,False,"महोदय, पिछले 1 hafta से हमारे इलाके Ranchi में पानी की सप्लाई बंद है, कृपया जल्दी ठीक करवाएं। Please take urgent action.",hi,unclear
+bribe,staff,this_week,office,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,True,"महोदय, रिश्वत की मांग Adhartal कार्यालय में हर छोटे काम के लिए की जाती है, यह भ्रष्टाचार बंद होना चाहिए। Otherwise we will protest.",hi,genuine
+safety,other,this_week,office,,,False,False,"कचरा गाड़ी Ranchi में नहीं आती है one week से, गली में गंदगी फैली है। कृपया जल्द कार्रवाई करें।",hi,genuine
+other,other,this_week,,yes,,False,False,"Respected Sir, पीने के पानी की सप्लाई Raipur में हफ्ते में सिर्फ एक बार आती है, बहुत परेशानी है। Thank you.",hi,genuine
+bribe,staff,this_week,office,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,सरकारी दफ्तर Adhartal में बिना रिश्वत दिए कोई फाइल आगे नहीं बढ़ती। Please take urgent action.,hi,genuine
+safety,other,this_week,office,,,False,False,"High voltage ki wajah se Ranchi mein kai gharo ke appliance jal gaye, compensation chahiye. Sadar naman.",en,genuine
+safety,other,,office,,,False,False,"Sir/Madam, बिजली का खंभा टूट कर सड़क पर गिरा है Ward 12 में, दुर्घटना हो सकती है, कृपया जल्दी हटवाएं। Bahut pareshaan hain hum log.",hi,genuine
+safety,other,this_week,office,yes,,False,False,"कचरा गाड़ी Indore में नहीं आती है 3 days से, गली में गंदगी फैली है। Sadar naman.",hi,genuine
+harassment,other,this_week,,,,False,False,पुलिस थाना Civil Lines में तैनात कर्मचारी रिश्वत मांग रहा है काम करने के लिए।,hi,genuine
+harassment,other,this_week,office,yes,,False,False,"Eve teasing Shastri Colony area mein badh gayi hai, mahilaye ghar se nikalne mein dari rehti hain. Otherwise we will protest.",en,genuine
+other,other,,,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"महोदय, Borewell Jaipur me kharab pada h two weeks se, paani ki bahut dikkat ho rahi hai, koi repair nhi kar raha. Otherwise we will protest.",hi,genuine
+other,other,this_week,office,,,False,False,"Hamare Model Town mohalle mein pichle 5 din se paani nahi aa raha hai, jaldi thik karwaye. कृपया जल्द कार्रवाई करें।",hi,genuine
+harassment,other,,office,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,True,"मोहल्ले में Madan Mahal में असामाजिक तत्वों का आतंक है, रात को शराब पीकर हंगामा करते हैं। Please take urgent action.",hi,genuine
+safety,other,this_week,office,,,False,False,"Respected Sir, Transformer blast ho gaya Raipur mein, area mein bijli nahi hai 3 days se, jaldi replace karwaye. Please take urgent action.",en,unclear
+safety,other,,office,,,False,False,"Power cut every day in Bhopal for hours, complaint filed 10 din ago no action. कृपया जल्द कार्रवाई करें।",hi,genuine
+other,other,this_week,office,yes,,False,False,"Sir/Madam, There has been no water supply in Wright Town for the last 20 din. Please resolve urgently. Sadar naman.",en,genuine
+safety,other,this_week,office,yes,,False,False,"Dear officer, Kachra Gwalior colony ke khali plot mein daala ja raha hai, badbu aur bimari ka khatra hai.",en,genuine
+safety,other,this_week,office,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"महोदय, नाली Varanasi में जाम पड़ी है 3 days से, सफाई विभाग को कई बार बताया लेकिन कोई कार्रवाई नहीं हुई। Bahut pareshaan hain hum log.",hi,genuine
+other,other,this_week,office,yes,,False,False,"जल संकट Bhopal क्षेत्र में one week से गंभीर बना हुआ है, पानी के लिए दूर तक जाना पड़ रहा है। कृपया जल्द कार्रवाई करें।",hi,genuine
+other,other,,office,,,False,False,"Namaste sir, Sir humara water tanker Jabalpur area mein nhi aata, complaint diye 15 din ho gaye. कृपया जल्द कार्रवाई करें।",hi,unclear
+safety,other,this_week,office,yes,,False,False,"Namaste sir, बिजली का खंभा टूट कर सड़क पर गिरा है Kotwali area में, दुर्घटना हो सकती है, कृपया जल्दी हटवाएं। Thank you.",hi,genuine
+safety,other,this_week,office,yes,,False,True,"Dear officer, Street sweeping Model Town area mein band ho gayi hai 20 din se, dust aur kachra jama ho gaya hai.",en,genuine
+safety,other,this_week,office,yes,,False,False,"Respected Sir, सफाई कर्मचारी Ranchi मोहल्ले में 20 din से नहीं आया, शिकायत करने पर भी सुनवाई नहीं। कृपया जल्द कार्रवाई करें।",hi,genuine
+safety,other,this_week,,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"Transformer blast ho gaya Kanpur mein, area mein bijli nahi hai a month se, jaldi replace karwaye. Kripya jald samadhan karein.",en,genuine
+safety,other,this_week,,,,False,True,"Dear officer, सफाई कर्मचारी Patna मोहल्ले में 5 din से नहीं आया, शिकायत करने पर भी सुनवाई नहीं। कृपया जल्द कार्रवाई करें।",hi,genuine
+safety,other,this_week,office,yes,,False,False,"गली में कचरा जलाया जा रहा है Model Town में, dhuye se saans lene mein takleef ho rahi hai.",hi,genuine
+safety,other,this_week,office,yes,,False,False,"महोदय, नाली Gwalior में जाम पड़ी है 5 din से, सफाई विभाग को कई बार बताया लेकिन कोई कार्रवाई नहीं हुई। Otherwise we will protest.",hi,genuine
+safety,other,this_week,,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"Sir/Madam, Power cut every day in Jaipur for hours, complaint filed 2 hafte ago no action. Kripya jald samadhan karein.",en,genuine
+safety,other,,,,,True,False,,hi,genuine
+safety,other,this_week,office,,,False,False,"कचरा गाड़ी Gwalior में नहीं आती है 10 din से, गली में गंदगी फैली है। कृपया जल्द कार्रवाई करें।",hi,genuine
+safety,other,this_week,office,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"Sir/Madam, बिजली का खंभा टूट कर सड़क पर गिरा है Kotwali area में, दुर्घटना हो सकती है, कृपया जल्दी हटवाएं।",hi,genuine
+safety,other,,office,yes,,False,False,"Dear officer, Kachra collection van Varanasi area mein bilkul nahi aati, ghar ghar se kachra sadak par phenkna padta hai. Thank you.",en,genuine
+safety,other,this_week,office,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"Respected Sir, Electricity wire loose latak rahi h Kanpur mein, accident ka khatra hai, turant thik karwaye.",en,genuine
+safety,other,,office,yes,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"Streetlights Kanpur mein 1 hafta se band hai, raat ko andhera rehta hai bijli na hone se. Sadar naman.",en,genuine
+safety,other,,,,,True,False,,en,genuine
+safety,other,this_week,office,yes,,False,False,"Dear officer, बिजली विभाग Gwalior में 3 din से शिकायत के बावजूद फॉल्ट ठीक नहीं कर रहा, पूरा मोहल्ला अंधेरे में है। Otherwise we will protest.",hi,genuine
+safety,other,,office,,eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,False,False,"High voltage ki wajah se Ward 12 mein kai gharo ke appliance jal gaye, compensation chahiye. Thank you.",en,genuine
+safety,other,this_week,office,yes,,False,False,"Dear officer, Street sweeping Madan Mahal area mein band ho gayi hai 1 mahine se, dust aur kachra jama ho gaya hai. Kripya jald samadhan karein.",en,genuine
+safety,other,this_week,office,,,False,True,"Electricity wire loose latak rahi hai Ward 12 mein, accident ka khatra hai, turant thik karwaye. Thank you.",en,genuine
