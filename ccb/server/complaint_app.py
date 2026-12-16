@@ -55,10 +55,14 @@ def create_app(db=":memory:", desk_pub=None, today=dt.date.today, committee_priv
     app.slog = slog
     _desk = {"pub": desk_pub}
 
-    def get_desk_pub():
-        """desk_pub may be a dict, or a callable that fetches it (e.g. from the desk's /desk/pubkey)."""
-        if callable(_desk["pub"]):
-            got = _desk["pub"]()
+    _desk["fetch"] = desk_pub if callable(desk_pub) else None
+
+    def get_desk_pub(refresh=False):
+        """desk_pub may be a dict, or a callable that fetches it (e.g. from the desk's /desk/pubkey).
+        refresh=True fetches again: on hosts where the desk's key is per-instance (no seed), the desk may
+        have restarted with a new key."""
+        if _desk["fetch"] and (refresh or callable(_desk["pub"])):
+            got = _desk["fetch"]()
             if got is None:
                 raise Err("desk_unavailable", "the registration desk is not reachable yet, try again in a minute", 503)
             _desk["pub"] = got
@@ -193,7 +197,12 @@ def create_app(db=":memory:", desk_pub=None, today=dt.date.today, committee_priv
         ev = slog.event("register", day()).ref(pk[:20] + "…")
         try:
             with store.lock:
-                if not blind.verify_token(t, int(ts), get_desk_pub()):
+                ok = blind.verify_token(t, int(ts), get_desk_pub())
+                if not ok and _desk["fetch"]:
+                    ok = blind.verify_token(t, int(ts), get_desk_pub(refresh=True))
+                    if ok:
+                        ev.step("desk key refreshed", "the desk restarted with a new key; fetched it again")
+                if not ok:
                     raise Err("bad_token")
                 ev.step("desk token signature", "s^e mod N == FDH(t) with the desk's public key")
                 if store.one("select 1 from token where t=?", tok):

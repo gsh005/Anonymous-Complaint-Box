@@ -50,3 +50,23 @@ def test_server_log_records_steps_without_identity():
 def test_server_log_off_outside_demo():
     e = make_env(demo=False)
     assert e.c.get("/api/server-log").json == {"enabled": False, "events": []}
+
+
+def test_desk_key_rotation_is_picked_up():
+    """Desk restarts with a new key (no seed): the complaint server re-fetches and accepts the new token."""
+    from tests.conftest import PRIV
+    from ccb.crypto import curve, lsag
+    keys = {"cur": (PUB, PRIV)}
+    app = create_app(desk_pub=lambda: keys["cur"][0], min_ring_size=3, demo=True)
+    app.testing = True
+    c = app.test_client()
+
+    def reg():
+        pub, priv = keys["cur"]
+        t = secrets.token_bytes(32); b, r = blind.blind(t, pub)
+        _, P = lsag.keygen()
+        return c.post("/api/register", json={"public_key": curve.point_to_hex(P), "token": t.hex(),
+                                             "token_sig": str(blind.unblind(blind.sign_blinded(b, priv), r, pub)), "ring_ids": ["college"]}).json
+    assert reg()["ok"]
+    keys["cur"] = blind.desk_keygen(1024)        # desk restarted
+    assert reg()["ok"]

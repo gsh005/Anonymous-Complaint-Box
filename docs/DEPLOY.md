@@ -9,11 +9,13 @@
 | `/desk/*` | Python function `api/desk.py` (registration desk, a separate process) |
 
 Import the repo at https://vercel.com/new (Vercel's GitHub app must have access to it) and set these
-environment variables: `DEMO_MODE=1`, `SERVER_LOG=1`, `DESK_ORIGIN=same-origin`, `SECURE_COOKIES=1`,
-`COMMITTEE_PASSWORD`, and two random secrets of 64 hex characters, `DESK_KEY_SEED` and `COMMITTEE_KEY_SEED`.
-The complaint function fetches the desk's public key from the project's production domain
-(`VERCEL_PROJECT_PRODUCTION_URL`). Data lives in `/tmp` of each function instance, so it resets when Vercel
-recycles an idle instance or you redeploy. Keys don't reset, because they come from the seeds.
+environment variables: `DEMO_MODE=1`, `SERVER_LOG=1`, `DESK_ORIGIN=same-origin`, `SECURE_COOKIES=1` and
+`COMMITTEE_PASSWORD`. No key secrets are needed: each function instance makes its own desk/committee key
+in `/tmp` when it starts, and that key resets together with the data it protects. The complaint function
+fetches the desk's public key from the project's production domain (`VERCEL_PROJECT_PRODUCTION_URL`) and
+fetches it again if the desk restarted with a new key. Data lives in `/tmp` of each function instance, so it
+resets when Vercel recycles an idle instance or you redeploy. Optionally set `DESK_KEY_SEED` /
+`COMMITTEE_KEY_SEED` (≥32 random bytes) to keep keys fixed across restarts.
 Function logs (the `[ccb] …` lines) are under the project's **Logs** tab.
 
 **Alternative: frontend on Vercel + backend on Render**, described below (`render.yaml`). To use it,
