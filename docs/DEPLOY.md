@@ -1,4 +1,27 @@
-# Deploying: Vercel (frontend) + Render (backend)
+# Deploying
+
+**Primary: everything on Vercel** (one project, set up by `vercel.json`):
+
+| Request | Handled by |
+|---|---|
+| pages, scripts, Pyodide, fonts | Vercel CDN (static build in `ccb/web/dist`) |
+| `/api`, `/py`, `/committee/api`, `/models` | Python function `api/complaint.py` (complaint server) |
+| `/desk/*` | Python function `api/desk.py` (registration desk, a separate process) |
+
+Import the repo at https://vercel.com/new (Vercel's GitHub app must have access to it) and set these
+environment variables: `DEMO_MODE=1`, `SERVER_LOG=1`, `DESK_ORIGIN=same-origin`, `SECURE_COOKIES=1`,
+`COMMITTEE_PASSWORD`, and two random secrets of 64 hex characters, `DESK_KEY_SEED` and `COMMITTEE_KEY_SEED`.
+The complaint function fetches the desk's public key from the project's production domain
+(`VERCEL_PROJECT_PRODUCTION_URL`). Data lives in `/tmp` of each function instance, so it resets when Vercel
+recycles an idle instance or you redeploy. Keys don't reset, because they come from the seeds.
+Function logs (the `[ccb] …` lines) are under the project's **Logs** tab.
+
+**Alternative: frontend on Vercel + backend on Render**, described below (`render.yaml`). To use it,
+point the `/api`, `/py`, `/committee/api`, `/models` and `/desk` rewrites in `vercel.json` at the Render URLs.
+
+---
+
+## Alternative set-up: Vercel (frontend) + Render (backend)
 
 ```
  browser ──► https://<project>.vercel.app ──┬── static web app (ccb/web/dist, Pyodide, fonts)

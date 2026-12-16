@@ -10,7 +10,7 @@ RUN npm run build            # writes /src/ccb/web/dist
 FROM python:3.12-slim
 WORKDIR /app
 COPY requirements.txt .
-RUN pip install --no-cache-dir flask cryptography scikit-learn numpy joblib gunicorn
+RUN pip install --no-cache-dir -r requirements.txt
 COPY ccb/ ccb/
 COPY tools/ tools/
 COPY deploy/gunicorn.conf.py deploy/

@@ -1,0 +1,5 @@
+-r requirements.txt
+# Extras for tests, browser tests and benchmarks
+pytest
+matplotlib>=3.8       # bench/ graph only
+playwright>=1.45      # tests/web only (python -m playwright install chromium)

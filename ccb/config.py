@@ -23,4 +23,4 @@ STATUSES = ("escrowed", "pending", "actionable", "under_investigation", "closed_
 DECISIONS = ("under_investigation", "closed_upheld", "closed_not_upheld")
 
 # Where the servers keep their files
-DATA_DIR = os.getenv("CCB_DATA_DIR", "data")
+DATA_DIR = os.getenv("CCB_DATA_DIR") or ("/tmp/ccb-data" if os.getenv("VERCEL") else "data")   # Vercel: only /tmp is writable

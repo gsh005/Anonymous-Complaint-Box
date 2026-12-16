@@ -48,7 +48,9 @@ def create_app(db=":memory:", desk_pub=None, today=dt.date.today, committee_priv
         committee_priv, _ = hybrid_enc.committee_keygen()
     committee_pub_hex = curve.point_to_hex(curve.scalar_mult(committee_priv, curve.G))
     if desk_origin is None:
-        desk_origin = os.getenv("DESK_ORIGIN", "http://127.0.0.1:5001")   # "" = desk proxied on the same origin
+        desk_origin = os.getenv("DESK_ORIGIN", "http://127.0.0.1:5001")   # "" or "same-origin" = desk proxied on this origin
+    if desk_origin == "same-origin":
+        desk_origin = ""
     slog = ServerLog(enabled_default(demo))
     app.slog = slog
     _desk = {"pub": desk_pub}
@@ -592,7 +594,9 @@ def production_app():
     committee = (hybrid_enc.committee_key_from_seed(seed.encode()) if seed
                  else load_or_create_committee_key(os.path.join(data, "committee_key.json")))
     pub_file = os.path.join(data, "desk_pub.json")
-    pub = desk_pub_fetcher(os.environ["DESK_PUBKEY_URL"]) if os.getenv("DESK_PUBKEY_URL") else json.load(open(pub_file))
+    # On Vercel the desk is a sibling function on the same production domain
+    url = os.getenv("DESK_PUBKEY_URL") or (os.getenv("VERCEL_PROJECT_PRODUCTION_URL") if os.getenv("VERCEL") else None)
+    pub = desk_pub_fetcher(url) if url else json.load(open(pub_file))
     return create_app(os.path.join(data, "complaints.db"), pub, committee_priv=committee)
 
 

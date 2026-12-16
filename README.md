@@ -8,7 +8,7 @@ from scratch**, which runs **in the student's browser** (the same Python files, 
 ## Run it (demo mode)
 
 ```bash
-pip install -r requirements.txt
+pip install -r requirements-dev.txt
 cd frontend && npm install && npm run build && cd ..   # builds the web app into ccb/web/dist
 python run.py --reset                                  # desk :5001 + complaint server/web app :5000
 ```

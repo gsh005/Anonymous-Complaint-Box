@@ -10,7 +10,7 @@ services:
     runtime: python
     plan: free
     region: singapore
-    buildCommand: pip install -r requirements-server.txt
+    buildCommand: pip install -r requirements.txt
     startCommand: gunicorn -c deploy/gunicorn.conf.py -b 0.0.0.0:$PORT "ccb.server.desk_app:production_app()"
     healthCheckPath: /healthz
     envVars:
@@ -30,7 +30,7 @@ services:
     runtime: python
     plan: free
     region: singapore
-    buildCommand: pip install -r requirements-server.txt
+    buildCommand: pip install -r requirements.txt
     startCommand: gunicorn -c deploy/gunicorn.conf.py -b 0.0.0.0:$PORT "ccb.server.complaint_app:production_app()"
     healthCheckPath: /healthz
     envVars:

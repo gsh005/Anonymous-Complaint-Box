@@ -4,26 +4,36 @@
   "installCommand": "cd frontend && npm ci",
   "buildCommand": "cd frontend && npm run build",
   "outputDirectory": "ccb/web/dist",
+  "functions": {
+    "api/complaint.py": {
+      "maxDuration": 60,
+      "excludeFiles": "{frontend/**,ccb/web/**,tests/**,bench/**,attacks/**,docs/**,design-system/**,deploy/**,scripts/**,tools/**,data/**,ccb/ml/data/*.csv,*.md}"
+    },
+    "api/desk.py": {
+      "maxDuration": 60,
+      "excludeFiles": "{frontend/**,ccb/web/**,tests/**,bench/**,attacks/**,docs/**,design-system/**,deploy/**,scripts/**,tools/**,data/**,ccb/ml/data/*.csv,*.md}"
+    }
+  },
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://anon-complaint-box-api.onrender.com/api/:path*"
+      "destination": "/api/complaint"
     },
     {
       "source": "/py/:path*",
-      "destination": "https://anon-complaint-box-api.onrender.com/py/:path*"
+      "destination": "/api/complaint"
     },
     {
       "source": "/committee/api/:path*",
-      "destination": "https://anon-complaint-box-api.onrender.com/committee/api/:path*"
+      "destination": "/api/complaint"
     },
     {
       "source": "/models/:path*",
-      "destination": "https://anon-complaint-box-api.onrender.com/models/:path*"
+      "destination": "/api/complaint"
     },
     {
       "source": "/desk/:path*",
-      "destination": "https://anon-complaint-box-desk.onrender.com/desk/:path*"
+      "destination": "/api/desk"
     },
     {
       "source": "/static/:path*",
